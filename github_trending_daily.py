@@ -112,21 +112,36 @@ def load_history(history_file, archive_dir):
     return history
 
 
+def _window_start(prev):
+    """7 天視窗起點：優先用首寄日（first_sent），舊紀錄退回 sent_date。"""
+    raw = str((prev or {}).get("first_sent") or (prev or {}).get("sent_date") or "")[:10]
+    try:
+        return datetime.date.fromisoformat(raw)
+    except ValueError:
+        return None
+
+
 def save_history(history_file, history, repos, date_str):
     """將今日成功寄出的 repo 寫入 history.json，並清理超過 30 天的舊紀錄。"""
     if not history_file:
         return
     records = history.setdefault("records", {})
+    today = datetime.date.fromisoformat(date_str)
     for repo in repos:
+        prev = records.get(repo["full_name"]) or {}
+        # 重推時保留原本的首寄日，7 天視窗從首寄日算，不因重推而重新起算
+        first = _window_start(prev)
+        in_window = first is not None and today - datetime.timedelta(days=DEDUP_DAYS) <= first < today
         records[repo["full_name"]] = {
             "sent_date": date_str,
+            "first_sent": first.isoformat() if in_window else date_str,
+            "repushed": bool(in_window),
             "desc_en": repo.get("desc_en", ""),
             "stars_int": repo.get("stars_int", 0),
             "release_tag": repo.get("release_tag", ""),
             "pushed_at": repo.get("pushed_at", ""),
         }
 
-    today = datetime.date.fromisoformat(date_str)
     cutoff_30d = today - datetime.timedelta(days=30)
     cleaned = {}
     for k, v in records.items():
@@ -491,14 +506,25 @@ def fetch_repo_api_meta(repo):
     return repo
 
 
+MAX_REPUSH = int(os.environ.get("MAX_REPUSH", "1"))  # 7 天內已寄過的專案，每天最多重推幾個
+
+
+def _major_minor(tag):
+    m = re.search(r"(\d+)\.(\d+)", tag or "")
+    return (int(m.group(1)), int(m.group(2))) if m else None
+
+
 def select_top_repos_with_dedup(candidates, history, today_str, top_n=TOP_N):
+    """新專案優先；7 天內已寄過的只在重大更新時重推，同一視窗只重推一次，且只補空位。
+
+    2026-11-29 修正：舊版把「pushed_at 變新＋今日 +500 星」也算更新，活躍專案天天符合；
+    重推又把 sent_date 改成今天，視窗不斷重算，導致同一 repo 連續十多天出現。
+    """
     records = history.get("records", {})
     today = datetime.date.fromisoformat(today_str)
     cutoff = today - datetime.timedelta(days=DEDUP_DAYS)
 
-    selected = []
-    seen_names = set()
-
+    fresh, repush, seen_names = [], [], set()
     for repo in candidates:
         full_name = repo["full_name"]
         if full_name in seen_names:
@@ -506,56 +532,35 @@ def select_top_repos_with_dedup(candidates, history, today_str, top_n=TOP_N):
         seen_names.add(full_name)
 
         prev = records.get(full_name)
-        in_recent_window = False
-        if prev and prev.get("sent_date"):
-            try:
-                sent_date = datetime.date.fromisoformat(str(prev["sent_date"])[:10])
-                if sent_date >= cutoff and sent_date < today:
-                    in_recent_window = True
-            except Exception:
-                pass
-
-        if not in_recent_window:
+        start = _window_start(prev)
+        if not (start and cutoff <= start < today):
             fetch_repo_api_meta(repo)
-            selected.append(repo)
-            if len(selected) >= top_n:
+            fresh.append(repo)
+            if len(fresh) >= top_n:
                 break
             continue
 
+        if prev.get("repushed") or len(repush) >= MAX_REPUSH:
+            log(f"  [Skip] {full_name} first sent {start} (window active).")
+            continue
+
         fetch_repo_api_meta(repo)
-        old_tag = (prev.get("release_tag") or "").strip()
-        new_tag = (repo.get("release_tag") or "").strip()
-        old_desc = (prev.get("desc_en") or "").strip()
-        new_desc = (repo.get("desc_en") or "").strip()
-        old_stars = int(prev.get("stars_int") or 0)
-        new_stars = int(repo.get("stars_int") or 0)
-        old_pushed = (prev.get("pushed_at") or "")[:10]
-        new_pushed = (repo.get("pushed_at") or "")[:10]
+        reasons = []
+        old_v, new_v = _major_minor(prev.get("release_tag")), _major_minor(repo.get("release_tag"))
+        if old_v and new_v and new_v > old_v:
+            reasons.append(f"發布新版本 {repo['release_tag']}")
+        old_stars, new_stars = int(prev.get("stars_int") or 0), int(repo.get("stars_int") or 0)
+        if old_stars > 0 and new_stars - old_stars >= 1000 and new_stars / old_stars >= 1.20:
+            reasons.append(f"星數暴增 +{new_stars - old_stars:,}")
 
-        update_reasons = []
-        if new_tag and old_tag and new_tag != old_tag:
-            update_reasons.append(f"發布新版本 {new_tag}")
-        elif new_tag and not old_tag and repo.get("release_published_at", "") > str(prev.get("sent_date", ""))[:10]:
-            update_reasons.append(f"發布新版本 {new_tag}")
-
-        if old_desc and new_desc and old_desc != new_desc:
-            update_reasons.append("專案說明更新")
-
-        if old_stars > 0 and (new_stars - old_stars) >= 1000 and (new_stars / old_stars) >= 1.20:
-            update_reasons.append(f"星數暴增 +{new_stars - old_stars:,}")
-        elif new_pushed and old_pushed and new_pushed > old_pushed and repo.get("stars_today_int", 0) >= 500:
-            update_reasons.append(f"近期更新 ({new_pushed}) 且今日再增 +{repo['stars_today']} 星")
-
-        if update_reasons:
-            repo["update_reason"] = "、".join(update_reasons)
-            log(f"  [Re-push] {full_name} (sent on {prev.get('sent_date')}) has update: {repo['update_reason']}")
-            selected.append(repo)
-            if len(selected) >= top_n:
-                break
+        if reasons:
+            repo["update_reason"] = "、".join(reasons)
+            log(f"  [Re-push candidate] {full_name}: {repo['update_reason']}")
+            repush.append(repo)
         else:
-            log(f"  [Skip] {full_name} already sent on {prev.get('sent_date')} with no new update.")
+            log(f"  [Skip] {full_name} first sent {start}, no major update.")
 
-    return selected
+    return fresh + repush[: max(0, top_n - len(fresh))]
 
 
 def agent_summary_line(repos, hf):
@@ -968,9 +973,8 @@ def main():
 
     log("Fetching GitHub daily trending repositories...")
     candidates = fetch_github_trending(since="daily")
+    # 去重後 daily 常湊不滿 10 個新專案，weekly／monthly 一律抓來補池
     for fallback_since in ("weekly", "monthly"):
-        if len(candidates) >= TOP_N * 3:
-            break
         log(f"Fetching {fallback_since} trending as supplemental pool for 7-day deduplication...")
         extra = fetch_github_trending(since=fallback_since)
         existing = {r["full_name"] for r in candidates}
