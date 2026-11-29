@@ -30,17 +30,17 @@
     },
     "GoogleChrome/modern-web-guidance-src": {
       "desc_en": "Keep your coding agent up to date with the latest web best practices",
-      "pushed_at": "2026-11-27T19:59:25Z",
+      "pushed_at": "2026-11-28T18:05:24Z",
       "release_tag": "",
-      "sent_date": "2026-11-28",
-      "stars_int": 11468
+      "sent_date": "2026-11-29",
+      "stars_int": 11625
     },
     "HKUDS/CLI-Anything": {
       "desc_en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "pushed_at": "2026-11-20T10:05:15Z",
       "release_tag": "v0.4.0",
-      "sent_date": "2026-11-21",
-      "stars_int": 61381
+      "sent_date": "2026-11-29",
+      "stars_int": 67556
     },
     "JuliusBrussee/caveman": {
       "desc_en": "🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.",
@@ -100,10 +100,10 @@
     },
     "XiaoYouChR/Ghost-Downloader-3": {
       "desc_en": "The only downloader you need. 下载器的集大成者。",
-      "pushed_at": "2026-11-26T14:05:12Z",
+      "pushed_at": "2026-11-28T12:41:25Z",
       "release_tag": "v4.6.1",
-      "sent_date": "2026-11-28",
-      "stars_int": 19892
+      "sent_date": "2026-11-29",
+      "stars_int": 20506
     },
     "ZhuLinsen/daily_stock_analysis": {
       "desc_en": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
@@ -184,10 +184,10 @@
     },
     "backnotprop/plannotator": {
       "desc_en": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-      "pushed_at": "2026-11-28T01:56:05Z",
-      "release_tag": "v0.29.6",
-      "sent_date": "2026-11-28",
-      "stars_int": 15433
+      "pushed_at": "2026-11-29T00:31:30Z",
+      "release_tag": "v0.29.7",
+      "sent_date": "2026-11-29",
+      "stars_int": 15563
     },
     "block/buzz": {
       "desc_en": "A hive mind communication platform",
@@ -233,10 +233,10 @@
     },
     "elementalsouls/Claude-BugHunter": {
       "desc_en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "pushed_at": "2026-11-27T01:39:27Z",
+      "pushed_at": "2026-11-28T22:47:16Z",
       "release_tag": "v2.1",
-      "sent_date": "2026-11-27",
-      "stars_int": 24689
+      "sent_date": "2026-11-29",
+      "stars_int": 27339
     },
     "firecrawl/firecrawl": {
       "desc_en": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
@@ -275,10 +275,10 @@
     },
     "google-labs-code/stitch-skills": {
       "desc_en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "pushed_at": "2026-11-20T18:08:01Z",
+      "pushed_at": "2026-11-28T19:39:59Z",
       "release_tag": "v1.0",
-      "sent_date": "2026-11-22",
-      "stars_int": 11410
+      "sent_date": "2026-11-29",
+      "stars_int": 13915
     },
     "google-research/paper-orchestra": {
       "desc_en": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
@@ -313,6 +313,13 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-21",
+      "stars_int": 0
+    },
+    "hf:model:CaryPalmer/Kintsugi-27B": {
+      "desc_en": "",
+      "pushed_at": "",
+      "release_tag": "",
+      "sent_date": "2026-11-29",
       "stars_int": 0
     },
     "hf:model:Cloudflare/clairic": {
@@ -588,6 +595,13 @@
       "sent_date": "2026-11-26",
       "stars_int": 0
     },
+    "hf:model:nvidia/Nemotron-3.5-Parse": {
+      "desc_en": "",
+      "pushed_at": "",
+      "release_tag": "",
+      "sent_date": "2026-11-29",
+      "stars_int": 0
+    },
     "hf:model:nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft": {
       "desc_en": "",
       "pushed_at": "",
@@ -655,7 +669,7 @@
       "desc_en": "",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-21",
+      "sent_date": "2026-11-29",
       "stars_int": 0
     },
     "hf:model:thinkingmachines/Inkling-2-Small": {
@@ -676,7 +690,7 @@
       "desc_en": "",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-21",
+      "sent_date": "2026-11-29",
       "stars_int": 0
     },
     "hf:model:unsloth/Qwen3.8-27B-GGUF": {
@@ -684,6 +698,13 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-24",
+      "stars_int": 0
+    },
+    "hf:model:unsloth/Qwen3.8-Flash-Next-GGUF": {
+      "desc_en": "",
+      "pushed_at": "",
+      "release_tag": "",
+      "sent_date": "2026-11-29",
       "stars_int": 0
     },
     "hf:model:voyager-so/shot-reader-8b": {
@@ -1036,6 +1057,13 @@
       "sent_date": "2026-11-23",
       "stars_int": 0
     },
+    "hf:paper:2611.28010": {
+      "desc_en": "SlidesWeaver combines language and vision agents with diffusion-based planning and shared state to generate editable, high-quality PPTX presentations while preserving native text and layout.",
+      "pushed_at": "",
+      "release_tag": "",
+      "sent_date": "2026-11-29",
+      "stars_int": 0
+    },
     "hf:paper:2611.28202": {
       "desc_en": "A harness that lets multimodal foundation models emit primitive actions, open-loop macros, or closed-loop controllers improves real-time game performance and reduces API cost.",
       "pushed_at": "",
@@ -1141,6 +1169,20 @@
       "sent_date": "2026-11-27",
       "stars_int": 0
     },
+    "hf:paper:2611.33915": {
+      "desc_en": "SEEK retains executable manipulation procedures and measured action effects across attempts, enabling fixed foundation-model robots to improve without retraining.",
+      "pushed_at": "",
+      "release_tag": "",
+      "sent_date": "2026-11-29",
+      "stars_int": 0
+    },
+    "hf:paper:2611.34147": {
+      "desc_en": "Model-driven context management through a context API improves accuracy and token efficiency over harness-triggered compaction, while reusing KV caches after edits reduces prefill compute.",
+      "pushed_at": "",
+      "release_tag": "",
+      "sent_date": "2026-11-29",
+      "stars_int": 0
+    },
     "hf:paper:2611.34232": {
       "desc_en": "A live cross-platform benchmark evaluates computer-using agents on long-horizon workflows across Windows, Ubuntu, macOS, iOS, Android, and Web, showing that current agents remain far from platform-robust computer use and trail humans on iOS and macOS.",
       "pushed_at": "",
@@ -1169,6 +1211,13 @@
       "sent_date": "2026-11-27",
       "stars_int": 0
     },
+    "hf:paper:2611.34675": {
+      "desc_en": "RoboEvo$^2$ recursively co-evolves a coding-agent harness and a vision-language-action policy, using policy failures to discover reusable skills and preference distillation to improve motor control, yielding large success gains without extra human demonstrations.",
+      "pushed_at": "",
+      "release_tag": "",
+      "sent_date": "2026-11-29",
+      "stars_int": 0
+    },
     "hf:paper:2611.34813": {
       "desc_en": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the visual medium, unfoldi",
       "pushed_at": "",
@@ -1181,6 +1230,13 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-28",
+      "stars_int": 0
+    },
+    "hf:paper:2611.34907": {
+      "desc_en": "Real-time autoregressive video generators stream minutes of video and accept new prompts on the fly, but struggle to keep people, objects, and places consistent over a long interactive story. Agent systems provide such memory for offline multi-shot generation, yet they read the whole script in advan",
+      "pushed_at": "",
+      "release_tag": "",
+      "sent_date": "2026-11-29",
       "stars_int": 0
     },
     "hf:space:0ppxnhximxr/snapref": {
@@ -1202,6 +1258,13 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-24",
+      "stars_int": 0
+    },
+    "hf:space:Lightricks/ltx-video-distilled": {
+      "desc_en": "ultra-fast video model, LTX 0.9.8 13B distilled",
+      "pushed_at": "",
+      "release_tag": "",
+      "sent_date": "2026-11-29",
       "stars_int": 0
     },
     "hf:space:RioShiina/ImageGen": {
@@ -1464,18 +1527,18 @@
       "stars_int": 19925
     },
     "mjmirza/app-store-compliance": {
-      "desc_en": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "pushed_at": "2026-11-28T01:49:36Z",
-      "release_tag": "v2.5.3",
-      "sent_date": "2026-11-28",
-      "stars_int": 7948
+      "desc_en": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "pushed_at": "2026-11-28T21:17:28Z",
+      "release_tag": "v2.5.4",
+      "sent_date": "2026-11-29",
+      "stars_int": 8617
     },
     "mvanhorn/last30days-skill": {
       "desc_en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "pushed_at": "2026-11-27T06:30:50Z",
-      "release_tag": "v4.8.0",
-      "sent_date": "2026-11-28",
-      "stars_int": 76389
+      "pushed_at": "2026-11-28T18:29:07Z",
+      "release_tag": "v4.8.1",
+      "sent_date": "2026-11-29",
+      "stars_int": 76870
     },
     "n8n-io/nod": {
       "desc_en": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
@@ -1507,10 +1570,10 @@
     },
     "obra/superpowers": {
       "desc_en": "An agentic skills framework & software development methodology that works.",
-      "pushed_at": "2026-11-26T11:33:33Z",
+      "pushed_at": "2026-11-28T05:13:56Z",
       "release_tag": "v7.0.2",
-      "sent_date": "2026-11-27",
-      "stars_int": 327542
+      "sent_date": "2026-11-29",
+      "stars_int": 329146
     },
     "openai/codex-security": {
       "desc_en": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
@@ -1633,10 +1696,10 @@
     },
     "zhouxiaoka/autoclip": {
       "desc_en": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "pushed_at": "2026-11-27T16:59:46Z",
-      "release_tag": "v1.6.2",
-      "sent_date": "2026-11-28",
-      "stars_int": 17619
+      "pushed_at": "2026-11-28T15:53:02Z",
+      "release_tag": "v1.6.3",
+      "sent_date": "2026-11-29",
+      "stars_int": 18137
     }
   }
 }
