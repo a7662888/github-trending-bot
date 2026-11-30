@@ -2,10 +2,12 @@
   "records": {
     "ChromeDevTools/chrome-devtools-mcp": {
       "desc_en": "Chrome DevTools for coding agents",
-      "pushed_at": "2026-11-15T03:06:25Z",
-      "release_tag": "chrome-devtools-mcp-v1.13.0",
-      "sent_date": "2026-11-15",
-      "stars_int": 56484
+      "first_sent": "2026-11-30",
+      "pushed_at": "2026-11-29T19:01:47Z",
+      "release_tag": "chrome-devtools-mcp-v1.14.0",
+      "repushed": false,
+      "sent_date": "2026-11-30",
+      "stars_int": 59833
     },
     "CopilotKit/OpenBot": {
       "desc_en": "Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.",
@@ -70,6 +72,15 @@
       "sent_date": "2026-11-12",
       "stars_int": 11903
     },
+    "Nutlope/hallmark": {
+      "desc_en": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+      "first_sent": "2026-11-30",
+      "pushed_at": "2026-11-11T11:56:16Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-11-30",
+      "stars_int": 62981
+    },
     "QwenLM/qwen-code": {
       "desc_en": "An open-source AI coding agent that lives in your terminal.",
       "pushed_at": "2026-11-15T07:39:51Z",
@@ -128,10 +139,12 @@
     },
     "ag-ui-protocol/ag-ui": {
       "desc_en": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "pushed_at": "2026-11-17T21:27:09Z",
-      "release_tag": "release/2026-11-17",
-      "sent_date": "2026-11-18",
-      "stars_int": 20016
+      "first_sent": "2026-11-30",
+      "pushed_at": "2026-11-27T22:38:34Z",
+      "release_tag": "release/2026-11-27",
+      "repushed": false,
+      "sent_date": "2026-11-30",
+      "stars_int": 22170
     },
     "alibaba/open-code-review": {
       "desc_en": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
@@ -219,10 +232,12 @@
     },
     "dream-num/univer": {
       "desc_en": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
-      "pushed_at": "2026-11-17T01:52:10Z",
-      "release_tag": "v1.5.2",
-      "sent_date": "2026-11-17",
-      "stars_int": 27852
+      "first_sent": "2026-11-30",
+      "pushed_at": "2026-11-29T06:23:30Z",
+      "release_tag": "v1.6.2",
+      "repushed": false,
+      "sent_date": "2026-11-30",
+      "stars_int": 32150
     },
     "dsx-ai-factory/nvke": {
       "desc_en": "NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal.",
@@ -415,9 +430,11 @@
     },
     "hf:model:LiquidAI/LFM3-1.7B": {
       "desc_en": "",
+      "first_sent": "2026-11-30",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-17",
+      "repushed": false,
+      "sent_date": "2026-11-30",
       "stars_int": 0
     },
     "hf:model:MemTensor/MemT-1.0-Pro": {
@@ -488,6 +505,15 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-24",
+      "stars_int": 0
+    },
+    "hf:model:bharatgenai/Patram1.5-7B": {
+      "desc_en": "",
+      "first_sent": "2026-11-30",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-11-30",
       "stars_int": 0
     },
     "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1017": {
@@ -595,6 +621,15 @@
       "sent_date": "2026-11-26",
       "stars_int": 0
     },
+    "hf:model:nvidia/NVIDIA-Nemotron-Parse-2.0": {
+      "desc_en": "",
+      "first_sent": "2026-11-30",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-11-30",
+      "stars_int": 0
+    },
     "hf:model:nvidia/Nemotron-3.5-Parse": {
       "desc_en": "",
       "pushed_at": "",
@@ -607,6 +642,15 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-19",
+      "stars_int": 0
+    },
+    "hf:model:nvidia/Qwen3.8-27B-NVFP4-QAD": {
+      "desc_en": "",
+      "first_sent": "2026-11-30",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-11-30",
       "stars_int": 0
     },
     "hf:model:peasantsmith/Hy4-Flash-Maya-GGUF": {
@@ -632,9 +676,11 @@
     },
     "hf:model:sensenova/SenseNova-Loop-9B-GGUF": {
       "desc_en": "",
+      "first_sent": "2026-11-30",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-22",
+      "repushed": false,
+      "sent_date": "2026-11-30",
       "stars_int": 0
     },
     "hf:model:strata-engine/Inkling-2-Mini-Strata": {
@@ -1057,6 +1103,15 @@
       "sent_date": "2026-11-23",
       "stars_int": 0
     },
+    "hf:paper:2611.27112": {
+      "desc_en": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security question: what does a rules file do at a boundary, against a gate? I tested one 278-word rules file, with hyp",
+      "first_sent": "2026-11-30",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-11-30",
+      "stars_int": 0
+    },
     "hf:paper:2611.28010": {
       "desc_en": "SlidesWeaver combines language and vision agents with diffusion-based planning and shared state to generate editable, high-quality PPTX presentations while preserving native text and layout.",
       "pushed_at": "",
@@ -1092,11 +1147,29 @@
       "sent_date": "2026-11-25",
       "stars_int": 0
     },
+    "hf:paper:2611.30025": {
+      "desc_en": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We introduce the Damped Atomic Wave Integration Neuron (DAWIN), a continuous-time primitive for replacing standard neural layers in MLPs, Transf",
+      "first_sent": "2026-11-30",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-11-30",
+      "stars_int": 0
+    },
     "hf:paper:2611.30254": {
       "desc_en": "Innata-0 is a native embodied world system that co-designs a world-action model and an agent to enable reliable long-horizon physical behaviors through integrated understanding, prediction, action generation, memory, verification, and recovery.",
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-26",
+      "stars_int": 0
+    },
+    "hf:paper:2611.30483": {
+      "desc_en": "AI agents now run statements against production databases, and several of the incidents that followed deleted production data, which came back only through backups or the provider's help. We ask what decides the damage when such an agent makes a mistake: the model, a guard layer in front of the data",
+      "first_sent": "2026-11-30",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-11-30",
       "stars_int": 0
     },
     "hf:paper:2611.30962": {
@@ -1134,6 +1207,15 @@
       "sent_date": "2026-11-25",
       "stars_int": 0
     },
+    "hf:paper:2611.32238": {
+      "desc_en": "A method that explicitly shapes and expands the handoff boundary of visuomotor policies improves coordination between multimodal agents and robot policies, yielding higher success and lower cost.",
+      "first_sent": "2026-11-30",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-11-30",
+      "stars_int": 0
+    },
     "hf:paper:2611.32649": {
       "desc_en": "An online benchmark evaluates in-context learning across computer-use and robot-use agent tasks, revealing large gaps between digital and physical performance and between recognizing rules and acting on them.",
       "pushed_at": "",
@@ -1146,6 +1228,15 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-26",
+      "stars_int": 0
+    },
+    "hf:paper:2611.32993": {
+      "desc_en": "Structured clinical decisions from volumetric computed tomography (CT) require anatomically grounded predictions and calibrated confidence estimates. However, existing 3D medical multimodal models often suffer from uncalibrated autoregressive decoding and shortcut reliance on irrelevant anatomical r",
+      "first_sent": "2026-11-30",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-11-30",
       "stars_int": 0
     },
     "hf:paper:2611.33010": {
@@ -1491,6 +1582,15 @@
       "sent_date": "2026-11-19",
       "stars_int": 60008
     },
+    "kajisho5/ffmpeg-skill": {
+      "desc_en": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "first_sent": "2026-11-30",
+      "pushed_at": "2026-11-30T00:38:29Z",
+      "release_tag": "v4.37.0",
+      "repushed": false,
+      "sent_date": "2026-11-30",
+      "stars_int": 12667
+    },
     "louislam/uptime-kuma": {
       "desc_en": "A fancy self-hosted monitoring tool",
       "pushed_at": "2026-11-14T00:04:41Z",
@@ -1514,10 +1614,12 @@
     },
     "meta/astryx": {
       "desc_en": "An open source design system that's fully customizable and agent ready",
-      "pushed_at": "2026-11-15T23:20:55Z",
-      "release_tag": "v0.7.16",
-      "sent_date": "2026-11-16",
-      "stars_int": 28821
+      "first_sent": "2026-11-30",
+      "pushed_at": "2026-11-30T00:57:39Z",
+      "release_tag": "v0.7.17",
+      "repushed": false,
+      "sent_date": "2026-11-30",
+      "stars_int": 33880
     },
     "milind-soni/OpenMausBot": {
       "desc_en": "Open-source Grok Bot alternative with a virtual machine that bots can use",
@@ -1575,6 +1677,15 @@
       "sent_date": "2026-11-29",
       "stars_int": 329146
     },
+    "obsidianmd/obsidian-skills": {
+      "desc_en": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+      "first_sent": "2026-11-30",
+      "pushed_at": "2026-11-26T17:50:16Z",
+      "release_tag": "1.2.3",
+      "repushed": false,
+      "sent_date": "2026-11-30",
+      "stars_int": 55047
+    },
     "openai/codex-security": {
       "desc_en": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
       "pushed_at": "2026-11-14T02:38:56Z",
@@ -1591,10 +1702,12 @@
     },
     "pookjw/HermesEnabler": {
       "desc_en": "Enable Hermès Watch Faces on any Apple Watch devices",
-      "pushed_at": "2026-11-13T01:55:40Z",
-      "release_tag": "1.5.3",
-      "sent_date": "2026-11-13",
-      "stars_int": 1578
+      "first_sent": "2026-11-30",
+      "pushed_at": "2026-11-29T12:29:48Z",
+      "release_tag": "1.6.4",
+      "repushed": false,
+      "sent_date": "2026-11-30",
+      "stars_int": 2639
     },
     "prometheus/prometheus": {
       "desc_en": "The Prometheus monitoring system and time series database.",
@@ -1668,10 +1781,12 @@
     },
     "tradermonty/claude-trading-skills": {
       "desc_en": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "pushed_at": "2026-11-16T23:23:52Z",
+      "first_sent": "2026-11-30",
+      "pushed_at": "2026-11-29T16:08:32Z",
       "release_tag": "",
-      "sent_date": "2026-11-17",
-      "stars_int": 6366
+      "repushed": false,
+      "sent_date": "2026-11-30",
+      "stars_int": 9064
     },
     "vercel-labs/agent-browser": {
       "desc_en": "Browser automation CLI for AI agents",
@@ -1689,10 +1804,12 @@
     },
     "we-promise/sure": {
       "desc_en": "The personal finance app for everyone (by everyone)",
-      "pushed_at": "2026-11-15T01:04:59Z",
-      "release_tag": "v0.7.6-hotfix.1",
-      "sent_date": "2026-11-15",
-      "stars_int": 15342
+      "first_sent": "2026-11-30",
+      "pushed_at": "2026-11-30T01:06:31Z",
+      "release_tag": "v0.7.6-hotfix.2",
+      "repushed": false,
+      "sent_date": "2026-11-30",
+      "stars_int": 18454
     },
     "zhouxiaoka/autoclip": {
       "desc_en": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
