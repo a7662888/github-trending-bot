@@ -1,5 +1,14 @@
 {
   "records": {
+    "AgriciDaniel/claude-seo": {
+      "desc_en": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
+      "first_sent": "2026-12-02",
+      "pushed_at": "2026-12-01T02:24:56Z",
+      "release_tag": "v2.7.1",
+      "repushed": false,
+      "sent_date": "2026-12-02",
+      "stars_int": 34157
+    },
     "ChromeDevTools/chrome-devtools-mcp": {
       "desc_en": "Chrome DevTools for coding agents",
       "first_sent": "2026-11-30",
@@ -340,11 +349,29 @@
       "sent_date": "2026-11-08",
       "stars_int": 23523
     },
+    "heygen-com/hyperframes": {
+      "desc_en": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "first_sent": "2026-12-02",
+      "pushed_at": "2026-12-02T15:34:40Z",
+      "release_tag": "v0.10.10",
+      "repushed": false,
+      "sent_date": "2026-12-02",
+      "stars_int": 94559
+    },
     "hf:model:Aleph-Alpha/Kolibri-1.1": {
       "desc_en": "",
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-25",
+      "stars_int": 0
+    },
+    "hf:model:Amazon-FMR/Ergo": {
+      "desc_en": "",
+      "first_sent": "2026-12-02",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-02",
       "stars_int": 0
     },
     "hf:model:AngelSlim/Hy4-flash-GGUF": {
@@ -544,9 +571,11 @@
     },
     "hf:model:baidu/ERNIE-5.5-Flash-Preview": {
       "desc_en": "",
+      "first_sent": "2026-12-02",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-24",
+      "repushed": false,
+      "sent_date": "2026-12-02",
       "stars_int": 0
     },
     "hf:model:bharatgenai/Patram1.5-7B": {
@@ -662,6 +691,15 @@
       "sent_date": "2026-11-22",
       "stars_int": 0
     },
+    "hf:model:migtissera/Tess-4.5-26B-A3B": {
+      "desc_en": "",
+      "first_sent": "2026-12-02",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-02",
+      "stars_int": 0
+    },
     "hf:model:mlx-community/Inkling-2-Mini-oQ4e-mtp": {
       "desc_en": "",
       "pushed_at": "",
@@ -722,6 +760,15 @@
       "sent_date": "2026-11-30",
       "stars_int": 0
     },
+    "hf:model:oracomputing/Inkling-2-Mini-Ora-GGUF": {
+      "desc_en": "",
+      "first_sent": "2026-12-02",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-02",
+      "stars_int": 0
+    },
     "hf:model:peasantsmith/Hy4-Flash-Maya-GGUF": {
       "desc_en": "",
       "pushed_at": "",
@@ -754,9 +801,11 @@
     },
     "hf:model:strata-engine/Inkling-2-Mini-Strata": {
       "desc_en": "",
+      "first_sent": "2026-12-02",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-24",
+      "repushed": false,
+      "sent_date": "2026-12-02",
       "stars_int": 0
     },
     "hf:model:surogate/Surogate3.7-35B-A3B": {
@@ -1444,6 +1493,51 @@
       "sent_date": "2026-12-01",
       "stars_int": 0
     },
+    "hf:paper:2611.41434": {
+      "desc_en": "Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these risks in long-horizon agent tasks. Specif",
+      "first_sent": "2026-12-02",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-02",
+      "stars_int": 0
+    },
+    "hf:paper:2611.41901": {
+      "desc_en": "A framework organizes environment evolution around traceable training targets to enable data-centric recursive self-improvement for tool-using agents, improving target model performance on several benchmarks.",
+      "first_sent": "2026-12-02",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-02",
+      "stars_int": 0
+    },
+    "hf:paper:2612.02084": {
+      "desc_en": "Sage-Interaction is an interaction omni-model that supports real-time full-duplex conversation while asynchronously delegating longer tasks to a backend, trained with a role-playing multi-agent system and asymmetric audio-video supervision.",
+      "first_sent": "2026-12-02",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-02",
+      "stars_int": 0
+    },
+    "hf:paper:2612.02356": {
+      "desc_en": "Sage-Med-Harness assembles and verifies reusable medical AI agents from a standardized component ecosystem and relation graph, enabling strong performance on viral genomics and pathology tasks.",
+      "first_sent": "2026-12-02",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-02",
+      "stars_int": 0
+    },
+    "hf:paper:2612.02442": {
+      "desc_en": "A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.",
+      "first_sent": "2026-12-02",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-02",
+      "stars_int": 0
+    },
     "hf:space:0ppxnhximxr/snapref": {
       "desc_en": "SnapRef v2a, multiple references and your choice of style",
       "pushed_at": "",
@@ -1503,10 +1597,12 @@
       "stars_int": 0
     },
     "hf:space:amisima/Wan_2.2_I2V_Studio": {
-      "desc_en": "NEW: LoRA size guard, CPU downloads & AI scene planning",
+      "desc_en": "Wan 2.2 image-to-video with LoRAs, scene planner & audio",
+      "first_sent": "2026-12-02",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-21",
+      "repushed": false,
+      "sent_date": "2026-12-02",
       "stars_int": 0
     },
     "hf:space:black-forest-labs/flux-3-image-klein": {
@@ -1542,6 +1638,15 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-18",
+      "stars_int": 0
+    },
+    "hf:space:hugging-apps/inkling-2-mini-3d-coder": {
+      "desc_en": "Text to interactive Three.js 3D scenes",
+      "first_sent": "2026-12-02",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-02",
       "stars_int": 0
     },
     "hf:space:hugging-apps/juggernaut-moss-turbo": {
@@ -1641,9 +1746,11 @@
     },
     "hf:space:prithivMLmods/flux-3-image-klein-loras-fast": {
       "desc_en": "Collection of FLUX.3 Image Klein LoRAs",
+      "first_sent": "2026-12-02",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-24",
+      "repushed": false,
+      "sent_date": "2026-12-02",
       "stars_int": 0
     },
     "hf:space:r3gm/wan2-2-fp8da-aoti-preview": {
@@ -1669,9 +1776,11 @@
     },
     "hf:space:trellis-community/TRELLIS": {
       "desc_en": "Scalable and Versatile 3D Generation from images",
+      "first_sent": "2026-12-02",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-24",
+      "repushed": false,
+      "sent_date": "2026-12-02",
       "stars_int": 0
     },
     "hf:space:zerogpu-aoti/wan2-2-fp8da-aoti-faster": {
@@ -1773,10 +1882,12 @@
     },
     "nginx/nginx": {
       "desc_en": "The official NGINX Open Source repository.",
-      "pushed_at": "2026-11-23T15:12:01Z",
+      "first_sent": "2026-12-02",
+      "pushed_at": "2026-11-27T15:22:15Z",
       "release_tag": "release-1.31.10",
-      "sent_date": "2026-11-24",
-      "stars_int": 33081
+      "repushed": false,
+      "sent_date": "2026-12-02",
+      "stars_int": 34228
     },
     "nodejs/node": {
       "desc_en": "Node.js JavaScript runtime ✨🐢🚀✨",
@@ -1817,10 +1928,12 @@
     },
     "openvinotoolkit/openvino": {
       "desc_en": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-      "pushed_at": "2026-11-27T01:33:22Z",
-      "release_tag": "2026.4.1",
-      "sent_date": "2026-11-27",
-      "stars_int": 12832
+      "first_sent": "2026-11-27",
+      "pushed_at": "2026-12-02T15:22:49Z",
+      "release_tag": "2026.5.0",
+      "repushed": true,
+      "sent_date": "2026-12-02",
+      "stars_int": 13561
     },
     "pbakaus/impeccable": {
       "desc_en": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
@@ -1879,10 +1992,12 @@
     },
     "sherlock-project/sherlock": {
       "desc_en": "Hunt down social media accounts by username across social networks",
-      "pushed_at": "2026-11-15T05:13:15Z",
+      "first_sent": "2026-12-02",
+      "pushed_at": "2026-12-02T05:16:35Z",
       "release_tag": "v0.16.2",
-      "sent_date": "2026-11-16",
-      "stars_int": 112463
+      "repushed": false,
+      "sent_date": "2026-12-02",
+      "stars_int": 120310
     },
     "sveltejs/svelte": {
       "desc_en": "web development for the rest of us",
@@ -1932,10 +2047,12 @@
     },
     "vercel-labs/agent-browser": {
       "desc_en": "Browser automation CLI for AI agents",
-      "pushed_at": "2026-11-15T12:43:23Z",
-      "release_tag": "v0.43.0",
-      "sent_date": "2026-11-16",
-      "stars_int": 51599
+      "first_sent": "2026-12-02",
+      "pushed_at": "2026-12-02T08:33:14Z",
+      "release_tag": "v0.45.0",
+      "repushed": false,
+      "sent_date": "2026-12-02",
+      "stars_int": 55108
     },
     "vercel-labs/agent-desktop": {
       "desc_en": "Computer use CLI for AI agents",
