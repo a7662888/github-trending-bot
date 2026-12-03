@@ -80,6 +80,15 @@
       "sent_date": "2026-12-01",
       "stars_int": 10816
     },
+    "Jakeschincariol/replica-skill": {
+      "desc_en": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
+      "first_sent": "2026-12-04",
+      "pushed_at": "2026-10-03T12:07:53Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-04",
+      "stars_int": 11318
+    },
     "JuliusBrussee/caveman": {
       "desc_en": "🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.",
       "pushed_at": "2026-11-15T07:19:16Z",
@@ -265,10 +274,12 @@
     },
     "cursor/plugins": {
       "desc_en": "Cursor plugin specification and official plugins",
-      "pushed_at": "2026-11-25T23:42:15Z",
+      "first_sent": "2026-12-04",
+      "pushed_at": "2026-12-03T19:51:10Z",
       "release_tag": "",
-      "sent_date": "2026-11-26",
-      "stars_int": 19551
+      "repushed": false,
+      "sent_date": "2026-12-04",
+      "stars_int": 21347
     },
     "dream-num/univer": {
       "desc_en": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
@@ -288,10 +299,12 @@
     },
     "elementalsouls/Claude-BugHunter": {
       "desc_en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "pushed_at": "2026-11-28T22:47:16Z",
+      "first_sent": "2026-11-29",
+      "pushed_at": "2026-12-03T08:56:13Z",
       "release_tag": "v2.1",
-      "sent_date": "2026-11-29",
-      "stars_int": 27339
+      "repushed": true,
+      "sent_date": "2026-12-04",
+      "stars_int": 34278
     },
     "firecrawl/firecrawl": {
       "desc_en": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
@@ -502,6 +515,15 @@
       "sent_date": "2026-11-25",
       "stars_int": 0
     },
+    "hf:model:MinimaLabs/KLM-1.6-Chat": {
+      "desc_en": "",
+      "first_sent": "2026-12-04",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-04",
+      "stars_int": 0
+    },
     "hf:model:NousResearch/Arete-27B": {
       "desc_en": "",
       "pushed_at": "",
@@ -567,6 +589,15 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-27",
+      "stars_int": 0
+    },
+    "hf:model:allenai/DR-Tulu2-4B": {
+      "desc_en": "",
+      "first_sent": "2026-12-04",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-04",
       "stars_int": 0
     },
     "hf:model:baidu/ERNIE-5.5-Flash-Preview": {
@@ -700,6 +731,15 @@
       "sent_date": "2026-12-02",
       "stars_int": 0
     },
+    "hf:model:migtissera/Tess-4.5-26B-A3B-GGUF": {
+      "desc_en": "",
+      "first_sent": "2026-12-04",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-04",
+      "stars_int": 0
+    },
     "hf:model:mlx-community/Inkling-2-Mini-oQ4e-mtp": {
       "desc_en": "",
       "pushed_at": "",
@@ -760,6 +800,15 @@
       "sent_date": "2026-11-30",
       "stars_int": 0
     },
+    "hf:model:openbmb/MiniCPM5-15B-A2.5B": {
+      "desc_en": "",
+      "first_sent": "2026-12-04",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-04",
+      "stars_int": 0
+    },
     "hf:model:oracomputing/Inkling-2-Mini-Ora-GGUF": {
       "desc_en": "",
       "first_sent": "2026-12-02",
@@ -778,9 +827,11 @@
     },
     "hf:model:prism-ml/Ternary-Bonsai-2.5-27B-GGUF": {
       "desc_en": "",
+      "first_sent": "2026-12-04",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-25",
+      "repushed": false,
+      "sent_date": "2026-12-04",
       "stars_int": 0
     },
     "hf:model:sensenova/SenseNova-Loop-9B": {
@@ -1466,6 +1517,15 @@
       "sent_date": "2026-12-01",
       "stars_int": 0
     },
+    "hf:paper:2611.36706": {
+      "desc_en": "Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunities for learning memory management policies. However, memory policy learning typically relies on a har",
+      "first_sent": "2026-12-04",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-04",
+      "stars_int": 0
+    },
     "hf:paper:2611.37932": {
       "desc_en": "Mundo is a customizable world model that uses editable scene programs to separate object layout and physical properties from appearance, enabling controllable physical simulation and video generation that improves 3D proxy reconstruction and camera-controlled video generation.",
       "first_sent": "2026-12-01",
@@ -1511,6 +1571,33 @@
       "sent_date": "2026-12-02",
       "stars_int": 0
     },
+    "hf:paper:2612.01413": {
+      "desc_en": "A new full-cycle game-production benchmark evaluates large language models and multimodal generative systems across construction, asset generation, and playtesting, showing that current models cannot reliably produce complete complex games.",
+      "first_sent": "2026-12-04",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-04",
+      "stars_int": 0
+    },
+    "hf:paper:2612.01681": {
+      "desc_en": "Self-Context is a graph-based framework that enables an LLM to manage its own context through editable working graphs and fold/unfold history summaries, improving long-horizon agent performance and interaction efficiency.",
+      "first_sent": "2026-12-04",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-04",
+      "stars_int": 0
+    },
+    "hf:paper:2612.02018": {
+      "desc_en": "A benchmark with three proxy levels evaluates how code agents and omni-reference video models interact in agentic 3D previsualization for controllable video generation.",
+      "first_sent": "2026-12-04",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-04",
+      "stars_int": 0
+    },
     "hf:paper:2612.02084": {
       "desc_en": "Sage-Interaction is an interaction omni-model that supports real-time full-duplex conversation while asynchronously delegating longer tasks to a backend, trained with a role-playing multi-agent system and asymmetric audio-video supervision.",
       "first_sent": "2026-12-02",
@@ -1536,6 +1623,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-02",
+      "stars_int": 0
+    },
+    "hf:paper:2612.04169": {
+      "desc_en": "DriveBlox is a driving video diffusion model conditioned on a code-defined blocks world that enables precise instance and ego-motion control and long-rollout consistency through instance-level KV caching.",
+      "first_sent": "2026-12-04",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-04",
       "stars_int": 0
     },
     "hf:space:0ppxnhximxr/snapref": {
@@ -1571,6 +1667,15 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-27",
+      "stars_int": 0
+    },
+    "hf:space:Saravutw/WAN2.2_I2V_LIGHTNING_4-8step_custom": {
+      "desc_en": "",
+      "first_sent": "2026-12-04",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-04",
       "stars_int": 0
     },
     "hf:space:TabArena/leaderboard": {
@@ -1679,9 +1784,11 @@
     },
     "hf:space:kulkas2pintu/QWEN_EDIT_IMAGE": {
       "desc_en": "AnyPose pose still with a strong pose-reference lock",
+      "first_sent": "2026-12-04",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-25",
+      "repushed": false,
+      "sent_date": "2026-12-04",
       "stars_int": 0
     },
     "hf:space:kulkas2pintu/kv-i2v": {
@@ -1803,6 +1910,15 @@
       "release_tag": "v2",
       "sent_date": "2026-11-27",
       "stars_int": 71688
+    },
+    "jiwoochris/artex-global": {
+      "desc_en": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
+      "first_sent": "2026-12-04",
+      "pushed_at": "2026-11-19T15:55:08Z",
+      "release_tag": "v0.3.15-global.1",
+      "repushed": false,
+      "sent_date": "2026-12-04",
+      "stars_int": 5764
     },
     "jquery/jquery": {
       "desc_en": "jQuery JavaScript Library",
