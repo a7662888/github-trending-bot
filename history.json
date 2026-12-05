@@ -9,6 +9,15 @@
       "sent_date": "2026-12-02",
       "stars_int": 34157
     },
+    "BitterSecurity/Decepticon": {
+      "desc_en": "Autonomous Hacking Agent for Red Team",
+      "first_sent": "2026-12-05",
+      "pushed_at": "2026-12-05T01:34:37Z",
+      "release_tag": "v2.2.2",
+      "repushed": false,
+      "sent_date": "2026-12-05",
+      "stars_int": 7208
+    },
     "ChromeDevTools/chrome-devtools-mcp": {
       "desc_en": "Chrome DevTools for coding agents",
       "first_sent": "2026-11-30",
@@ -70,6 +79,15 @@
       "repushed": false,
       "sent_date": "2026-12-01",
       "stars_int": 64687
+    },
+    "Infisical/infisical": {
+      "desc_en": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "first_sent": "2026-12-05",
+      "pushed_at": "2026-12-05T01:45:13Z",
+      "release_tag": "v0.167.23",
+      "repushed": false,
+      "sent_date": "2026-12-05",
+      "stars_int": 31385
     },
     "Jakeschincariol/instagram-agent-skill": {
       "desc_en": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
@@ -133,6 +151,15 @@
       "sent_date": "2026-11-15",
       "stars_int": 30430
     },
+    "TauricResearch/TradingAgents": {
+      "desc_en": "TradingAgents: Towards Agentic Finance Research",
+      "first_sent": "2026-12-05",
+      "pushed_at": "2026-12-04T19:03:17Z",
+      "release_tag": "v1.0.2",
+      "repushed": false,
+      "sent_date": "2026-12-05",
+      "stars_int": 125133
+    },
     "Tencent/LoopForge": {
       "desc_en": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
       "pushed_at": "2026-11-17T17:57:53Z",
@@ -153,6 +180,15 @@
       "release_tag": "v0.1.2026.11.28",
       "sent_date": "2026-11-28",
       "stars_int": 16150
+    },
+    "Universidade-Livre/ciencia-da-computacao": {
+      "desc_en": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "first_sent": "2026-12-05",
+      "pushed_at": "2026-05-20T23:56:38Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-05",
+      "stars_int": 21317
     },
     "XiaoYouChR/Ghost-Downloader-3": {
       "desc_en": "The only downloader you need. 下载器的集大成者。",
@@ -198,12 +234,30 @@
       "sent_date": "2026-11-28",
       "stars_int": 56906
     },
+    "andrewyng/openworker": {
+      "desc_en": "No description",
+      "first_sent": "2026-12-05",
+      "pushed_at": "2026-12-04T06:07:15Z",
+      "release_tag": "v0.3.1",
+      "repushed": false,
+      "sent_date": "2026-12-05",
+      "stars_int": 20428
+    },
     "anthropics/claude-quickstarts": {
       "desc_en": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
       "pushed_at": "2026-11-06T19:37:57Z",
       "release_tag": "",
       "sent_date": "2026-11-09",
       "stars_int": 19459
+    },
+    "anthropics/formal-math": {
+      "desc_en": "No description",
+      "first_sent": "2026-12-05",
+      "pushed_at": "2026-12-02T18:17:04Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-05",
+      "stars_int": 1920
     },
     "anthropics/skills": {
       "desc_en": "Public repository for Agent Skills",
@@ -248,6 +302,15 @@
       "release_tag": "v0.29.7",
       "sent_date": "2026-11-29",
       "stars_int": 15563
+    },
+    "bitcoin/bitcoin": {
+      "desc_en": "Bitcoin Core integration/staging tree",
+      "first_sent": "2026-12-05",
+      "pushed_at": "2026-12-04T16:36:47Z",
+      "release_tag": "v32.1",
+      "repushed": false,
+      "sent_date": "2026-12-05",
+      "stars_int": 91041
     },
     "block/buzz": {
       "desc_en": "A hive mind communication platform",
@@ -452,9 +515,11 @@
     },
     "hf:model:ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF": {
       "desc_en": "",
+      "first_sent": "2026-12-05",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-27",
+      "repushed": false,
+      "sent_date": "2026-12-05",
       "stars_int": 0
     },
     "hf:model:ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF": {
@@ -506,6 +571,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-11-30",
+      "stars_int": 0
+    },
+    "hf:model:LumineResearch/Lumine2": {
+      "desc_en": "",
+      "first_sent": "2026-12-05",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-05",
       "stars_int": 0
     },
     "hf:model:MemTensor/MemT-1.0-Pro": {
@@ -632,6 +706,15 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-24",
+      "stars_int": 0
+    },
+    "hf:model:google/medgemma-2-26B-A4B-it": {
+      "desc_en": "",
+      "first_sent": "2026-12-05",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-05",
       "stars_int": 0
     },
     "hf:model:harness-hub/Qwen3.8-27B-opencode-adapted": {
@@ -834,6 +917,15 @@
       "sent_date": "2026-12-04",
       "stars_int": 0
     },
+    "hf:model:salesforce-sovereign-intelligence/SOV-Omni-1-Mini": {
+      "desc_en": "",
+      "first_sent": "2026-12-05",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-05",
+      "stars_int": 0
+    },
     "hf:model:sensenova/SenseNova-Loop-9B": {
       "desc_en": "",
       "pushed_at": "",
@@ -920,6 +1012,15 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-29",
+      "stars_int": 0
+    },
+    "hf:model:unsloth/Qwen4-35B-A3B-GGUF": {
+      "desc_en": "",
+      "first_sent": "2026-12-05",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-05",
       "stars_int": 0
     },
     "hf:model:voyager-so/shot-reader-8b": {
@@ -1571,6 +1672,15 @@
       "sent_date": "2026-12-02",
       "stars_int": 0
     },
+    "hf:paper:2612.00725": {
+      "desc_en": "PuzzleMixEscape is an interactive 3D escape-room benchmark that reveals frontier multimodal large language models struggle with long-horizon exploration and multi-stage reasoning, and CoordMem, an evidence-grounded memory architecture, improves performance by selectively surfacing task-relevant context.",
+      "first_sent": "2026-12-05",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-05",
+      "stars_int": 0
+    },
     "hf:paper:2612.01413": {
       "desc_en": "A new full-cycle game-production benchmark evaluates large language models and multimodal generative systems across construction, asset generation, and playtesting, showing that current models cannot reliably produce complete complex games.",
       "first_sent": "2026-12-04",
@@ -1634,6 +1744,42 @@
       "sent_date": "2026-12-04",
       "stars_int": 0
     },
+    "hf:paper:2612.04357": {
+      "desc_en": "Grounded Policy Learning uses reinforcement learning with counterfactual screen pairs to make computer-use agents ground their actions in the current screen, improving task success and screen sensitivity.",
+      "first_sent": "2026-12-05",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-05",
+      "stars_int": 0
+    },
+    "hf:paper:2612.05086": {
+      "desc_en": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. ",
+      "first_sent": "2026-12-05",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-05",
+      "stars_int": 0
+    },
+    "hf:paper:2612.05163": {
+      "desc_en": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce ",
+      "first_sent": "2026-12-05",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-05",
+      "stars_int": 0
+    },
+    "hf:paper:2612.06322": {
+      "desc_en": "An AI agent that writes and executes sample-specific programs at test time improves geometric perception tasks such as pose estimation, point tracking, and view synthesis without task-specific training.",
+      "first_sent": "2026-12-05",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-05",
+      "stars_int": 0
+    },
     "hf:space:0ppxnhximxr/snapref": {
       "desc_en": "SnapRef v2a, multiple references and your choice of style",
       "pushed_at": "",
@@ -1664,9 +1810,11 @@
     },
     "hf:space:RioShiina/ImageGen": {
       "desc_en": "Multi-task image generator with dynamic, chainable workflows",
+      "first_sent": "2026-12-05",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-27",
+      "repushed": false,
+      "sent_date": "2026-12-05",
       "stars_int": 0
     },
     "hf:space:Saravutw/WAN2.2_I2V_LIGHTNING_4-8step_custom": {
@@ -1892,9 +2040,11 @@
     },
     "hf:space:zerogpu-aoti/wan2-2-fp8da-aoti-faster": {
       "desc_en": "generate a video from an image with a text prompt",
+      "first_sent": "2026-12-05",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-27",
+      "repushed": false,
+      "sent_date": "2026-12-05",
       "stars_int": 0
     },
     "homeassistant-ai/ha-mcp": {
@@ -1945,10 +2095,12 @@
     },
     "mattpocock/skills": {
       "desc_en": "Skills for Real Engineers. Straight from my .agents directory.",
-      "pushed_at": "2026-11-09T14:03:07Z",
+      "first_sent": "2026-12-05",
+      "pushed_at": "2026-12-04T20:12:35Z",
       "release_tag": "v1.3.2",
-      "sent_date": "2026-11-11",
-      "stars_int": 320994
+      "repushed": false,
+      "sent_date": "2026-12-05",
+      "stars_int": 339571
     },
     "max-sixty/worktrunk": {
       "desc_en": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
@@ -2092,6 +2244,15 @@
       "sent_date": "2026-11-11",
       "stars_int": 6362
     },
+    "ravindu644/Droidspaces-OSS": {
+      "desc_en": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "first_sent": "2026-12-05",
+      "pushed_at": "2026-12-04T09:21:24Z",
+      "release_tag": "v7.2.0",
+      "repushed": false,
+      "sent_date": "2026-12-05",
+      "stars_int": 3089
+    },
     "ruvnet/RuView": {
       "desc_en": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "pushed_at": "2026-11-10T01:55:38Z",
@@ -2137,6 +2298,15 @@
       "repushed": false,
       "sent_date": "2026-12-01",
       "stars_int": 121008
+    },
+    "thesysdev/openui": {
+      "desc_en": "The Open Standard for Generative UI",
+      "first_sent": "2026-12-05",
+      "pushed_at": "2026-12-05T01:28:36Z",
+      "release_tag": "@openuidev/devtools@0.3.2",
+      "repushed": false,
+      "sent_date": "2026-12-05",
+      "stars_int": 17226
     },
     "toeverything/AFFiNE": {
       "desc_en": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
