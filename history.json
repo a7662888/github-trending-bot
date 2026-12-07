@@ -178,6 +178,15 @@
       "sent_date": "2026-11-15",
       "stars_int": 30430
     },
+    "RinDig/icm-architect": {
+      "desc_en": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "first_sent": "2026-12-07",
+      "pushed_at": "2026-10-24T02:19:43Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-07",
+      "stars_int": 7326
+    },
     "TauricResearch/TradingAgents": {
       "desc_en": "TradingAgents: Towards Agentic Finance Research",
       "first_sent": "2026-12-05",
@@ -400,12 +409,12 @@
     },
     "elementalsouls/Claude-BugHunter": {
       "desc_en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "first_sent": "2026-11-29",
-      "pushed_at": "2026-12-03T08:56:13Z",
+      "first_sent": "2026-12-07",
+      "pushed_at": "2026-12-06T04:27:17Z",
       "release_tag": "v2.1",
-      "repushed": true,
-      "sent_date": "2026-12-04",
-      "stars_int": 34278
+      "repushed": false,
+      "sent_date": "2026-12-07",
+      "stars_int": 35917
     },
     "figma/mcp-server-guide": {
       "desc_en": "A guide on how to use the Figma MCP server",
@@ -462,10 +471,12 @@
     },
     "google-labs-code/stitch-skills": {
       "desc_en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "pushed_at": "2026-11-28T19:39:59Z",
+      "first_sent": "2026-12-07",
+      "pushed_at": "2026-12-05T20:55:06Z",
       "release_tag": "v1.0",
-      "sent_date": "2026-11-29",
-      "stars_int": 13915
+      "repushed": false,
+      "sent_date": "2026-12-07",
+      "stars_int": 16975
     },
     "google-research/paper-orchestra": {
       "desc_en": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
@@ -698,6 +709,15 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-28",
+      "stars_int": 0
+    },
+    "hf:model:RecursiveSI/flint-v1.1": {
+      "desc_en": "",
+      "first_sent": "2026-12-07",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-07",
       "stars_int": 0
     },
     "hf:model:XingChen-AGI/Xing4.1-Preview-NVFP4": {
@@ -986,6 +1006,15 @@
       "sent_date": "2026-12-04",
       "stars_int": 0
     },
+    "hf:model:openbmb/MiniCPM5-15B-A2.5B-GGUF": {
+      "desc_en": "",
+      "first_sent": "2026-12-07",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-07",
+      "stars_int": 0
+    },
     "hf:model:oracomputing/Inkling-2-Mini-Ora-GGUF": {
       "desc_en": "",
       "first_sent": "2026-12-02",
@@ -1009,6 +1038,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-04",
+      "stars_int": 0
+    },
+    "hf:model:qvac/VisionPsy2-850M-GGUF": {
+      "desc_en": "",
+      "first_sent": "2026-12-07",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-07",
       "stars_int": 0
     },
     "hf:model:salesforce-sovereign-intelligence/SOV-Omni-1-Mini": {
@@ -1068,9 +1106,11 @@
     },
     "hf:model:thinkingmachines/Inkling-2-Mini": {
       "desc_en": "",
+      "first_sent": "2026-12-07",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-29",
+      "repushed": false,
+      "sent_date": "2026-12-07",
       "stars_int": 0
     },
     "hf:model:thinkingmachines/Inkling-2-Small": {
@@ -1089,9 +1129,11 @@
     },
     "hf:model:unsloth/Inkling-2-Mini-GGUF": {
       "desc_en": "",
+      "first_sent": "2026-12-07",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-29",
+      "repushed": false,
+      "sent_date": "2026-12-07",
       "stars_int": 0
     },
     "hf:model:unsloth/Qwen3.8-27B-GGUF": {
@@ -1682,6 +1724,15 @@
       "sent_date": "2026-11-29",
       "stars_int": 0
     },
+    "hf:paper:2611.34778": {
+      "desc_en": "Recent vision-language models (VLMs) can act as robot-use agents that understand diverse scenes and control robots through policy code and tools. However, they predict 3D gripper poses poorly even with extended reasoning, struggling with precise manipulation. Vision-language-action (VLA) and world-a",
+      "first_sent": "2026-12-07",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-07",
+      "stars_int": 0
+    },
     "hf:paper:2611.34813": {
       "desc_en": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the visual medium, unfoldi",
       "pushed_at": "",
@@ -1766,6 +1817,15 @@
       "sent_date": "2026-12-02",
       "stars_int": 0
     },
+    "hf:paper:2611.41695": {
+      "desc_en": "Dynamics-Claw maintains an event-and-object-aware 4D state graph and uses observation and query loops around a frozen vision-language model to track and answer questions about objects in streaming egocentric video, achieving top accuracy on three benchmarks.",
+      "first_sent": "2026-12-07",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-07",
+      "stars_int": 0
+    },
     "hf:paper:2611.41901": {
       "desc_en": "A framework organizes environment evolution around traceable training targets to enable data-centric recursive self-improvement for tool-using agents, improving target model performance on several benchmarks.",
       "first_sent": "2026-12-02",
@@ -1818,6 +1878,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-02",
+      "stars_int": 0
+    },
+    "hf:paper:2612.02332": {
+      "desc_en": "We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, Lumine 2 pairs a 24-second recent history with a multi-minute episodic history. To",
+      "first_sent": "2026-12-07",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-07",
       "stars_int": 0
     },
     "hf:paper:2612.02356": {
@@ -1874,6 +1943,15 @@
       "sent_date": "2026-12-05",
       "stars_int": 0
     },
+    "hf:paper:2612.04874": {
+      "desc_en": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking that can cause serious problems in real software",
+      "first_sent": "2026-12-07",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-07",
+      "stars_int": 0
+    },
     "hf:paper:2612.05086": {
       "desc_en": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. ",
       "first_sent": "2026-12-05",
@@ -1910,6 +1988,15 @@
       "sent_date": "2026-12-06",
       "stars_int": 0
     },
+    "hf:paper:2612.06161": {
+      "desc_en": "NetHack+ upgrades the NetHack environment with configurable difficulty, checkpointing, and modern LLM interfaces, and introduces a checkpoint-based exploration method that improves balanced dungeon progression across several benchmarks.",
+      "first_sent": "2026-12-07",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-07",
+      "stars_int": 0
+    },
     "hf:paper:2612.06322": {
       "desc_en": "An AI agent that writes and executes sample-specific programs at test time improves geometric perception tasks such as pose estimation, point tracking, and view synthesis without task-specific training.",
       "first_sent": "2026-12-05",
@@ -1931,6 +2018,15 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-16",
+      "stars_int": 0
+    },
+    "hf:space:Hittler-AI/FLUX.2-Klein-Multi-LoRA": {
+      "desc_en": "Use multiple FLUX.2-Klein LoRAs",
+      "first_sent": "2026-12-07",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-07",
       "stars_int": 0
     },
     "hf:space:JCisHERE/wan2-2-i2v-v3": {
@@ -2164,9 +2260,11 @@
     },
     "hf:space:r3gm/wan2-2-fp8da-aoti-preview": {
       "desc_en": "generate a video from an image with a text prompt",
+      "first_sent": "2026-12-07",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-25",
+      "repushed": false,
+      "sent_date": "2026-12-07",
       "stars_int": 0
     },
     "hf:space:someone-in-the-world/FireRed-ImageEdit-Japanese": {
@@ -2210,6 +2308,15 @@
       "sent_date": "2026-11-12",
       "stars_int": 7441
     },
+    "jesdga95/basalt": {
+      "desc_en": "Local inference engine optimized for NVIDIA Blackwell",
+      "first_sent": "2026-12-07",
+      "pushed_at": "2026-12-07T01:10:16Z",
+      "release_tag": "v0.7.1",
+      "repushed": false,
+      "sent_date": "2026-12-07",
+      "stars_int": 3420
+    },
     "jingyaogong/minimind": {
       "desc_en": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "pushed_at": "2026-11-26T08:55:11Z",
@@ -2250,6 +2357,15 @@
       "repushed": false,
       "sent_date": "2026-11-30",
       "stars_int": 12667
+    },
+    "kunkundi/crossdesk": {
+      "desc_en": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "first_sent": "2026-12-07",
+      "pushed_at": "2026-12-06T19:21:39Z",
+      "release_tag": "v1.7.8-1-20261201",
+      "repushed": false,
+      "sent_date": "2026-12-07",
+      "stars_int": 12067
     },
     "louislam/uptime-kuma": {
       "desc_en": "A fancy self-hosted monitoring tool",
@@ -2300,11 +2416,13 @@
       "stars_int": 8617
     },
     "mvanhorn/last30days-skill": {
-      "desc_en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "pushed_at": "2026-11-28T18:29:07Z",
-      "release_tag": "v4.8.1",
-      "sent_date": "2026-11-29",
-      "stars_int": 76870
+      "desc_en": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "first_sent": "2026-12-07",
+      "pushed_at": "2026-12-06T18:42:15Z",
+      "release_tag": "v4.9.0",
+      "repushed": false,
+      "sent_date": "2026-12-07",
+      "stars_int": 81458
     },
     "n8n-io/nod": {
       "desc_en": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
@@ -2338,10 +2456,12 @@
     },
     "obra/superpowers": {
       "desc_en": "An agentic skills framework & software development methodology that works.",
+      "first_sent": "2026-12-07",
       "pushed_at": "2026-11-28T05:13:56Z",
       "release_tag": "v7.0.2",
-      "sent_date": "2026-11-29",
-      "stars_int": 329146
+      "repushed": false,
+      "sent_date": "2026-12-07",
+      "stars_int": 333917
     },
     "obsidianmd/obsidian-skills": {
       "desc_en": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
@@ -2450,6 +2570,15 @@
       "sent_date": "2026-12-02",
       "stars_int": 120310
     },
+    "stablyai/orca": {
+      "desc_en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "first_sent": "2026-12-07",
+      "pushed_at": "2026-12-07T01:12:42Z",
+      "release_tag": "v1.4.293",
+      "repushed": false,
+      "sent_date": "2026-12-07",
+      "stars_int": 160271
+    },
     "sveltejs/svelte": {
       "desc_en": "web development for the rest of us",
       "pushed_at": "2026-11-18T23:17:50Z",
@@ -2539,6 +2668,15 @@
       "sent_date": "2026-11-30",
       "stars_int": 18454
     },
+    "yc-software/qm": {
+      "desc_en": "Multiplayer agent harness for teams",
+      "first_sent": "2026-12-07",
+      "pushed_at": "2026-12-07T00:47:34Z",
+      "release_tag": "desktop-v0.1.13",
+      "repushed": false,
+      "sent_date": "2026-12-07",
+      "stars_int": 16423
+    },
     "yetone/magpie": {
       "desc_en": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "first_sent": "2026-12-01",
@@ -2550,10 +2688,12 @@
     },
     "zhouxiaoka/autoclip": {
       "desc_en": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "pushed_at": "2026-11-28T15:53:02Z",
-      "release_tag": "v1.6.3",
-      "sent_date": "2026-11-29",
-      "stars_int": 18137
+      "first_sent": "2026-12-07",
+      "pushed_at": "2026-12-07T01:04:11Z",
+      "release_tag": "v1.6.9",
+      "repushed": false,
+      "sent_date": "2026-12-07",
+      "stars_int": 22656
     }
   }
 }
