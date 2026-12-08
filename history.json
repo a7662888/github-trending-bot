@@ -38,12 +38,12 @@
     },
     "ChromeDevTools/chrome-devtools-mcp": {
       "desc_en": "Chrome DevTools for coding agents",
-      "first_sent": "2026-11-30",
-      "pushed_at": "2026-11-29T19:01:47Z",
-      "release_tag": "chrome-devtools-mcp-v1.14.0",
+      "first_sent": "2026-12-08",
+      "pushed_at": "2026-12-07T16:16:41Z",
+      "release_tag": "chrome-devtools-mcp-v1.15.0",
       "repushed": false,
-      "sent_date": "2026-11-30",
-      "stars_int": 59833
+      "sent_date": "2026-12-08",
+      "stars_int": 61877
     },
     "CopilotKit/OpenBot": {
       "desc_en": "Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.",
@@ -84,10 +84,12 @@
     },
     "HKUDS/CLI-Anything": {
       "desc_en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "first_sent": "2026-12-08",
       "pushed_at": "2026-11-20T10:05:15Z",
       "release_tag": "v0.4.0",
-      "sent_date": "2026-11-29",
-      "stars_int": 67556
+      "repushed": false,
+      "sent_date": "2026-12-08",
+      "stars_int": 71825
     },
     "HKUDS/DeepTutor": {
       "desc_en": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
@@ -341,12 +343,23 @@
       "sent_date": "2026-11-19",
       "stars_int": 92222
     },
+    "avelino/awesome-go": {
+      "desc_en": "A curated list of awesome Go frameworks, libraries and software",
+      "first_sent": "2026-12-08",
+      "pushed_at": "2026-12-06T11:36:28Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-08",
+      "stars_int": 198298
+    },
     "backnotprop/plannotator": {
       "desc_en": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-      "pushed_at": "2026-11-29T00:31:30Z",
-      "release_tag": "v0.29.7",
-      "sent_date": "2026-11-29",
-      "stars_int": 15563
+      "first_sent": "2026-12-08",
+      "pushed_at": "2026-12-08T06:25:43Z",
+      "release_tag": "v0.29.24",
+      "repushed": false,
+      "sent_date": "2026-12-08",
+      "stars_int": 16894
     },
     "bitcoin/bitcoin": {
       "desc_en": "Bitcoin Core integration/staging tree",
@@ -431,6 +444,15 @@
       "release_tag": "v2.11.0",
       "sent_date": "2026-11-28",
       "stars_int": 211712
+    },
+    "flectar/mail": {
+      "desc_en": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "first_sent": "2026-12-08",
+      "pushed_at": "2026-12-08T05:37:44Z",
+      "release_tag": "v0.1.0-beta.1",
+      "repushed": false,
+      "sent_date": "2026-12-08",
+      "stars_int": 3245
     },
     "garrytan/gbrain": {
       "desc_en": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
@@ -699,9 +721,11 @@
     },
     "hf:model:Qwen/Qwen3.8-Flash-Next": {
       "desc_en": "",
+      "first_sent": "2026-12-08",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-28",
+      "repushed": false,
+      "sent_date": "2026-12-08",
       "stars_int": 0
     },
     "hf:model:RadixArk/DaisyRose-27B": {
@@ -718,6 +742,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-07",
+      "stars_int": 0
+    },
+    "hf:model:SyzygyResearch/Majorana-1": {
+      "desc_en": "",
+      "first_sent": "2026-12-08",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-08",
       "stars_int": 0
     },
     "hf:model:XingChen-AGI/Xing4.1-Preview-NVFP4": {
@@ -898,9 +931,11 @@
     },
     "hf:model:meta-llama/Meta-Llama-3-8B-Instruct": {
       "desc_en": "",
+      "first_sent": "2026-12-08",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-28",
+      "repushed": false,
+      "sent_date": "2026-12-08",
       "stars_int": 0
     },
     "hf:model:microsoft/Aion-1.0-Instruct-2.3B": {
@@ -946,9 +981,11 @@
     },
     "hf:model:moonshotai/Kimi-K3.1-Pro": {
       "desc_en": "",
+      "first_sent": "2026-12-08",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-23",
+      "repushed": false,
+      "sent_date": "2026-12-08",
       "stars_int": 0
     },
     "hf:model:nari-labs/Qwen3.8-27B-NariQ-GGUF": {
@@ -956,6 +993,15 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-25",
+      "stars_int": 0
+    },
+    "hf:model:nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB": {
+      "desc_en": "",
+      "first_sent": "2026-12-08",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-08",
       "stars_int": 0
     },
     "hf:model:nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB": {
@@ -1943,6 +1989,15 @@
       "sent_date": "2026-12-05",
       "stars_int": 0
     },
+    "hf:paper:2612.04464": {
+      "desc_en": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of wheth",
+      "first_sent": "2026-12-08",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-08",
+      "stars_int": 0
+    },
     "hf:paper:2612.04874": {
       "desc_en": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking that can cause serious problems in real software",
       "first_sent": "2026-12-07",
@@ -2004,6 +2059,42 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-05",
+      "stars_int": 0
+    },
+    "hf:paper:2612.06392": {
+      "desc_en": "VideoPkg and a Code-as-Action Video Harness enable small vision-language agents to perform video reasoning via executable code, with supervised fine-tuning and reinforcement learning improving long-video understanding and video deep research.",
+      "first_sent": "2026-12-08",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-08",
+      "stars_int": 0
+    },
+    "hf:paper:2612.07271": {
+      "desc_en": "Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for deployment, yet comprehensive evaluation of safety ",
+      "first_sent": "2026-12-08",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-08",
+      "stars_int": 0
+    },
+    "hf:paper:2612.07890": {
+      "desc_en": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive",
+      "first_sent": "2026-12-08",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-08",
+      "stars_int": 0
+    },
+    "hf:paper:2612.08340": {
+      "desc_en": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but completin",
+      "first_sent": "2026-12-08",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-08",
       "stars_int": 0
     },
     "hf:space:0ppxnhximxr/snapref": {
@@ -2077,6 +2168,15 @@
       "sent_date": "2026-11-27",
       "stars_int": 0
     },
+    "hf:space:Upsampler/wan-2-2-14b-image-to-video": {
+      "desc_en": "Animate an image into a video with Wan 2.2 14B.",
+      "first_sent": "2026-12-08",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-08",
+      "stars_int": 0
+    },
     "hf:space:aet256/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental": {
       "desc_en": "Demo of the Collection of Qwen Image Edit LoRAs",
       "first_sent": "2026-12-01",
@@ -2102,6 +2202,24 @@
       "sent_date": "2026-12-02",
       "stars_int": 0
     },
+    "hf:space:asim586/moss-image-adult-fiction-demo": {
+      "desc_en": "Fictional adult image generation with the MOSS LoRA",
+      "first_sent": "2026-12-08",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-08",
+      "stars_int": 0
+    },
+    "hf:space:black-forest-labs/flung-8b": {
+      "desc_en": "Chat with a language flow model, live decoding view",
+      "first_sent": "2026-12-08",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-08",
+      "stars_int": 0
+    },
     "hf:space:black-forest-labs/flux-3-image-klein": {
       "desc_en": "Open weights for image editing, generation and layouts",
       "first_sent": "2026-12-06",
@@ -2116,6 +2234,15 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-16",
+      "stars_int": 0
+    },
+    "hf:space:hf-Asdqqq/wan2-2-i2v-v3": {
+      "desc_en": "",
+      "first_sent": "2026-12-08",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-08",
       "stars_int": 0
     },
     "hf:space:hugging-apps/aadd-audio-degradation-detection": {
@@ -2219,9 +2346,11 @@
     },
     "hf:space:mrfakename/Z-Image-Turbo": {
       "desc_en": "",
+      "first_sent": "2026-12-08",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-19",
+      "repushed": false,
+      "sent_date": "2026-12-08",
       "stars_int": 0
     },
     "hf:space:not-lain/background-removal": {
@@ -2308,6 +2437,15 @@
       "sent_date": "2026-11-12",
       "stars_int": 7441
     },
+    "jackwener/OpenCLI": {
+      "desc_en": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+      "first_sent": "2026-12-08",
+      "pushed_at": "2026-12-07T08:15:51Z",
+      "release_tag": "v2.0.3",
+      "repushed": false,
+      "sent_date": "2026-12-08",
+      "stars_int": 32379
+    },
     "jesdga95/basalt": {
       "desc_en": "Local inference engine optimized for NVIDIA Blackwell",
       "first_sent": "2026-12-07",
@@ -2350,13 +2488,13 @@
       "stars_int": 24484
     },
     "kajisho5/ffmpeg-skill": {
-      "desc_en": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-      "first_sent": "2026-11-30",
-      "pushed_at": "2026-11-30T00:38:29Z",
-      "release_tag": "v4.37.0",
+      "desc_en": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "first_sent": "2026-12-08",
+      "pushed_at": "2026-12-07T01:13:54Z",
+      "release_tag": "v4.40.11",
       "repushed": false,
-      "sent_date": "2026-11-30",
-      "stars_int": 12667
+      "sent_date": "2026-12-08",
+      "stars_int": 15057
     },
     "kunkundi/crossdesk": {
       "desc_en": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
@@ -2373,6 +2511,24 @@
       "release_tag": "2.5.11",
       "sent_date": "2026-11-14",
       "stars_int": 93888
+    },
+    "lukasz-madon/awesome-remote-job": {
+      "desc_en": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "first_sent": "2026-12-08",
+      "pushed_at": "2026-09-21T15:00:51Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-08",
+      "stars_int": 54654
+    },
+    "magnitudedev/magnitude": {
+      "desc_en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "first_sent": "2026-12-08",
+      "pushed_at": "2026-12-08T06:23:48Z",
+      "release_tag": "@magnitudedev/cli@0.3.20",
+      "repushed": false,
+      "sent_date": "2026-12-08",
+      "stars_int": 12109
     },
     "mattpocock/skills": {
       "desc_en": "Skills for Real Engineers. Straight from my .agents directory.",
@@ -2633,6 +2789,15 @@
       "repushed": false,
       "sent_date": "2026-11-30",
       "stars_int": 9064
+    },
+    "tt-a1i/archify": {
+      "desc_en": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "first_sent": "2026-12-08",
+      "pushed_at": "2026-12-08T03:52:41Z",
+      "release_tag": "v3.3.5",
+      "repushed": false,
+      "sent_date": "2026-12-08",
+      "stars_int": 105775
     },
     "unslothai/unsloth": {
       "desc_en": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
