@@ -329,13 +329,6 @@
       "sent_date": "2026-11-15",
       "stars_int": 2208
     },
-    "astral-sh/ruff": {
-      "desc_en": "An extremely fast Python linter and code formatter, written in Rust.",
-      "pushed_at": "2026-11-08T06:11:02Z",
-      "release_tag": "0.17.4",
-      "sent_date": "2026-11-08",
-      "stars_int": 51027
-    },
     "astral-sh/uv": {
       "desc_en": "An extremely fast Python package and project manager, written in Rust.",
       "pushed_at": "2026-11-19T00:24:53Z",
@@ -420,6 +413,15 @@
       "sent_date": "2026-11-09",
       "stars_int": 871
     },
+    "elastic/elasticsearch": {
+      "desc_en": "Free and Open Source, Distributed, RESTful Search Engine",
+      "first_sent": "2026-12-09",
+      "pushed_at": "2026-12-09T03:06:06Z",
+      "release_tag": "v9.6.0",
+      "repushed": false,
+      "sent_date": "2026-12-09",
+      "stars_int": 79125
+    },
     "elementalsouls/Claude-BugHunter": {
       "desc_en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "first_sent": "2026-12-07",
@@ -454,6 +456,15 @@
       "sent_date": "2026-12-08",
       "stars_int": 3245
     },
+    "fluxcd/flux2": {
+      "desc_en": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "first_sent": "2026-12-09",
+      "pushed_at": "2026-12-07T10:20:22Z",
+      "release_tag": "v2.10.1",
+      "repushed": false,
+      "sent_date": "2026-12-09",
+      "stars_int": 8729
+    },
     "garrytan/gbrain": {
       "desc_en": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
       "pushed_at": "2026-11-10T04:13:43Z",
@@ -484,6 +495,15 @@
       "sent_date": "2026-12-06",
       "stars_int": 137640
     },
+    "goharbor/harbor": {
+      "desc_en": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "first_sent": "2026-12-09",
+      "pushed_at": "2026-12-07T11:22:42Z",
+      "release_tag": "v2.15.5",
+      "repushed": false,
+      "sent_date": "2026-12-09",
+      "stars_int": 30068
+    },
     "google-deepmind/mujoco": {
       "desc_en": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
       "pushed_at": "2026-11-10T01:29:18Z",
@@ -507,12 +527,14 @@
       "sent_date": "2026-11-19",
       "stars_int": 4295
     },
-    "google/skills": {
-      "desc_en": "Agent Skills for Google products and technologies",
-      "pushed_at": "2026-11-07T14:41:39Z",
-      "release_tag": "",
-      "sent_date": "2026-11-08",
-      "stars_int": 23523
+    "helm/helm": {
+      "desc_en": "The Kubernetes Package Manager",
+      "first_sent": "2026-12-09",
+      "pushed_at": "2026-12-08T21:33:05Z",
+      "release_tag": "v4.3.3",
+      "repushed": false,
+      "sent_date": "2026-12-09",
+      "stars_int": 30762
     },
     "heygen-com/hyperframes": {
       "desc_en": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
@@ -710,13 +732,22 @@
       "sent_date": "2026-12-06",
       "stars_int": 0
     },
-    "hf:model:Qwen/Qwen3.8-27B": {
+    "hf:model:Qwen/Qwen3.5-9B": {
       "desc_en": "",
-      "first_sent": "2026-12-01",
+      "first_sent": "2026-12-09",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-01",
+      "sent_date": "2026-12-09",
+      "stars_int": 0
+    },
+    "hf:model:Qwen/Qwen3.8-27B": {
+      "desc_en": "",
+      "first_sent": "2026-12-09",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-09",
       "stars_int": 0
     },
     "hf:model:Qwen/Qwen3.8-Flash-Next": {
@@ -760,6 +791,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-01",
+      "stars_int": 0
+    },
+    "hf:model:abhisheke203/cadence-9b": {
+      "desc_en": "",
+      "first_sent": "2026-12-09",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-09",
       "stars_int": 0
     },
     "hf:model:ai-sage/GigaChat4-37B-A4B": {
@@ -871,11 +911,11 @@
     },
     "hf:model:ibm-granite/granite-docling-v2-2b": {
       "desc_en": "",
-      "first_sent": "2026-12-01",
+      "first_sent": "2026-12-09",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-01",
+      "sent_date": "2026-12-09",
       "stars_int": 0
     },
     "hf:model:ibm-granite/granite-docling-v2-500m": {
@@ -1118,6 +1158,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-11-30",
+      "stars_int": 0
+    },
+    "hf:model:sergiogmn/Qwen4-35B-A3B-Cyber-GGUF": {
+      "desc_en": "",
+      "first_sent": "2026-12-09",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-09",
       "stars_int": 0
     },
     "hf:model:strata-engine/Inkling-2-Mini-Strata": {
@@ -1845,6 +1894,15 @@
       "sent_date": "2026-12-01",
       "stars_int": 0
     },
+    "hf:paper:2611.39809": {
+      "desc_en": "A conceptual framework called EVA proposes a progressive transition from virtual agents to physical intelligence through recursive self-improvement in increasingly realistic environments, while surveying existing research and open challenges.",
+      "first_sent": "2026-12-09",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-09",
+      "stars_int": 0
+    },
     "hf:paper:2611.40817": {
       "desc_en": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as executable programs makes appearance, geometry, and temporal dynamics explicit, y",
       "first_sent": "2026-12-06",
@@ -2097,6 +2155,42 @@
       "sent_date": "2026-12-08",
       "stars_int": 0
     },
+    "hf:paper:2612.10354": {
+      "desc_en": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply c",
+      "first_sent": "2026-12-09",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-09",
+      "stars_int": 0
+    },
+    "hf:paper:2612.10424": {
+      "desc_en": "ParaOmniAgent combines active audio-visual exploration, parallel sub-agent delegation, and joint main-sub policy optimization to improve long-form video understanding under constrained context.",
+      "first_sent": "2026-12-09",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-09",
+      "stars_int": 0
+    },
+    "hf:paper:2612.10884": {
+      "desc_en": "A large-scale benchmark study of agentic memory across long-horizon tasks finds that evaluated memory mechanisms are unreliable for continual learning and that memory-based self-improvement is not guaranteed.",
+      "first_sent": "2026-12-09",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-09",
+      "stars_int": 0
+    },
+    "hf:paper:2612.11222": {
+      "desc_en": "A programmable driving world model couples city-scale traffic simulation with video generation to ground both streets and traffic, enabling what-if questions about real cities.",
+      "first_sent": "2026-12-09",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-09",
+      "stars_int": 0
+    },
     "hf:space:0ppxnhximxr/snapref": {
       "desc_en": "SnapRef v2a, multiple references and your choice of style",
       "pushed_at": "",
@@ -2179,11 +2273,11 @@
     },
     "hf:space:aet256/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental": {
       "desc_en": "Demo of the Collection of Qwen Image Edit LoRAs",
-      "first_sent": "2026-12-01",
+      "first_sent": "2026-12-09",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-01",
+      "sent_date": "2026-12-09",
       "stars_int": 0
     },
     "hf:space:alexnasa/Wan2.2-Animate-ZEROGPU": {
@@ -2321,11 +2415,11 @@
     },
     "hf:space:kulkas2pintu/wan222": {
       "desc_en": "generate a video from an image with a text prompt",
-      "first_sent": "2026-12-01",
+      "first_sent": "2026-12-09",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-01",
+      "sent_date": "2026-12-09",
       "stars_int": 0
     },
     "hf:space:kulkas2pintu/wan777": {
@@ -2598,10 +2692,12 @@
     },
     "nodejs/node": {
       "desc_en": "Node.js JavaScript runtime ✨🐢🚀✨",
-      "pushed_at": "2026-11-13T01:20:19Z",
-      "release_tag": "v27.0.0-alpha.0.1.0",
-      "sent_date": "2026-11-13",
-      "stars_int": 123613
+      "first_sent": "2026-12-09",
+      "pushed_at": "2026-12-09T02:47:16Z",
+      "release_tag": "v27.0.0-alpha.0.2.0",
+      "repushed": false,
+      "sent_date": "2026-12-09",
+      "stars_int": 123762
     },
     "nvm-sh/nvm": {
       "desc_en": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
@@ -2680,12 +2776,23 @@
       "sent_date": "2026-11-30",
       "stars_int": 2639
     },
-    "prometheus/prometheus": {
-      "desc_en": "The Prometheus monitoring system and time series database.",
-      "pushed_at": "2026-11-07T22:52:23Z",
-      "release_tag": "v3.16.0",
-      "sent_date": "2026-11-08",
-      "stars_int": 67487
+    "prettier/prettier": {
+      "desc_en": "Prettier is an opinionated code formatter.",
+      "first_sent": "2026-12-09",
+      "pushed_at": "2026-12-08T12:25:12Z",
+      "release_tag": "3.10.2",
+      "repushed": false,
+      "sent_date": "2026-12-09",
+      "stars_int": 52728
+    },
+    "rancher/rancher": {
+      "desc_en": "Complete container management platform",
+      "first_sent": "2026-12-09",
+      "pushed_at": "2026-12-09T03:07:18Z",
+      "release_tag": "v2.16.0",
+      "repushed": false,
+      "sent_date": "2026-12-09",
+      "stars_int": 26241
     },
     "ranxianglei/billion-context": {
       "desc_en": "A context-compression plugin for month-long single sessions (billions of tokens) ,small context windows (a 100K context is enough) and token savings (5x fewer tokens) .上下文压缩插件，月级长会话会话， 兼顾小窗口(100k上下文足矣)省token(省5倍token) . billion-context is all you need",
@@ -2703,12 +2810,30 @@
       "sent_date": "2026-12-05",
       "stars_int": 3089
     },
+    "rohitg00/ai-engineering-from-scratch": {
+      "desc_en": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "first_sent": "2026-12-09",
+      "pushed_at": "2026-12-08T10:31:44Z",
+      "release_tag": "v2026.12.1",
+      "repushed": false,
+      "sent_date": "2026-12-09",
+      "stars_int": 82505
+    },
     "ruvnet/RuView": {
       "desc_en": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "pushed_at": "2026-11-10T01:55:38Z",
       "release_tag": "ruview-harness-v0.9.2",
       "sent_date": "2026-11-10",
       "stars_int": 103572
+    },
+    "ruvnet/ruflo": {
+      "desc_en": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "first_sent": "2026-12-09",
+      "pushed_at": "2026-12-08T17:07:57Z",
+      "release_tag": "v3.85.1",
+      "repushed": false,
+      "sent_date": "2026-12-09",
+      "stars_int": 83476
     },
     "shadcn/improve": {
       "desc_en": "Use your most capable model to audit your codebase and write plans for cheaper models to execute.",
@@ -2850,6 +2975,15 @@
       "repushed": false,
       "sent_date": "2026-12-01",
       "stars_int": 44010
+    },
+    "zeux/meshoptimizer": {
+      "desc_en": "Mesh optimization library that makes meshes smaller and faster to render",
+      "first_sent": "2026-12-09",
+      "pushed_at": "2026-12-08T17:39:42Z",
+      "release_tag": "v1.3",
+      "repushed": false,
+      "sent_date": "2026-12-09",
+      "stars_int": 9340
     },
     "zhouxiaoka/autoclip": {
       "desc_en": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
