@@ -27,6 +27,15 @@
       "sent_date": "2026-12-06",
       "stars_int": 3272
     },
+    "Asymptote-Labs/agent-beacon": {
+      "desc_en": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+      "first_sent": "2026-12-10",
+      "pushed_at": "2026-12-10T07:55:59Z",
+      "release_tag": "v1.3.76",
+      "repushed": false,
+      "sent_date": "2026-12-10",
+      "stars_int": 4388
+    },
     "BitterSecurity/Decepticon": {
       "desc_en": "Autonomous Hacking Agent for Red Team",
       "first_sent": "2026-12-05",
@@ -58,13 +67,6 @@
       "release_tag": "v1.3.0",
       "sent_date": "2026-11-17",
       "stars_int": 6893
-    },
-    "Donchitos/Claude-Code-Game-Studios": {
-      "desc_en": "Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
-      "pushed_at": "2026-10-19T02:43:42Z",
-      "release_tag": "v1.2.0",
-      "sent_date": "2026-11-09",
-      "stars_int": 37034
     },
     "Ebony-Vinyl/dsh-our-free-model": {
       "desc_en": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
@@ -173,6 +175,15 @@
       "sent_date": "2026-11-30",
       "stars_int": 62981
     },
+    "PurpleDoubleD/locally-uncensored": {
+      "desc_en": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "first_sent": "2026-12-10",
+      "pushed_at": "2026-12-09T01:36:09Z",
+      "release_tag": "v3.1.6",
+      "repushed": false,
+      "sent_date": "2026-12-10",
+      "stars_int": 6686
+    },
     "QwenLM/qwen-code": {
       "desc_en": "An open-source AI coding agent that lives in your terminal.",
       "pushed_at": "2026-11-15T07:39:51Z",
@@ -244,6 +255,15 @@
       "sent_date": "2026-11-29",
       "stars_int": 20506
     },
+    "XiaomingX/ai-money-maker-handbook": {
+      "desc_en": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "first_sent": "2026-12-10",
+      "pushed_at": "2026-12-09T07:46:57Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-10",
+      "stars_int": 10269
+    },
     "ZhuLinsen/daily_stock_analysis": {
       "desc_en": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "pushed_at": "2026-11-15T15:47:25Z",
@@ -290,13 +310,6 @@
       "sent_date": "2026-12-05",
       "stars_int": 20428
     },
-    "anthropics/claude-quickstarts": {
-      "desc_en": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
-      "pushed_at": "2026-11-06T19:37:57Z",
-      "release_tag": "",
-      "sent_date": "2026-11-09",
-      "stars_int": 19459
-    },
     "anthropics/formal-math": {
       "desc_en": "No description",
       "first_sent": "2026-12-05",
@@ -308,12 +321,12 @@
     },
     "anthropics/skills": {
       "desc_en": "Public repository for Agent Skills",
-      "first_sent": "2026-12-01",
-      "pushed_at": "2026-11-16T14:22:50Z",
+      "first_sent": "2026-12-10",
+      "pushed_at": "2026-12-04T17:29:03Z",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-01",
-      "stars_int": 202962
+      "sent_date": "2026-12-10",
+      "stars_int": 206512
     },
     "appwrite/appwrite": {
       "desc_en": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
@@ -406,13 +419,6 @@
       "sent_date": "2026-11-30",
       "stars_int": 32150
     },
-    "dsx-ai-factory/nvke": {
-      "desc_en": "NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal.",
-      "pushed_at": "2026-11-07T02:09:56Z",
-      "release_tag": "v0.23.1",
-      "sent_date": "2026-11-09",
-      "stars_int": 871
-    },
     "elastic/elasticsearch": {
       "desc_en": "Free and Open Source, Distributed, RESTful Search Engine",
       "first_sent": "2026-12-09",
@@ -430,6 +436,15 @@
       "repushed": false,
       "sent_date": "2026-12-07",
       "stars_int": 35917
+    },
+    "ethanplusai/sellbird": {
+      "desc_en": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "first_sent": "2026-12-10",
+      "pushed_at": "2026-12-09T20:56:03Z",
+      "release_tag": "v0.5.0",
+      "repushed": false,
+      "sent_date": "2026-12-10",
+      "stars_int": 10067
     },
     "figma/mcp-server-guide": {
       "desc_en": "A guide on how to use the Figma MCP server",
@@ -554,11 +569,11 @@
     },
     "hf:model:Amazon-FMR/Ergo": {
       "desc_en": "",
-      "first_sent": "2026-12-02",
+      "first_sent": "2026-12-10",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-02",
+      "sent_date": "2026-12-10",
       "stars_int": 0
     },
     "hf:model:AngelSlim/Hy4-flash-GGUF": {
@@ -573,6 +588,15 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-21",
+      "stars_int": 0
+    },
+    "hf:model:Blackfrost-Research/Zero-Cool-Mini": {
+      "desc_en": "",
+      "first_sent": "2026-12-10",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-10",
       "stars_int": 0
     },
     "hf:model:CaryPalmer/Kintsugi-27B": {
@@ -594,6 +618,15 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-17",
+      "stars_int": 0
+    },
+    "hf:model:DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF": {
+      "desc_en": "",
+      "first_sent": "2026-12-10",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-10",
       "stars_int": 0
     },
     "hf:model:Edge0/Edge0-120B-NVFP4": {
@@ -707,6 +740,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-04",
+      "stars_int": 0
+    },
+    "hf:model:Nanbeige/Nanbeige4.3-3B": {
+      "desc_en": "",
+      "first_sent": "2026-12-10",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-10",
       "stars_int": 0
     },
     "hf:model:NousResearch/Arete-27B": {
@@ -1252,6 +1294,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-05",
+      "stars_int": 0
+    },
+    "hf:model:unsloth/Qwen4-35B-A3B-MLX-4bit": {
+      "desc_en": "",
+      "first_sent": "2026-12-10",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-10",
       "stars_int": 0
     },
     "hf:model:voyager-so/shot-reader-8b": {
@@ -1948,6 +1999,15 @@
       "sent_date": "2026-12-05",
       "stars_int": 0
     },
+    "hf:paper:2612.00978": {
+      "desc_en": "Kairos 3.2 is a steerability-focused world-action foundation model pretrained on 200K hours of egocentric data, using hierarchical instructions, latent action representations, and a nested mixture-of-transformers architecture to improve cross-embodiment physical task performance and agentic control.",
+      "first_sent": "2026-12-10",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-10",
+      "stars_int": 0
+    },
     "hf:paper:2612.01413": {
       "desc_en": "A new full-cycle game-production benchmark evaluates large language models and multimodal generative systems across construction, asset generation, and playtesting, showing that current models cannot reliably produce complete complex games.",
       "first_sent": "2026-12-04",
@@ -2083,6 +2143,15 @@
       "sent_date": "2026-12-05",
       "stars_int": 0
     },
+    "hf:paper:2612.05657": {
+      "desc_en": "Every coding agent runs a model inside a harness, yet we lack a principled understanding of what the harness adds and which of its components matter. We present the first systematic study of how production coding-agent harnesses and their individual components affect cost and success rate, and exami",
+      "first_sent": "2026-12-10",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-10",
+      "stars_int": 0
+    },
     "hf:paper:2612.05675": {
       "desc_en": "A new benchmark shows that frontier coding agents can predict protein structures reasonably well when allowed to use sequence and structure databases, but accuracy drops sharply without them and their ability to choose between attempts is barely better than chance.",
       "first_sent": "2026-12-06",
@@ -2155,6 +2224,15 @@
       "sent_date": "2026-12-08",
       "stars_int": 0
     },
+    "hf:paper:2612.09708": {
+      "desc_en": "A fully open 27B model is post-trained through benchmark-driven task construction and environment-task recursive self-improvement, achieving strong benchmark performance and faster training and inference while revealing trade-offs in reasoning length and tool use.",
+      "first_sent": "2026-12-10",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-10",
+      "stars_int": 0
+    },
     "hf:paper:2612.10354": {
       "desc_en": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply c",
       "first_sent": "2026-12-09",
@@ -2189,6 +2267,24 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-09",
+      "stars_int": 0
+    },
+    "hf:paper:2612.12838": {
+      "desc_en": "A benchmark evaluates whether large language model agents can improve working methods so that gains generalize to hidden inputs, revealing that current systems still fall short.",
+      "first_sent": "2026-12-10",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-10",
+      "stars_int": 0
+    },
+    "hf:paper:2612.13082": {
+      "desc_en": "An interactive benchmark simulates tabletop optics with realistic imperfections to test whether large language model agents can perform laboratory experiments, revealing that even top models solve only about half of tasks under strict calibration and fail on complex setups.",
+      "first_sent": "2026-12-10",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-10",
       "stars_int": 0
     },
     "hf:space:0ppxnhximxr/snapref": {
@@ -2289,11 +2385,11 @@
     },
     "hf:space:amisima/Wan_2.2_I2V_Studio": {
       "desc_en": "Wan 2.2 image-to-video with LoRAs, scene planner & audio",
-      "first_sent": "2026-12-02",
+      "first_sent": "2026-12-10",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-02",
+      "sent_date": "2026-12-10",
       "stars_int": 0
     },
     "hf:space:asim586/moss-image-adult-fiction-demo": {
@@ -2362,11 +2458,11 @@
     },
     "hf:space:hugging-apps/inkling-2-mini-3d-coder": {
       "desc_en": "Text to interactive Three.js 3D scenes",
-      "first_sent": "2026-12-02",
+      "first_sent": "2026-12-10",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-02",
+      "sent_date": "2026-12-10",
       "stars_int": 0
     },
     "hf:space:hugging-apps/juggernaut-moss-turbo": {
@@ -2456,6 +2552,15 @@
       "sent_date": "2026-12-06",
       "stars_int": 0
     },
+    "hf:space:prashant-AI-ML/Wan-2.2-pro-Superb": {
+      "desc_en": "generate a video from an image with a text prompt",
+      "first_sent": "2026-12-10",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-10",
+      "stars_int": 0
+    },
     "hf:space:prithivMLmods/Qwen-Image-Edit-2509-LoRAs-Fast": {
       "desc_en": "Demo of the Collection of Qwen Image Edit LoRAs",
       "pushed_at": "",
@@ -2523,6 +2628,15 @@
       "repushed": false,
       "sent_date": "2026-12-05",
       "stars_int": 0
+    },
+    "hindsightai/hindsight": {
+      "desc_en": "Hindsight: Agent Memory That Learns",
+      "first_sent": "2026-12-10",
+      "pushed_at": "2026-12-10T01:34:13Z",
+      "release_tag": "v1.3.1",
+      "repushed": false,
+      "sent_date": "2026-12-10",
+      "stars_int": 68838
     },
     "homeassistant-ai/ha-mcp": {
       "desc_en": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
@@ -2599,6 +2713,15 @@
       "sent_date": "2026-12-07",
       "stars_int": 12067
     },
+    "langbot-app/LangBot": {
+      "desc_en": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "first_sent": "2026-12-10",
+      "pushed_at": "2026-12-10T08:17:50Z",
+      "release_tag": "v4.12.1",
+      "repushed": false,
+      "sent_date": "2026-12-10",
+      "stars_int": 20950
+    },
     "louislam/uptime-kuma": {
       "desc_en": "A fancy self-hosted monitoring tool",
       "pushed_at": "2026-11-14T00:04:41Z",
@@ -2633,13 +2756,6 @@
       "sent_date": "2026-12-05",
       "stars_int": 339571
     },
-    "max-sixty/worktrunk": {
-      "desc_en": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
-      "pushed_at": "2026-11-08T08:27:09Z",
-      "release_tag": "v0.81.0",
-      "sent_date": "2026-11-09",
-      "stars_int": 12133
-    },
     "meta/astryx": {
       "desc_en": "An open source design system that's fully customizable and agent ready",
       "first_sent": "2026-11-30",
@@ -2664,6 +2780,15 @@
       "release_tag": "v2.5.4",
       "sent_date": "2026-11-29",
       "stars_int": 8617
+    },
+    "mksglu/context-mode": {
+      "desc_en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "first_sent": "2026-12-10",
+      "pushed_at": "2026-12-10T03:32:53Z",
+      "release_tag": "v2.2.11",
+      "repushed": false,
+      "sent_date": "2026-12-10",
+      "stars_int": 35565
     },
     "mvanhorn/last30days-skill": {
       "desc_en": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
@@ -2760,12 +2885,12 @@
     },
     "pingdotgg/t3code": {
       "desc_en": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "first_sent": "2026-12-01",
-      "pushed_at": "2026-12-01T08:57:48Z",
-      "release_tag": "v0.1.13",
+      "first_sent": "2026-12-10",
+      "pushed_at": "2026-12-10T08:18:24Z",
+      "release_tag": "v0.1.15",
       "repushed": false,
-      "sent_date": "2026-12-01",
-      "stars_int": 85495
+      "sent_date": "2026-12-10",
+      "stars_int": 95084
     },
     "pookjw/HermesEnabler": {
       "desc_en": "Enable Hermès Watch Faces on any Apple Watch devices",
@@ -2908,12 +3033,12 @@
     },
     "tradermonty/claude-trading-skills": {
       "desc_en": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "first_sent": "2026-11-30",
-      "pushed_at": "2026-11-29T16:08:32Z",
+      "first_sent": "2026-12-10",
+      "pushed_at": "2026-12-10T05:17:48Z",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-11-30",
-      "stars_int": 9064
+      "sent_date": "2026-12-10",
+      "stars_int": 10461
     },
     "tt-a1i/archify": {
       "desc_en": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
