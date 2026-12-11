@@ -36,6 +36,15 @@
       "sent_date": "2026-12-10",
       "stars_int": 4388
     },
+    "BaaRai/ARTEX": {
+      "desc_en": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "first_sent": "2026-12-11",
+      "pushed_at": "2026-12-11T09:16:42Z",
+      "release_tag": "v0.7.1",
+      "repushed": false,
+      "sent_date": "2026-12-11",
+      "stars_int": 37298
+    },
     "BitterSecurity/Decepticon": {
       "desc_en": "Autonomous Hacking Agent for Red Team",
       "first_sent": "2026-12-05",
@@ -143,6 +152,15 @@
       "sent_date": "2026-11-14",
       "stars_int": 1645
     },
+    "MiniMax-AI/minimax-code": {
+      "desc_en": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "first_sent": "2026-12-11",
+      "pushed_at": "2026-12-10T10:05:54Z",
+      "release_tag": "v0.8.5",
+      "repushed": false,
+      "sent_date": "2026-12-11",
+      "stars_int": 3175
+    },
     "NVIDIA/SkillEvaluator": {
       "desc_en": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.",
       "pushed_at": "2026-11-18T21:04:10Z",
@@ -165,6 +183,15 @@
       "repushed": false,
       "sent_date": "2026-12-06",
       "stars_int": 51999
+    },
+    "NousResearch/hermes-agent": {
+      "desc_en": "The agent that grows with you",
+      "first_sent": "2026-12-11",
+      "pushed_at": "2026-12-11T09:43:54Z",
+      "release_tag": "v1.0.2",
+      "repushed": false,
+      "sent_date": "2026-12-11",
+      "stars_int": 270514
     },
     "Nutlope/hallmark": {
       "desc_en": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
@@ -480,12 +507,14 @@
       "sent_date": "2026-12-09",
       "stars_int": 8729
     },
-    "garrytan/gbrain": {
-      "desc_en": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
-      "pushed_at": "2026-11-10T04:13:43Z",
-      "release_tag": "v0.60.637.0",
-      "sent_date": "2026-11-10",
-      "stars_int": 32250
+    "forcedotcom/sf-skills": {
+      "desc_en": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "first_sent": "2026-12-11",
+      "pushed_at": "2026-12-11T09:25:39Z",
+      "release_tag": "1.75.0",
+      "repushed": false,
+      "sent_date": "2026-12-11",
+      "stars_int": 1428
     },
     "getarcaneapp/arcane": {
       "desc_en": "Modern Docker Management, Designed for Everyone",
@@ -518,13 +547,6 @@
       "repushed": false,
       "sent_date": "2026-12-09",
       "stars_int": 30068
-    },
-    "google-deepmind/mujoco": {
-      "desc_en": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
-      "pushed_at": "2026-11-10T01:29:18Z",
-      "release_tag": "4.0.0",
-      "sent_date": "2026-11-10",
-      "stars_int": 17001
     },
     "google-labs-code/stitch-skills": {
       "desc_en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
@@ -588,6 +610,15 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-21",
+      "stars_int": 0
+    },
+    "hf:model:AtomicChat/Qwen4-35B-A3B-GGUF": {
+      "desc_en": "",
+      "first_sent": "2026-12-11",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-11",
       "stars_int": 0
     },
     "hf:model:Blackfrost-Research/Zero-Cool-Mini": {
@@ -749,6 +780,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-10",
+      "stars_int": 0
+    },
+    "hf:model:Nanbeige/Nanbeige4.3-3B-GGUF": {
+      "desc_en": "",
+      "first_sent": "2026-12-11",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-11",
       "stars_int": 0
     },
     "hf:model:NousResearch/Arete-27B": {
@@ -1152,6 +1192,15 @@
       "sent_date": "2026-12-02",
       "stars_int": 0
     },
+    "hf:model:oracomputing/Qwen4-35B-A3B-Ora-GGUF": {
+      "desc_en": "",
+      "first_sent": "2026-12-11",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-11",
+      "stars_int": 0
+    },
     "hf:model:peasantsmith/Hy4-Flash-Maya-GGUF": {
       "desc_en": "",
       "pushed_at": "",
@@ -1209,6 +1258,24 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-09",
+      "stars_int": 0
+    },
+    "hf:model:shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB": {
+      "desc_en": "",
+      "first_sent": "2026-12-11",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-11",
+      "stars_int": 0
+    },
+    "hf:model:shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB": {
+      "desc_en": "",
+      "first_sent": "2026-12-11",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-11",
       "stars_int": 0
     },
     "hf:model:strata-engine/Inkling-2-Mini-Strata": {
@@ -2260,6 +2327,15 @@
       "sent_date": "2026-12-09",
       "stars_int": 0
     },
+    "hf:paper:2612.11116": {
+      "desc_en": "ClickWise evaluates GUI grounding by actionability, revealing that models often fail to refuse clicks on visible but blocked or disabled targets, while a training-free Ground-then-Judge approach improves click and refusal decisions.",
+      "first_sent": "2026-12-11",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-11",
+      "stars_int": 0
+    },
     "hf:paper:2612.11222": {
       "desc_en": "A programmable driving world model couples city-scale traffic simulation with video generation to ground both streets and traffic, enabling what-if questions about real cities.",
       "first_sent": "2026-12-09",
@@ -2285,6 +2361,42 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-10",
+      "stars_int": 0
+    },
+    "hf:paper:2612.13254": {
+      "desc_en": "Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Ex",
+      "first_sent": "2026-12-11",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-11",
+      "stars_int": 0
+    },
+    "hf:paper:2612.17172": {
+      "desc_en": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation.",
+      "first_sent": "2026-12-11",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-11",
+      "stars_int": 0
+    },
+    "hf:paper:2612.17181": {
+      "desc_en": "3D coding unifies programmatic representations of spatial and dynamic content, surveys generation and evaluation methods, and outlines applications and open challenges for editable, simulatable, and manufacturable 3D content.",
+      "first_sent": "2026-12-11",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-11",
+      "stars_int": 0
+    },
+    "hf:paper:2612.17246": {
+      "desc_en": "Latent knowledge in large foundation models is defined and examined through behavioral comparisons, probes, interventions, and reuse tests to determine when models access, use, or acquire information.",
+      "first_sent": "2026-12-11",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-11",
       "stars_int": 0
     },
     "hf:space:0ppxnhximxr/snapref": {
@@ -2317,6 +2429,15 @@
       "sent_date": "2026-11-24",
       "stars_int": 0
     },
+    "hf:space:JEYASEKHAR/QWEN_EDIT_IMAGE": {
+      "desc_en": "AnyPose pose still with a strong pose-reference lock",
+      "first_sent": "2026-12-11",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-11",
+      "stars_int": 0
+    },
     "hf:space:Lightricks/ltx-video-distilled": {
       "desc_en": "ultra-fast video model, LTX 0.9.8 13B distilled",
       "pushed_at": "",
@@ -2331,6 +2452,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-06",
+      "stars_int": 0
+    },
+    "hf:space:Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora": {
+      "desc_en": "",
+      "first_sent": "2026-12-11",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-11",
       "stars_int": 0
     },
     "hf:space:RioShiina/ImageGen": {
@@ -2704,6 +2834,15 @@
       "sent_date": "2026-12-08",
       "stars_int": 15057
     },
+    "koala73/worldmonitor": {
+      "desc_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "first_sent": "2026-12-11",
+      "pushed_at": "2026-12-11T09:42:42Z",
+      "release_tag": "v2.11.11",
+      "repushed": false,
+      "sent_date": "2026-12-11",
+      "stars_int": 92576
+    },
     "kunkundi/crossdesk": {
       "desc_en": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
       "first_sent": "2026-12-07",
@@ -2721,6 +2860,33 @@
       "repushed": false,
       "sent_date": "2026-12-10",
       "stars_int": 20950
+    },
+    "laravel/rust": {
+      "desc_en": "Laravel Rust is a full-stack web framework for ambitious applications.",
+      "first_sent": "2026-12-11",
+      "pushed_at": "2026-12-10T17:42:59Z",
+      "release_tag": "v0.3.0",
+      "repushed": false,
+      "sent_date": "2026-12-11",
+      "stars_int": 3168
+    },
+    "laravel/rust-framework": {
+      "desc_en": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
+      "first_sent": "2026-12-11",
+      "pushed_at": "2026-12-11T03:39:43Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-11",
+      "stars_int": 1266
+    },
+    "lemomo-ai/lemo-opuscar": {
+      "desc_en": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "first_sent": "2026-12-11",
+      "pushed_at": "2026-11-26T09:48:06Z",
+      "release_tag": "v2.0.0",
+      "repushed": false,
+      "sent_date": "2026-12-11",
+      "stars_int": 28157
     },
     "louislam/uptime-kuma": {
       "desc_en": "A fancy self-hosted monitoring tool",
@@ -2842,12 +3008,12 @@
     },
     "obsidianmd/obsidian-skills": {
       "desc_en": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "first_sent": "2026-11-30",
+      "first_sent": "2026-12-11",
       "pushed_at": "2026-11-26T17:50:16Z",
       "release_tag": "1.2.3",
       "repushed": false,
-      "sent_date": "2026-11-30",
-      "stars_int": 55047
+      "sent_date": "2026-12-11",
+      "stars_int": 58029
     },
     "openai/codex-security": {
       "desc_en": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
@@ -2943,13 +3109,6 @@
       "repushed": false,
       "sent_date": "2026-12-09",
       "stars_int": 82505
-    },
-    "ruvnet/RuView": {
-      "desc_en": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "pushed_at": "2026-11-10T01:55:38Z",
-      "release_tag": "ruview-harness-v0.9.2",
-      "sent_date": "2026-11-10",
-      "stars_int": 103572
     },
     "ruvnet/ruflo": {
       "desc_en": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
@@ -3100,6 +3259,15 @@
       "repushed": false,
       "sent_date": "2026-12-01",
       "stars_int": 44010
+    },
+    "zed-industries/gpui": {
+      "desc_en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "first_sent": "2026-12-11",
+      "pushed_at": "2026-12-11T09:40:45Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-11",
+      "stars_int": 4981
     },
     "zeux/meshoptimizer": {
       "desc_en": "Mesh optimization library that makes meshes smaller and faster to render",
