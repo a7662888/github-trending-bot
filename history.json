@@ -77,6 +77,15 @@
       "sent_date": "2026-11-17",
       "stars_int": 6893
     },
+    "DietrichGebert/ponytail": {
+      "desc_en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "first_sent": "2026-12-12",
+      "pushed_at": "2026-12-12T04:18:38Z",
+      "release_tag": "v5.4.0",
+      "repushed": false,
+      "sent_date": "2026-12-12",
+      "stars_int": 209816
+    },
     "Ebony-Vinyl/dsh-our-free-model": {
       "desc_en": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
       "first_sent": "2026-12-01",
@@ -145,12 +154,30 @@
       "sent_date": "2026-11-15",
       "stars_int": 120194
     },
+    "KKKKhazix/khazix-skills": {
+      "desc_en": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "first_sent": "2026-12-12",
+      "pushed_at": "2026-12-09T21:52:01Z",
+      "release_tag": "v1.4.3",
+      "repushed": false,
+      "sent_date": "2026-12-12",
+      "stars_int": 23610
+    },
     "Likely7/Veyra-NRVideo": {
       "desc_en": "Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement tool featuring real-time preview for videos, images, and capture card sources. Combine AI-powered Super Resolution, DLSS5 image enhancement, and Frame Generation to deliver a next-generation visual experience.",
       "pushed_at": "2026-11-11T16:43:44Z",
       "release_tag": "v2.1.5",
       "sent_date": "2026-11-14",
       "stars_int": 1645
+    },
+    "MervinPraison/PraisonAI": {
+      "desc_en": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "first_sent": "2026-12-12",
+      "pushed_at": "2026-12-12T10:00:14Z",
+      "release_tag": "v4.9.0",
+      "repushed": false,
+      "sent_date": "2026-12-12",
+      "stars_int": 10115
     },
     "MiniMax-AI/minimax-code": {
       "desc_en": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
@@ -201,6 +228,15 @@
       "repushed": false,
       "sent_date": "2026-11-30",
       "stars_int": 62981
+    },
+    "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+      "desc_en": "No description",
+      "first_sent": "2026-12-12",
+      "pushed_at": "2026-12-12T09:01:40Z",
+      "release_tag": "v0.25.0",
+      "repushed": false,
+      "sent_date": "2026-12-12",
+      "stars_int": 2129
     },
     "PurpleDoubleD/locally-uncensored": {
       "desc_en": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
@@ -298,13 +334,6 @@
       "sent_date": "2026-11-16",
       "stars_int": 72494
     },
-    "addyosmani/agent-skills": {
-      "desc_en": "Production-grade engineering skills for AI coding agents.",
-      "pushed_at": "2026-11-01T19:24:49Z",
-      "release_tag": "0.6.15",
-      "sent_date": "2026-11-11",
-      "stars_int": 115218
-    },
     "affaan-m/ECC": {
       "desc_en": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "pushed_at": "2026-11-17T06:41:46Z",
@@ -361,6 +390,15 @@
       "release_tag": "2.7.3",
       "sent_date": "2026-11-19",
       "stars_int": 58229
+    },
+    "arjun988/blender-skills": {
+      "desc_en": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+      "first_sent": "2026-12-12",
+      "pushed_at": "2026-12-10T16:47:06Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-12",
+      "stars_int": 6986
     },
     "ashhart/TensorFold": {
       "desc_en": "LLM Inference Engine for Metal, CUDA and Vulkan.",
@@ -421,12 +459,12 @@
     },
     "cloudflare/security-audit-skill": {
       "desc_en": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "first_sent": "2026-12-01",
-      "pushed_at": "2026-09-14T19:29:02Z",
+      "first_sent": "2026-12-12",
+      "pushed_at": "2026-12-09T20:51:48Z",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-01",
-      "stars_int": 80817
+      "sent_date": "2026-12-12",
+      "stars_int": 85711
     },
     "cursor/plugins": {
       "desc_en": "Cursor plugin specification and official plugins",
@@ -436,6 +474,15 @@
       "repushed": false,
       "sent_date": "2026-12-04",
       "stars_int": 21347
+    },
+    "dmtrKovalenko/fframes": {
+      "desc_en": "programmatic video rendering framework that is actually fast",
+      "first_sent": "2026-12-12",
+      "pushed_at": "2026-12-11T21:39:39Z",
+      "release_tag": "v1.4.4",
+      "repushed": false,
+      "sent_date": "2026-12-12",
+      "stars_int": 6859
     },
     "dream-num/univer": {
       "desc_en": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
@@ -875,6 +922,15 @@
       "sent_date": "2026-12-01",
       "stars_int": 0
     },
+    "hf:model:Zyphra/ZAYA1.5-8B-Diffusion": {
+      "desc_en": "",
+      "first_sent": "2026-12-12",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-12",
+      "stars_int": 0
+    },
     "hf:model:abhisheke203/cadence-9b": {
       "desc_en": "",
       "first_sent": "2026-12-09",
@@ -1167,11 +1223,11 @@
     },
     "hf:model:openbmb/MiniCPM5-15B-A2.5B": {
       "desc_en": "",
-      "first_sent": "2026-12-04",
+      "first_sent": "2026-12-12",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-04",
+      "sent_date": "2026-12-12",
       "stars_int": 0
     },
     "hf:model:openbmb/MiniCPM5-15B-A2.5B-GGUF": {
@@ -1210,11 +1266,11 @@
     },
     "hf:model:prism-ml/Ternary-Bonsai-2.5-27B-GGUF": {
       "desc_en": "",
-      "first_sent": "2026-12-04",
+      "first_sent": "2026-12-12",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-04",
+      "sent_date": "2026-12-12",
       "stars_int": 0
     },
     "hf:model:qvac/VisionPsy2-850M-GGUF": {
@@ -1329,6 +1385,24 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-28",
+      "stars_int": 0
+    },
+    "hf:model:ukisai/Swift-Qwen4-35B-A3B": {
+      "desc_en": "",
+      "first_sent": "2026-12-12",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-12",
+      "stars_int": 0
+    },
+    "hf:model:ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF": {
+      "desc_en": "",
+      "first_sent": "2026-12-12",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-12",
       "stars_int": 0
     },
     "hf:model:unsloth/Inkling-2-Mini-GGUF": {
@@ -2372,6 +2446,42 @@
       "sent_date": "2026-12-11",
       "stars_int": 0
     },
+    "hf:paper:2612.14377": {
+      "desc_en": "Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reachability in egocentric views, slow inference precludes high-frequency control, an",
+      "first_sent": "2026-12-12",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-12",
+      "stars_int": 0
+    },
+    "hf:paper:2612.15230": {
+      "desc_en": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieva",
+      "first_sent": "2026-12-12",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-12",
+      "stars_int": 0
+    },
+    "hf:paper:2612.15910": {
+      "desc_en": "StruC generates editable SVGs from raster images by learning layered contour occupancy and local contour fragments with structured latent flow models, improving structural recovery and editability.",
+      "first_sent": "2026-12-12",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-12",
+      "stars_int": 0
+    },
+    "hf:paper:2612.16984": {
+      "desc_en": "A benchmark of 47 realistic tasks evaluates coding agents on building and optimizing search engines, revealing limitations in task adaptation, quality-latency trade-offs, validation feedback use, and generalization to unseen queries.",
+      "first_sent": "2026-12-12",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-12",
+      "stars_int": 0
+    },
     "hf:paper:2612.17172": {
       "desc_en": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation.",
       "first_sent": "2026-12-11",
@@ -2397,6 +2507,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-11",
+      "stars_int": 0
+    },
+    "hf:paper:2612.17346": {
+      "desc_en": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editing without fine-tuning.",
+      "first_sent": "2026-12-12",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-12",
       "stars_int": 0
     },
     "hf:space:0ppxnhximxr/snapref": {
@@ -2474,11 +2593,11 @@
     },
     "hf:space:Saravutw/WAN2.2_I2V_LIGHTNING_4-8step_custom": {
       "desc_en": "",
-      "first_sent": "2026-12-04",
+      "first_sent": "2026-12-12",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-04",
+      "sent_date": "2026-12-12",
       "stars_int": 0
     },
     "hf:space:TabArena/leaderboard": {
@@ -2795,10 +2914,12 @@
     },
     "jingyaogong/minimind": {
       "desc_en": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "first_sent": "2026-12-12",
       "pushed_at": "2026-11-26T08:55:11Z",
       "release_tag": "v2",
-      "sent_date": "2026-11-27",
-      "stars_int": 71688
+      "repushed": false,
+      "sent_date": "2026-12-12",
+      "stars_int": 76658
     },
     "jiwoochris/artex-global": {
       "desc_en": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
@@ -3085,13 +3206,6 @@
       "sent_date": "2026-12-09",
       "stars_int": 26241
     },
-    "ranxianglei/billion-context": {
-      "desc_en": "A context-compression plugin for month-long single sessions (billions of tokens) ,small context windows (a 100K context is enough) and token savings (5x fewer tokens) .上下文压缩插件，月级长会话会话， 兼顾小窗口(100k上下文足矣)省token(省5倍token) . billion-context is all you need",
-      "pushed_at": "2026-11-11T02:06:10Z",
-      "release_tag": "v0.1.213",
-      "sent_date": "2026-11-11",
-      "stars_int": 6362
-    },
     "ravindu644/Droidspaces-OSS": {
       "desc_en": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
       "first_sent": "2026-12-05",
@@ -3183,13 +3297,6 @@
       "sent_date": "2026-11-27",
       "stars_int": 79001
     },
-    "tokio-rs/topcoat": {
-      "desc_en": "A batteries-included framework for building web apps",
-      "pushed_at": "2026-11-10T18:32:12Z",
-      "release_tag": "v0.12.1",
-      "sent_date": "2026-11-11",
-      "stars_int": 6860
-    },
     "tradermonty/claude-trading-skills": {
       "desc_en": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "first_sent": "2026-12-10",
@@ -3241,6 +3348,24 @@
       "repushed": false,
       "sent_date": "2026-11-30",
       "stars_int": 18454
+    },
+    "weave-os/router": {
+      "desc_en": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "first_sent": "2026-12-12",
+      "pushed_at": "2026-12-12T07:30:13Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-12",
+      "stars_int": 6118
+    },
+    "xtool-org/xtool": {
+      "desc_en": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "first_sent": "2026-12-12",
+      "pushed_at": "2026-12-08T13:45:15Z",
+      "release_tag": "1.24.0",
+      "repushed": false,
+      "sent_date": "2026-12-12",
+      "stars_int": 17646
     },
     "yc-software/qm": {
       "desc_en": "Multiplayer agent harness for teams",
