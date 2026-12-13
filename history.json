@@ -47,12 +47,12 @@
     },
     "BitterSecurity/Decepticon": {
       "desc_en": "Autonomous Hacking Agent for Red Team",
-      "first_sent": "2026-12-05",
-      "pushed_at": "2026-12-05T01:34:37Z",
+      "first_sent": "2026-12-13",
+      "pushed_at": "2026-12-13T07:32:10Z",
       "release_tag": "v2.2.2",
       "repushed": false,
-      "sent_date": "2026-12-05",
-      "stars_int": 7208
+      "sent_date": "2026-12-13",
+      "stars_int": 11337
     },
     "ChromeDevTools/chrome-devtools-mcp": {
       "desc_en": "Chrome DevTools for coding agents",
@@ -64,11 +64,13 @@
       "stars_int": 61877
     },
     "CopilotKit/OpenBot": {
-      "desc_en": "Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.",
-      "pushed_at": "2026-11-13T02:46:21Z",
-      "release_tag": "v1.0.2",
-      "sent_date": "2026-11-13",
-      "stars_int": 11677
+      "desc_en": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "first_sent": "2026-12-13",
+      "pushed_at": "2026-12-13T07:49:21Z",
+      "release_tag": "v1.2.21",
+      "repushed": false,
+      "sent_date": "2026-12-13",
+      "stars_int": 15626
     },
     "DeanChensj/jiangshan-map": {
       "desc_en": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 198 territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
@@ -122,12 +124,12 @@
     },
     "Infisical/infisical": {
       "desc_en": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "first_sent": "2026-12-05",
-      "pushed_at": "2026-12-05T01:45:13Z",
-      "release_tag": "v0.167.23",
+      "first_sent": "2026-12-13",
+      "pushed_at": "2026-12-13T07:54:32Z",
+      "release_tag": "v0.167.26",
       "repushed": false,
-      "sent_date": "2026-12-05",
-      "stars_int": 31385
+      "sent_date": "2026-12-13",
+      "stars_int": 33937
     },
     "Jakeschincariol/instagram-agent-skill": {
       "desc_en": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
@@ -163,6 +165,15 @@
       "sent_date": "2026-12-12",
       "stars_int": 23610
     },
+    "LadybirdBrowser/ladybird": {
+      "desc_en": "Truly independent web browser",
+      "first_sent": "2026-12-13",
+      "pushed_at": "2026-12-13T07:50:12Z",
+      "release_tag": "2026.50.1",
+      "repushed": false,
+      "sent_date": "2026-12-13",
+      "stars_int": 71529
+    },
     "Likely7/Veyra-NRVideo": {
       "desc_en": "Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement tool featuring real-time preview for videos, images, and capture card sources. Combine AI-powered Super Resolution, DLSS5 image enhancement, and Frame Generation to deliver a next-generation visual experience.",
       "pushed_at": "2026-11-11T16:43:44Z",
@@ -194,13 +205,6 @@
       "release_tag": "v1.0.1",
       "sent_date": "2026-11-19",
       "stars_int": 3726
-    },
-    "NVIDIA/auto-ontology": {
-      "desc_en": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
-      "pushed_at": "2026-11-11T14:31:18Z",
-      "release_tag": "",
-      "sent_date": "2026-11-12",
-      "stars_int": 11903
     },
     "Niko1221/Strata": {
       "desc_en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
@@ -279,13 +283,6 @@
       "sent_date": "2026-11-18",
       "stars_int": 3193
     },
-    "TheAlgorithms/Java": {
-      "desc_en": "All Algorithms implemented in Java",
-      "pushed_at": "2026-11-11T21:56:41Z",
-      "release_tag": "",
-      "sent_date": "2026-11-12",
-      "stars_int": 67081
-    },
     "Tracer-Cloud/opensre": {
       "desc_en": "The open-source agent for CI/CD reliability.",
       "pushed_at": "2026-11-28T00:56:56Z",
@@ -359,12 +356,12 @@
     },
     "andrewyng/openworker": {
       "desc_en": "No description",
-      "first_sent": "2026-12-05",
-      "pushed_at": "2026-12-04T06:07:15Z",
+      "first_sent": "2026-12-13",
+      "pushed_at": "2026-12-13T07:25:44Z",
       "release_tag": "v0.3.1",
       "repushed": false,
-      "sent_date": "2026-12-05",
-      "stars_int": 20428
+      "sent_date": "2026-12-13",
+      "stars_int": 23382
     },
     "anthropics/formal-math": {
       "desc_en": "No description",
@@ -434,12 +431,12 @@
     },
     "bitcoin/bitcoin": {
       "desc_en": "Bitcoin Core integration/staging tree",
-      "first_sent": "2026-12-05",
-      "pushed_at": "2026-12-04T16:36:47Z",
+      "first_sent": "2026-12-13",
+      "pushed_at": "2026-12-12T08:38:18Z",
       "release_tag": "v32.1",
       "repushed": false,
-      "sent_date": "2026-12-05",
-      "stars_int": 91041
+      "sent_date": "2026-12-13",
+      "stars_int": 92404
     },
     "block/buzz": {
       "desc_en": "A hive mind communication platform",
@@ -468,12 +465,12 @@
     },
     "cursor/plugins": {
       "desc_en": "Cursor plugin specification and official plugins",
-      "first_sent": "2026-12-04",
-      "pushed_at": "2026-12-03T19:51:10Z",
+      "first_sent": "2026-12-13",
+      "pushed_at": "2026-12-13T01:00:39Z",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-04",
-      "stars_int": 21347
+      "sent_date": "2026-12-13",
+      "stars_int": 23781
     },
     "dmtrKovalenko/fframes": {
       "desc_en": "programmatic video rendering framework that is actually fast",
@@ -797,11 +794,11 @@
     },
     "hf:model:LumineResearch/Lumine2": {
       "desc_en": "",
-      "first_sent": "2026-12-05",
+      "first_sent": "2026-12-13",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-05",
+      "sent_date": "2026-12-13",
       "stars_int": 0
     },
     "hf:model:MemTensor/MemT-1.0-Pro": {
@@ -1024,13 +1021,22 @@
       "sent_date": "2026-12-06",
       "stars_int": 0
     },
-    "hf:model:google/medgemma-2-26B-A4B-it": {
+    "hf:model:ego-ai/Gemma-4-31B-Persona-Voice-GGUF": {
       "desc_en": "",
-      "first_sent": "2026-12-05",
+      "first_sent": "2026-12-13",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-05",
+      "sent_date": "2026-12-13",
+      "stars_int": 0
+    },
+    "hf:model:google/medgemma-2-26B-A4B-it": {
+      "desc_en": "",
+      "first_sent": "2026-12-13",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-13",
       "stars_int": 0
     },
     "hf:model:harness-hub/Qwen3.8-27B-opencode-adapted": {
@@ -1396,6 +1402,15 @@
       "sent_date": "2026-12-12",
       "stars_int": 0
     },
+    "hf:model:ukisai/Swift-Qwen4-35B-A3B-GGUF": {
+      "desc_en": "",
+      "first_sent": "2026-12-13",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-13",
+      "stars_int": 0
+    },
     "hf:model:ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF": {
       "desc_en": "",
       "first_sent": "2026-12-12",
@@ -1430,11 +1445,11 @@
     },
     "hf:model:unsloth/Qwen4-35B-A3B-GGUF": {
       "desc_en": "",
-      "first_sent": "2026-12-05",
+      "first_sent": "2026-12-13",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-05",
+      "sent_date": "2026-12-13",
       "stars_int": 0
     },
     "hf:model:unsloth/Qwen4-35B-A3B-MLX-4bit": {
@@ -2095,6 +2110,15 @@
       "sent_date": "2026-12-09",
       "stars_int": 0
     },
+    "hf:paper:2611.40627": {
+      "desc_en": "An agent builds and revises an executable spatial world from video observations, improving spatial question answering and recovery of missing objects.",
+      "first_sent": "2026-12-13",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-13",
+      "stars_int": 0
+    },
     "hf:paper:2611.40817": {
       "desc_en": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as executable programs makes appearance, geometry, and temporal dynamics explicit, y",
       "first_sent": "2026-12-06",
@@ -2365,6 +2389,15 @@
       "sent_date": "2026-12-08",
       "stars_int": 0
     },
+    "hf:paper:2612.09618": {
+      "desc_en": "A multi-agent video world model uses shared 3D anchors and 3D Anchor Attention to align video tokens across agents by scene geometry, improving cross-agent scene consistency and visual quality.",
+      "first_sent": "2026-12-13",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-13",
+      "stars_int": 0
+    },
     "hf:paper:2612.09708": {
       "desc_en": "A fully open 27B model is post-trained through benchmark-driven task construction and environment-task recursive self-improvement, achieving strong benchmark performance and faster training and inference while revealing trade-offs in reasoning length and tool use.",
       "first_sent": "2026-12-10",
@@ -2455,6 +2488,15 @@
       "sent_date": "2026-12-12",
       "stars_int": 0
     },
+    "hf:paper:2612.14607": {
+      "desc_en": "SpatialRT decouples physics from rendering to enable massive concurrent photorealistic embodied simulation, accelerating reinforcement learning, imitation, and world-action model training with zero-shot transfer to Unreal Engine.",
+      "first_sent": "2026-12-13",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-13",
+      "stars_int": 0
+    },
     "hf:paper:2612.15230": {
       "desc_en": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieva",
       "first_sent": "2026-12-12",
@@ -2462,6 +2504,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-12",
+      "stars_int": 0
+    },
+    "hf:paper:2612.15352": {
+      "desc_en": "A new benchmark evaluates multimodal large language model agents over ten consecutive workdays in six realistic workplaces, testing continual interaction, cross-day memory, and self-improvement through reusable workspace notes and control code.",
+      "first_sent": "2026-12-13",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-13",
       "stars_int": 0
     },
     "hf:paper:2612.15910": {
@@ -2507,6 +2558,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-11",
+      "stars_int": 0
+    },
+    "hf:paper:2612.17336": {
+      "desc_en": "An agentic framework edits video motion from text by converting source point tracks into target tracks and using a track-conditioned video-to-video model to generate and review the result.",
+      "first_sent": "2026-12-13",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-13",
       "stars_int": 0
     },
     "hf:paper:2612.17346": {
@@ -2792,6 +2852,15 @@
       "sent_date": "2026-12-08",
       "stars_int": 0
     },
+    "hf:space:naicoi/ltx25-image-audio-to-video": {
+      "desc_en": "Animate one image to a video driven by your audio",
+      "first_sent": "2026-12-13",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-13",
+      "stars_int": 0
+    },
     "hf:space:not-lain/background-removal": {
       "desc_en": "",
       "first_sent": "2026-12-06",
@@ -2871,11 +2940,11 @@
     },
     "hf:space:zerogpu-aoti/wan2-2-fp8da-aoti-faster": {
       "desc_en": "generate a video from an image with a text prompt",
-      "first_sent": "2026-12-05",
+      "first_sent": "2026-12-13",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-05",
+      "sent_date": "2026-12-13",
       "stars_int": 0
     },
     "hindsightai/hindsight": {
@@ -2886,13 +2955,6 @@
       "repushed": false,
       "sent_date": "2026-12-10",
       "stars_int": 68838
-    },
-    "homeassistant-ai/ha-mcp": {
-      "desc_en": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
-      "pushed_at": "2026-11-12T02:44:58Z",
-      "release_tag": "v9.2.0",
-      "sent_date": "2026-11-12",
-      "stars_int": 7441
     },
     "jackwener/OpenCLI": {
       "desc_en": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
@@ -3233,13 +3295,6 @@
       "sent_date": "2026-12-09",
       "stars_int": 83476
     },
-    "shadcn/improve": {
-      "desc_en": "Use your most capable model to audit your codebase and write plans for cheaper models to execute.",
-      "pushed_at": "2026-09-12T11:29:28Z",
-      "release_tag": "",
-      "sent_date": "2026-11-12",
-      "stars_int": 11012
-    },
     "sherlock-project/sherlock": {
       "desc_en": "Hunt down social media accounts by username across social networks",
       "first_sent": "2026-12-02",
@@ -3283,12 +3338,12 @@
     },
     "thesysdev/openui": {
       "desc_en": "The Open Standard for Generative UI",
-      "first_sent": "2026-12-05",
-      "pushed_at": "2026-12-05T01:28:36Z",
-      "release_tag": "@openuidev/devtools@0.3.2",
+      "first_sent": "2026-12-13",
+      "pushed_at": "2026-12-12T21:20:55Z",
+      "release_tag": "@openuidev/dashboard-library@1.2.0",
       "repushed": false,
-      "sent_date": "2026-12-05",
-      "stars_int": 17226
+      "sent_date": "2026-12-13",
+      "stars_int": 23229
     },
     "toeverything/AFFiNE": {
       "desc_en": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
@@ -3315,6 +3370,15 @@
       "sent_date": "2026-12-08",
       "stars_int": 105775
     },
+    "twobirdsfly/Hentai-Park": {
+      "desc_en": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "first_sent": "2026-12-13",
+      "pushed_at": "2026-12-12T16:33:13Z",
+      "release_tag": "v0.15.6",
+      "repushed": false,
+      "sent_date": "2026-12-13",
+      "stars_int": 10284
+    },
     "unslothai/unsloth": {
       "desc_en": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "first_sent": "2026-12-06",
@@ -3332,13 +3396,6 @@
       "repushed": false,
       "sent_date": "2026-12-02",
       "stars_int": 55108
-    },
-    "vercel-labs/agent-desktop": {
-      "desc_en": "Computer use CLI for AI agents",
-      "pushed_at": "2026-11-11T06:09:45Z",
-      "release_tag": "v1.2.0",
-      "sent_date": "2026-11-12",
-      "stars_int": 22199
     },
     "we-promise/sure": {
       "desc_en": "The personal finance app for everyone (by everyone)",
@@ -3388,11 +3445,11 @@
     "zed-industries/gpui": {
       "desc_en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "first_sent": "2026-12-11",
-      "pushed_at": "2026-12-11T09:40:45Z",
+      "pushed_at": "2026-12-13T07:56:53Z",
       "release_tag": "",
-      "repushed": false,
-      "sent_date": "2026-12-11",
-      "stars_int": 4981
+      "repushed": true,
+      "sent_date": "2026-12-13",
+      "stars_int": 6176
     },
     "zeux/meshoptimizer": {
       "desc_en": "Mesh optimization library that makes meshes smaller and faster to render",
