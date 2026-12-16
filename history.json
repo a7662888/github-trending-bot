@@ -57,11 +57,11 @@
     "BitterSecurity/Decepticon": {
       "desc_en": "Autonomous Hacking Agent for Red Team",
       "first_sent": "2026-12-13",
-      "pushed_at": "2026-12-13T07:32:10Z",
+      "pushed_at": "2026-12-16T08:55:16Z",
       "release_tag": "v2.2.2",
-      "repushed": false,
-      "sent_date": "2026-12-13",
-      "stars_int": 11337
+      "repushed": true,
+      "sent_date": "2026-12-16",
+      "stars_int": 16906
     },
     "ChromeDevTools/chrome-devtools-mcp": {
       "desc_en": "Chrome DevTools for coding agents",
@@ -97,6 +97,15 @@
       "sent_date": "2026-12-12",
       "stars_int": 209816
     },
+    "EL4CTEO/blender-skills": {
+      "desc_en": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+      "first_sent": "2026-12-16",
+      "pushed_at": "2026-12-15T21:54:39Z",
+      "release_tag": "v2.1.0",
+      "repushed": false,
+      "sent_date": "2026-12-16",
+      "stars_int": 6424
+    },
     "Ebony-Vinyl/dsh-our-free-model": {
       "desc_en": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
       "first_sent": "2026-12-01",
@@ -115,12 +124,12 @@
     },
     "HKUDS/CLI-Anything": {
       "desc_en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "first_sent": "2026-12-08",
+      "first_sent": "2026-12-16",
       "pushed_at": "2026-11-20T10:05:15Z",
       "release_tag": "v0.4.0",
       "repushed": false,
-      "sent_date": "2026-12-08",
-      "stars_int": 71825
+      "sent_date": "2026-12-16",
+      "stars_int": 74002
     },
     "HKUDS/DeepTutor": {
       "desc_en": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
@@ -157,13 +166,6 @@
       "repushed": false,
       "sent_date": "2026-12-04",
       "stars_int": 11318
-    },
-    "JuliusBrussee/caveman": {
-      "desc_en": "🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.",
-      "pushed_at": "2026-11-15T07:19:16Z",
-      "release_tag": "v4.1.0",
-      "sent_date": "2026-11-15",
-      "stars_int": 120194
     },
     "KKKKhazix/khazix-skills": {
       "desc_en": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
@@ -261,13 +263,6 @@
       "repushed": false,
       "sent_date": "2026-12-10",
       "stars_int": 6686
-    },
-    "QwenLM/qwen-code": {
-      "desc_en": "An open-source AI coding agent that lives in your terminal.",
-      "pushed_at": "2026-11-15T07:39:51Z",
-      "release_tag": "v0.27.4",
-      "sent_date": "2026-11-15",
-      "stars_int": 30430
     },
     "RinDig/icm-architect": {
       "desc_en": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
@@ -426,13 +421,6 @@
       "sent_date": "2026-12-12",
       "stars_int": 6986
     },
-    "ashhart/TensorFold": {
-      "desc_en": "LLM Inference Engine for Metal, CUDA and Vulkan.",
-      "pushed_at": "2026-11-15T04:07:33Z",
-      "release_tag": "v1.2.9",
-      "sent_date": "2026-11-15",
-      "stars_int": 2208
-    },
     "astral-sh/uv": {
       "desc_en": "An extremely fast Python package and project manager, written in Rust.",
       "pushed_at": "2026-11-19T00:24:53Z",
@@ -566,12 +554,12 @@
     },
     "flectar/mail": {
       "desc_en": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
-      "first_sent": "2026-12-08",
-      "pushed_at": "2026-12-08T05:37:44Z",
+      "first_sent": "2026-12-16",
+      "pushed_at": "2026-12-16T05:35:43Z",
       "release_tag": "v0.1.0-beta.1",
       "repushed": false,
-      "sent_date": "2026-12-08",
-      "stars_int": 3245
+      "sent_date": "2026-12-16",
+      "stars_int": 4904
     },
     "fluxcd/flux2": {
       "desc_en": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
@@ -625,12 +613,12 @@
     },
     "google-labs-code/stitch-skills": {
       "desc_en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "first_sent": "2026-12-07",
-      "pushed_at": "2026-12-05T20:55:06Z",
+      "first_sent": "2026-12-16",
+      "pushed_at": "2026-12-15T19:23:36Z",
       "release_tag": "v1.0",
       "repushed": false,
-      "sent_date": "2026-12-07",
-      "stars_int": 16975
+      "sent_date": "2026-12-16",
+      "stars_int": 18237
     },
     "google-research/paper-orchestra": {
       "desc_en": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
@@ -656,6 +644,15 @@
       "repushed": false,
       "sent_date": "2026-12-15",
       "stars_int": 106027
+    },
+    "hf:model:Aleph-Alpha/Bienenelfe-Mini": {
+      "desc_en": "",
+      "first_sent": "2026-12-16",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-16",
+      "stars_int": 0
     },
     "hf:model:Aleph-Alpha/Kolibri-1.1": {
       "desc_en": "",
@@ -875,13 +872,6 @@
       "sent_date": "2026-12-11",
       "stars_int": 0
     },
-    "hf:model:NousResearch/Arete-27B": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-15",
-      "stars_int": 0
-    },
     "hf:model:OVHaiLLM/Olala-v1.0-mini-7A1B": {
       "desc_en": "",
       "pushed_at": "",
@@ -918,11 +908,11 @@
     },
     "hf:model:Qwen/Qwen3.8-Flash-Next": {
       "desc_en": "",
-      "first_sent": "2026-12-08",
+      "first_sent": "2026-12-16",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-08",
+      "sent_date": "2026-12-16",
       "stars_int": 0
     },
     "hf:model:RadixArk/DaisyRose-27B": {
@@ -939,6 +929,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-07",
+      "stars_int": 0
+    },
+    "hf:model:Sandflow/dust-research-v1-9b": {
+      "desc_en": "",
+      "first_sent": "2026-12-16",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-16",
       "stars_int": 0
     },
     "hf:model:SyzygyResearch/Majorana-1": {
@@ -1157,13 +1156,6 @@
       "sent_date": "2026-11-18",
       "stars_int": 0
     },
-    "hf:model:meituan-longcat/LongCat-2.5": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-15",
-      "stars_int": 0
-    },
     "hf:model:meta-llama/Llama-3.1-8B-Instruct": {
       "desc_en": "",
       "pushed_at": "",
@@ -1173,11 +1165,11 @@
     },
     "hf:model:meta-llama/Meta-Llama-3-8B-Instruct": {
       "desc_en": "",
-      "first_sent": "2026-12-08",
+      "first_sent": "2026-12-16",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-08",
+      "sent_date": "2026-12-16",
       "stars_int": 0
     },
     "hf:model:microsoft/Aion-1.0-Instruct-2.3B": {
@@ -1223,11 +1215,11 @@
     },
     "hf:model:moonshotai/Kimi-K3.1-Pro": {
       "desc_en": "",
-      "first_sent": "2026-12-08",
+      "first_sent": "2026-12-16",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-08",
+      "sent_date": "2026-12-16",
       "stars_int": 0
     },
     "hf:model:nari-labs/Qwen3.8-27B-NariQ-GGUF": {
@@ -1551,13 +1543,6 @@
       "sent_date": "2026-11-16",
       "stars_int": 0
     },
-    "hf:paper:2608.22237": {
-      "desc_en": "Web-facing AI agents repeatedly access webpages, documents, repositories, and tool responses, yet reading interfaces often expose entire objects when only sparse evidence is needed. This over-reading increases token and latency costs and can dilute relevant evidence. We present SparseRead, a reusabl",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-15",
-      "stars_int": 0
-    },
     "hf:paper:2611.07222": {
       "desc_en": "Tool-using agents act on email, files, and payments, so an instruction hidden in a web page or a shared document can make an agent send data or money to an attacker. Many runtime defenses put a language model on the decision that lets an action through, so the decision depends on a model that may re",
       "pushed_at": "",
@@ -1570,13 +1555,6 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-16",
-      "stars_int": 0
-    },
-    "hf:paper:2611.08318": {
-      "desc_en": "Exposing benchmark success criteria to self-improving embodied coding agents can raise measured success under those criteria without improving instructed-task completion, and the advantage weakens under slight criteria changes and transfers poorly across tasks, while instruction-faithful criteria better reflect instructed-task performance.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-15",
       "stars_int": 0
     },
     "hf:paper:2611.10439": {
@@ -1598,20 +1576,6 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-25",
-      "stars_int": 0
-    },
-    "hf:paper:2611.12304": {
-      "desc_en": "Agentic workloads are a major source of LLM inference demand. Existing prefill--decode (PD) disaggregated serving systems offer limited flexibility for runtime adaptation of compute allocation and KV cache management, and rely on coarse signals that only partly capture the diverse and dynamic agent ",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-15",
-      "stars_int": 0
-    },
-    "hf:paper:2611.13410": {
-      "desc_en": "Low-bit quantized LLM agents can recover much of their task success through closed-loop guidance from a full-precision teacher, followed by unassisted student training on corrected and reference turns.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-15",
       "stars_int": 0
     },
     "hf:paper:2611.13509": {
@@ -1654,13 +1618,6 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-16",
-      "stars_int": 0
-    },
-    "hf:paper:2611.17167": {
-      "desc_en": "A decision model that acts poorly can still teach reinforcement learning policies effectively by judging complete action trajectories, improving success on ALFWorld and WebShop.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-15",
       "stars_int": 0
     },
     "hf:paper:2611.17460": {
@@ -2744,11 +2701,49 @@
       "sent_date": "2026-12-15",
       "stars_int": 0
     },
-    "hf:space:0ppxnhximxr/snapref": {
-      "desc_en": "SnapRef v2a, multiple references and your choice of style",
+    "hf:paper:2612.21234": {
+      "desc_en": "LLM judges can predict above chance whether proposed code changes improve target metrics when given implementation plans, but pairwise comparisons, biases, and execution costs limit their practical benefit for autonomous experimentation.",
+      "first_sent": "2026-12-16",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-15",
+      "repushed": false,
+      "sent_date": "2026-12-16",
+      "stars_int": 0
+    },
+    "hf:paper:2612.21946": {
+      "desc_en": "As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted across quantitative research and trading systems. Unlike general software bugs that surface as explicit crashes, quantitative defects often fail silently: code executes and yields pl",
+      "first_sent": "2026-12-16",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-16",
+      "stars_int": 0
+    },
+    "hf:paper:2612.21970": {
+      "desc_en": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a learning signal, and performance plateaus. We introduce ArtRL (Adaptively Rewriti",
+      "first_sent": "2026-12-16",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-16",
+      "stars_int": 0
+    },
+    "hf:paper:2612.22396": {
+      "desc_en": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learn",
+      "first_sent": "2026-12-16",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-16",
+      "stars_int": 0
+    },
+    "hf:paper:2612.22951": {
+      "desc_en": "JiT-World connects coding agents and a streaming video model through 2D boxes to enable on-demand, persistent, and continuously evolving interactive worlds without costly 3D annotations.",
+      "first_sent": "2026-12-16",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-16",
       "stars_int": 0
     },
     "hf:space:Alissonerdx/charactersheet-lora-demo": {
@@ -2808,6 +2803,15 @@
       "sent_date": "2026-11-29",
       "stars_int": 0
     },
+    "hf:space:Neurips-2026-MLIntern-Repro/neurips26-submission-form": {
+      "desc_en": "Check and submit your NeurIPS 2026 reproduction Space",
+      "first_sent": "2026-12-16",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-16",
+      "stars_int": 0
+    },
     "hf:space:Qdpie/SeeMeeS-Qwen-Image-Editor": {
       "desc_en": "Modified Qwen Image Editor with LoRAs",
       "first_sent": "2026-12-15",
@@ -2853,11 +2857,11 @@
     },
     "hf:space:Upsampler/wan-2-2-14b-image-to-video": {
       "desc_en": "Animate an image into a video with Wan 2.2 14B.",
-      "first_sent": "2026-12-08",
+      "first_sent": "2026-12-16",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-08",
+      "sent_date": "2026-12-16",
       "stars_int": 0
     },
     "hf:space:aet256/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental": {
@@ -2887,20 +2891,20 @@
     },
     "hf:space:asim586/moss-image-adult-fiction-demo": {
       "desc_en": "Fictional adult image generation with the MOSS LoRA",
-      "first_sent": "2026-12-08",
+      "first_sent": "2026-12-16",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-08",
+      "sent_date": "2026-12-16",
       "stars_int": 0
     },
     "hf:space:black-forest-labs/flung-8b": {
       "desc_en": "Chat with a language flow model, live decoding view",
-      "first_sent": "2026-12-08",
+      "first_sent": "2026-12-16",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-08",
+      "sent_date": "2026-12-16",
       "stars_int": 0
     },
     "hf:space:black-forest-labs/flux-3-image-klein": {
@@ -2965,13 +2969,6 @@
       "sent_date": "2026-11-28",
       "stars_int": 0
     },
-    "hf:space:hugging-apps/mirage-vision": {
-      "desc_en": "22 MB vision model - description, boxes, masks, OCR, forms",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-15",
-      "stars_int": 0
-    },
     "hf:space:hugging-apps/open-vision-banana": {
       "desc_en": "Generative visual perception — segment, depth, normals",
       "pushed_at": "",
@@ -2981,9 +2978,11 @@
     },
     "hf:space:ivannm/Qwen-Image-Edit-2509-LoRAs-Fast2-copy": {
       "desc_en": "Demo of the Collection of Qwen Image Editing LoRAs",
+      "first_sent": "2026-12-16",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-26",
+      "repushed": false,
+      "sent_date": "2026-12-16",
       "stars_int": 0
     },
     "hf:space:kulkas2pintu/QWEN_EDIT_IMAGE": {
@@ -3009,13 +3008,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-09",
-      "stars_int": 0
-    },
-    "hf:space:kulkas2pintu/wan777": {
-      "desc_en": "generate a video from an image with a text prompt",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-15",
       "stars_int": 0
     },
     "hf:space:linoyts/qwen-image-2-1-realtime": {
@@ -3203,12 +3195,12 @@
     },
     "kajisho5/ffmpeg-skill": {
       "desc_en": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-      "first_sent": "2026-12-08",
-      "pushed_at": "2026-12-07T01:13:54Z",
-      "release_tag": "v4.40.11",
+      "first_sent": "2026-12-16",
+      "pushed_at": "2026-12-12T12:51:23Z",
+      "release_tag": "v4.40.16",
       "repushed": false,
-      "sent_date": "2026-12-08",
-      "stars_int": 15057
+      "sent_date": "2026-12-16",
+      "stars_int": 17090
     },
     "koala73/worldmonitor": {
       "desc_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
@@ -3275,12 +3267,12 @@
     },
     "magnitudedev/magnitude": {
       "desc_en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "first_sent": "2026-12-08",
-      "pushed_at": "2026-12-08T06:23:48Z",
-      "release_tag": "@magnitudedev/cli@0.3.20",
+      "first_sent": "2026-12-16",
+      "pushed_at": "2026-12-16T04:39:50Z",
+      "release_tag": "@magnitudedev/cli@0.3.34",
       "repushed": false,
-      "sent_date": "2026-12-08",
-      "stars_int": 12109
+      "sent_date": "2026-12-16",
+      "stars_int": 20783
     },
     "mattpocock/skills": {
       "desc_en": "Skills for Real Engineers. Straight from my .agents directory.",
@@ -3327,12 +3319,12 @@
     },
     "mvanhorn/last30days-skill": {
       "desc_en": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "first_sent": "2026-12-07",
-      "pushed_at": "2026-12-06T18:42:15Z",
-      "release_tag": "v4.9.0",
+      "first_sent": "2026-12-16",
+      "pushed_at": "2026-12-16T06:26:29Z",
+      "release_tag": "v4.10.0",
       "repushed": false,
-      "sent_date": "2026-12-07",
-      "stars_int": 81458
+      "sent_date": "2026-12-16",
+      "stars_int": 84897
     },
     "n8n-io/nod": {
       "desc_en": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
@@ -3546,12 +3538,12 @@
     },
     "tt-a1i/archify": {
       "desc_en": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "first_sent": "2026-12-08",
-      "pushed_at": "2026-12-08T03:52:41Z",
+      "first_sent": "2026-12-16",
+      "pushed_at": "2026-12-16T01:25:17Z",
       "release_tag": "v3.3.5",
       "repushed": false,
-      "sent_date": "2026-12-08",
-      "stars_int": 105775
+      "sent_date": "2026-12-16",
+      "stars_int": 111178
     },
     "twobirdsfly/Hentai-Park": {
       "desc_en": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
