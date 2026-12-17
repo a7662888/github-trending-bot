@@ -29,12 +29,12 @@
     },
     "ArnasDon/wacrm": {
       "desc_en": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-      "first_sent": "2026-12-06",
-      "pushed_at": "2026-12-04T13:25:11Z",
-      "release_tag": "",
+      "first_sent": "2026-12-17",
+      "pushed_at": "2026-12-16T14:40:41Z",
+      "release_tag": "v0.8.0",
       "repushed": false,
-      "sent_date": "2026-12-06",
-      "stars_int": 3272
+      "sent_date": "2026-12-17",
+      "stars_int": 4919
     },
     "Asymptote-Labs/agent-beacon": {
       "desc_en": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
@@ -194,6 +194,15 @@
       "sent_date": "2026-12-13",
       "stars_int": 71529
     },
+    "MengTo/Skills": {
+      "desc_en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+      "first_sent": "2026-12-17",
+      "pushed_at": "2026-12-16T12:32:36Z",
+      "release_tag": "bw",
+      "repushed": false,
+      "sent_date": "2026-12-17",
+      "stars_int": 10657
+    },
     "MervinPraison/PraisonAI": {
       "desc_en": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
       "first_sent": "2026-12-12",
@@ -284,10 +293,12 @@
     },
     "Tencent/LoopForge": {
       "desc_en": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
-      "pushed_at": "2026-11-17T17:57:53Z",
-      "release_tag": "v0.4.0",
-      "sent_date": "2026-11-18",
-      "stars_int": 3193
+      "first_sent": "2026-12-17",
+      "pushed_at": "2026-12-16T13:02:39Z",
+      "release_tag": "v0.4.5",
+      "repushed": false,
+      "sent_date": "2026-12-17",
+      "stars_int": 6780
     },
     "Tracer-Cloud/opensre": {
       "desc_en": "The open-source agent for CI/CD reliability.",
@@ -330,12 +341,14 @@
       "sent_date": "2026-12-10",
       "stars_int": 10269
     },
-    "ZhuLinsen/daily_stock_analysis": {
-      "desc_en": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "pushed_at": "2026-11-15T15:47:25Z",
-      "release_tag": "v3.34.0",
-      "sent_date": "2026-11-16",
-      "stars_int": 72494
+    "Zaneris/passenger": {
+      "desc_en": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "first_sent": "2026-12-17",
+      "pushed_at": "2026-12-16T16:30:52Z",
+      "release_tag": "v0.5.7",
+      "repushed": false,
+      "sent_date": "2026-12-17",
+      "stars_int": 1894
     },
     "abhinavxd/libredesk": {
       "desc_en": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
@@ -412,6 +425,15 @@
       "sent_date": "2026-11-19",
       "stars_int": 58229
     },
+    "aquasecurity/trivy": {
+      "desc_en": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "first_sent": "2026-12-17",
+      "pushed_at": "2026-12-16T13:01:48Z",
+      "release_tag": "v0.77.0",
+      "repushed": false,
+      "sent_date": "2026-12-17",
+      "stars_int": 40487
+    },
     "arjun988/blender-skills": {
       "desc_en": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "first_sent": "2026-12-12",
@@ -485,11 +507,11 @@
     "danieldaeschle/rusty-teams": {
       "desc_en": "A fast, native Microsoft Teams chat client.",
       "first_sent": "2026-12-15",
-      "pushed_at": "2026-12-15T14:37:08Z",
-      "release_tag": "v0.9.0",
-      "repushed": false,
-      "sent_date": "2026-12-15",
-      "stars_int": 1545
+      "pushed_at": "2026-12-16T22:21:24Z",
+      "release_tag": "v0.10.1",
+      "repushed": true,
+      "sent_date": "2026-12-17",
+      "stars_int": 2611
     },
     "dmtrKovalenko/fframes": {
       "desc_en": "programmatic video rendering framework that is actually fast",
@@ -586,13 +608,6 @@
       "sent_date": "2026-11-19",
       "stars_int": 9810
     },
-    "ggml-org/ggml": {
-      "desc_en": "Tensor library for machine learning",
-      "pushed_at": "2026-11-13T08:34:20Z",
-      "release_tag": "v1.0.0",
-      "sent_date": "2026-11-16",
-      "stars_int": 15894
-    },
     "ggml-org/llama.cpp": {
       "desc_en": "LLM inference in C/C++",
       "first_sent": "2026-12-06",
@@ -601,6 +616,15 @@
       "repushed": false,
       "sent_date": "2026-12-06",
       "stars_int": 137640
+    },
+    "gofiber/fiber": {
+      "desc_en": "⚡️ Express inspired web framework written in Go",
+      "first_sent": "2026-12-17",
+      "pushed_at": "2026-12-17T00:51:29Z",
+      "release_tag": "v3.8.0",
+      "repushed": false,
+      "sent_date": "2026-12-17",
+      "stars_int": 40687
     },
     "goharbor/harbor": {
       "desc_en": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
@@ -746,13 +770,6 @@
       "sent_date": "2026-11-23",
       "stars_int": 0
     },
-    "hf:model:Edge0/Edge0-145B-q3k": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-16",
-      "stars_int": 0
-    },
     "hf:model:HuggingFaceTB/SmolVLM2-256M-Video-Instruct": {
       "desc_en": "",
       "pushed_at": "",
@@ -818,6 +835,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-11-30",
+      "stars_int": 0
+    },
+    "hf:model:LoyalAI/loyal-6gb": {
+      "desc_en": "",
+      "first_sent": "2026-12-17",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-17",
       "stars_int": 0
     },
     "hf:model:LumineResearch/Lumine2": {
@@ -888,6 +914,15 @@
       "sent_date": "2026-12-15",
       "stars_int": 0
     },
+    "hf:model:QUASAR-QAT/Qwen4-35B-A3B-GGUF": {
+      "desc_en": "",
+      "first_sent": "2026-12-17",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-17",
+      "stars_int": 0
+    },
     "hf:model:Qwen/Qwen3.5-9B": {
       "desc_en": "",
       "first_sent": "2026-12-09",
@@ -899,11 +934,11 @@
     },
     "hf:model:Qwen/Qwen3.8-27B": {
       "desc_en": "",
-      "first_sent": "2026-12-09",
+      "first_sent": "2026-12-17",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-09",
+      "sent_date": "2026-12-17",
       "stars_int": 0
     },
     "hf:model:Qwen/Qwen3.8-Flash-Next": {
@@ -1058,6 +1093,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-01",
+      "stars_int": 0
+    },
+    "hf:model:deepseek-ai/DeepSeek-V4.1-Flash": {
+      "desc_en": "",
+      "first_sent": "2026-12-17",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-17",
       "stars_int": 0
     },
     "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1017": {
@@ -1365,11 +1409,11 @@
     },
     "hf:model:sergiogmn/Qwen4-35B-A3B-Cyber-GGUF": {
       "desc_en": "",
-      "first_sent": "2026-12-09",
+      "first_sent": "2026-12-17",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-09",
+      "sent_date": "2026-12-17",
       "stars_int": 0
     },
     "hf:model:shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB": {
@@ -1536,32 +1580,11 @@
       "sent_date": "2026-11-22",
       "stars_int": 0
     },
-    "hf:paper:2607.13920": {
-      "desc_en": "A dynamic stress-testing framework shows that search agents often answer confidently despite unreliable retrieved evidence and may rely on memorized knowledge when documents are factually wrong.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-16",
-      "stars_int": 0
-    },
     "hf:paper:2611.07222": {
       "desc_en": "Tool-using agents act on email, files, and payments, so an instruction hidden in a web page or a shared document can make an agent send data or money to an attacker. Many runtime defenses put a language model on the decision that lets an action through, so the decision depends on a model that may re",
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-18",
-      "stars_int": 0
-    },
-    "hf:paper:2611.08219": {
-      "desc_en": "A real-source data synthesis framework trains a 4B agent on 4k task instances with supervised fine-tuning and rubric-based reinforcement learning, improving realistic productivity work and file-grounded reasoning over larger models.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-16",
-      "stars_int": 0
-    },
-    "hf:paper:2611.10439": {
-      "desc_en": "MixUA distills lessons from independent user-agent trajectories and assigns them to appropriate scopes to balance cross-user and cross-agent learning with privacy, evaluated by CrossLearnBench.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-16",
       "stars_int": 0
     },
     "hf:paper:2611.12068": {
@@ -1604,20 +1627,6 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-17",
-      "stars_int": 0
-    },
-    "hf:paper:2611.16409": {
-      "desc_en": "Language-model agents trained with reinforcement learning can improve by learning to create and curate experience artifacts that help future rollouts, not just by optimizing actions from scalar rewards.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-16",
-      "stars_int": 0
-    },
-    "hf:paper:2611.16961": {
-      "desc_en": "A hybrid decision model routes between implicit single-forward-pass answering and full autoregressive reasoning via a self-routing block trained with calibrated decision policy optimization, reducing token and latency costs while preserving accuracy.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-16",
       "stars_int": 0
     },
     "hf:paper:2611.17460": {
@@ -2656,6 +2665,15 @@
       "sent_date": "2026-12-12",
       "stars_int": 0
     },
+    "hf:paper:2612.17597": {
+      "desc_en": "EfficientJev is a data-free framework that reduces option-order bias in large language model agent decisions with O(log K) balanced layouts and cross-layout key-value reuse plus permutation-aware sparse inference, achieving higher accuracy at substantially lower latency.",
+      "first_sent": "2026-12-17",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-17",
+      "stars_int": 0
+    },
     "hf:paper:2612.18082": {
       "desc_en": "CAMEL is a modular multi-agent framework designed to support research on scaling laws of agents through scaling agents, environments, and evolution, and it is empirically validated across over 30 benchmarks.",
       "first_sent": "2026-12-15",
@@ -2701,6 +2719,15 @@
       "sent_date": "2026-12-15",
       "stars_int": 0
     },
+    "hf:paper:2612.20074": {
+      "desc_en": "Self-Shot enables a robot-use agent to build and refine its own in-context demonstrations from deployment experience, improving task progress without expert data, rewards, success signals, simulator state, or weight updates.",
+      "first_sent": "2026-12-17",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-17",
+      "stars_int": 0
+    },
     "hf:paper:2612.21234": {
       "desc_en": "LLM judges can predict above chance whether proposed code changes improve target metrics when given implementation plans, but pairwise comparisons, biases, and execution costs limit their practical benefit for autonomous experimentation.",
       "first_sent": "2026-12-16",
@@ -2737,6 +2764,15 @@
       "sent_date": "2026-12-16",
       "stars_int": 0
     },
+    "hf:paper:2612.22634": {
+      "desc_en": "AS1Bench is an agent-lifecycle benchmark of 15,696 text items across 8 domains and 80 tasks for evaluating System-One decision models, revealing substantial headroom and bottlenecks in long-trajectory verification, failure localization, and reflection triggering.",
+      "first_sent": "2026-12-17",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-17",
+      "stars_int": 0
+    },
     "hf:paper:2612.22951": {
       "desc_en": "JiT-World connects coding agents and a streaming video model through 2D boxes to enable on-demand, persistent, and continuously evolving interactive worlds without costly 3D annotations.",
       "first_sent": "2026-12-16",
@@ -2746,11 +2782,22 @@
       "sent_date": "2026-12-16",
       "stars_int": 0
     },
-    "hf:space:Alissonerdx/charactersheet-lora-demo": {
-      "desc_en": "Multi-view character sheet from one image (FLUX.2 LoRA)",
+    "hf:paper:2612.24280": {
+      "desc_en": "A training-free back-channel that reveals which facts each agent lacks prevents LLM multi-agent systems from over-weighting shared information, greatly improving decision accuracy and scalability.",
+      "first_sent": "2026-12-17",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-16",
+      "repushed": false,
+      "sent_date": "2026-12-17",
+      "stars_int": 0
+    },
+    "hf:paper:2612.24625": {
+      "desc_en": "Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction. However, existing agent memories rely on an implicit assumption that every conflict among remembered facts has a single winner: they let the model pick one version, ",
+      "first_sent": "2026-12-17",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-17",
       "stars_int": 0
     },
     "hf:space:Bambangd3/Qwen-Image-Edit-2509-Custom": {
@@ -2812,6 +2859,15 @@
       "sent_date": "2026-12-16",
       "stars_int": 0
     },
+    "hf:space:PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental": {
+      "desc_en": "Demo of the Collection of Qwen Image Edit LoRAs",
+      "first_sent": "2026-12-17",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-17",
+      "stars_int": 0
+    },
     "hf:space:Qdpie/SeeMeeS-Qwen-Image-Editor": {
       "desc_en": "Modified Qwen Image Editor with LoRAs",
       "first_sent": "2026-12-15",
@@ -2819,6 +2875,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-15",
+      "stars_int": 0
+    },
+    "hf:space:Rchoks/wan555": {
+      "desc_en": "generate a video from an image with a text prompt",
+      "first_sent": "2026-12-17",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-17",
       "stars_int": 0
     },
     "hf:space:Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora": {
@@ -2832,11 +2897,11 @@
     },
     "hf:space:RioShiina/ImageGen": {
       "desc_en": "Multi-task image generator with dynamic, chainable workflows",
-      "first_sent": "2026-12-05",
+      "first_sent": "2026-12-17",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-05",
+      "sent_date": "2026-12-17",
       "stars_int": 0
     },
     "hf:space:Saravutw/WAN2.2_I2V_LIGHTNING_4-8step_custom": {
@@ -2846,6 +2911,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-12",
+      "stars_int": 0
+    },
+    "hf:space:Simzy/Wan_2.2_I2V_14B_Custom_Lora": {
+      "desc_en": "Image to video, your lora + CivitAI, stitching, cost readout",
+      "first_sent": "2026-12-17",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-17",
       "stars_int": 0
     },
     "hf:space:TabArena/leaderboard": {
@@ -2914,13 +2988,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-14",
-      "stars_int": 0
-    },
-    "hf:space:dream2589632147/Dream-wan2-2-fp8da-aoti-preview-2": {
-      "desc_en": "Fast Wan 2.2 image-to-video with first/last frames",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-16",
       "stars_int": 0
     },
     "hf:space:hf-Asdqqq/wan2-2-i2v-v3": {
@@ -3064,11 +3131,11 @@
     },
     "hf:space:prithivMLmods/Qwen-Image-Edit-2511-LoRAs-Fast": {
       "desc_en": "Demo of the Collection of Qwen Image Edit LoRAs",
-      "first_sent": "2026-12-06",
+      "first_sent": "2026-12-17",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-06",
+      "sent_date": "2026-12-17",
       "stars_int": 0
     },
     "hf:space:prithivMLmods/flux-3-image-klein-loras-fast": {
@@ -3149,6 +3216,15 @@
       "repushed": false,
       "sent_date": "2026-12-08",
       "stars_int": 32379
+    },
+    "jamwithai/production-agentic-rag-course": {
+      "desc_en": "No description",
+      "first_sent": "2026-12-17",
+      "pushed_at": "2026-06-05T07:23:49Z",
+      "release_tag": "week7.0",
+      "repushed": false,
+      "sent_date": "2026-12-17",
+      "stars_int": 10898
     },
     "jesdga95/basalt": {
       "desc_en": "Local inference engine optimized for NVIDIA Blackwell",
@@ -3468,6 +3544,15 @@
       "sent_date": "2026-12-09",
       "stars_int": 83476
     },
+    "shanraisshan/claude-code-best-practice": {
+      "desc_en": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "first_sent": "2026-12-17",
+      "pushed_at": "2026-12-16T06:33:30Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-17",
+      "stars_int": 71300
+    },
     "sherlock-project/sherlock": {
       "desc_en": "Hunt down social media accounts by username across social networks",
       "first_sent": "2026-12-02",
@@ -3571,6 +3656,15 @@
       "repushed": false,
       "sent_date": "2026-12-02",
       "stars_int": 55108
+    },
+    "vllm-project/vllm-ascend": {
+      "desc_en": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "first_sent": "2026-12-17",
+      "pushed_at": "2026-12-16T16:42:44Z",
+      "release_tag": "v0.30.0.post2",
+      "repushed": false,
+      "sent_date": "2026-12-17",
+      "stars_int": 3364
     },
     "we-promise/sure": {
       "desc_en": "The personal finance app for everyone (by everyone)",
