@@ -81,13 +81,6 @@
       "sent_date": "2026-12-13",
       "stars_int": 15626
     },
-    "DeanChensj/jiangshan-map": {
-      "desc_en": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 198 territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
-      "pushed_at": "2026-11-16T11:59:10Z",
-      "release_tag": "v1.3.0",
-      "sent_date": "2026-11-17",
-      "stars_int": 6893
-    },
     "DietrichGebert/ponytail": {
       "desc_en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "first_sent": "2026-12-12",
@@ -402,12 +395,12 @@
     },
     "anthropics/skills": {
       "desc_en": "Public repository for Agent Skills",
-      "first_sent": "2026-12-10",
-      "pushed_at": "2026-12-04T17:29:03Z",
+      "first_sent": "2026-12-18",
+      "pushed_at": "2026-12-17T21:38:31Z",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-10",
-      "stars_int": 206512
+      "sent_date": "2026-12-18",
+      "stars_int": 209065
     },
     "antoniaci/blackbird": {
       "desc_en": "An OSINT tool to search for accounts by username and email in social networks.",
@@ -494,6 +487,15 @@
       "repushed": false,
       "sent_date": "2026-12-12",
       "stars_int": 85711
+    },
+    "commaai/openpilot": {
+      "desc_en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "first_sent": "2026-12-18",
+      "pushed_at": "2026-12-17T22:30:21Z",
+      "release_tag": "v1.0",
+      "repushed": false,
+      "sent_date": "2026-12-18",
+      "stars_int": 65275
     },
     "cursor/plugins": {
       "desc_en": "Cursor plugin specification and official plugins",
@@ -635,6 +637,15 @@
       "sent_date": "2026-12-09",
       "stars_int": 30068
     },
+    "google-gemini/gemini-skills": {
+      "desc_en": "Skills for the Gemini API, SDK and model/agent interactions",
+      "first_sent": "2026-12-18",
+      "pushed_at": "2026-12-17T10:10:29Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-18",
+      "stars_int": 5912
+    },
     "google-labs-code/stitch-skills": {
       "desc_en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "first_sent": "2026-12-16",
@@ -687,11 +698,11 @@
     },
     "hf:model:Amazon-FMR/Ergo": {
       "desc_en": "",
-      "first_sent": "2026-12-10",
+      "first_sent": "2026-12-18",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-10",
+      "sent_date": "2026-12-18",
       "stars_int": 0
     },
     "hf:model:AngelSlim/Hy4-flash-GGUF": {
@@ -740,13 +751,6 @@
       "sent_date": "2026-11-20",
       "stars_int": 0
     },
-    "hf:model:ConceptCountry/qwen-concept-27b": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-17",
-      "stars_int": 0
-    },
     "hf:model:DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF": {
       "desc_en": "",
       "first_sent": "2026-12-10",
@@ -786,13 +790,6 @@
       "sent_date": "2026-12-05",
       "stars_int": 0
     },
-    "hf:model:ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-17",
-      "stars_int": 0
-    },
     "hf:model:Jackrong/DeepSeek-V4-Pro-Qwen3.5-9B-MTP-GGUF": {
       "desc_en": "",
       "pushed_at": "",
@@ -819,13 +816,6 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-26",
-      "stars_int": 0
-    },
-    "hf:model:KRAFTON/Raon-1-nano": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-17",
       "stars_int": 0
     },
     "hf:model:LiquidAI/LFM3-1.7B": {
@@ -855,6 +845,15 @@
       "sent_date": "2026-12-13",
       "stars_int": 0
     },
+    "hf:model:Maincode/Matilda-Quokka-1-40B": {
+      "desc_en": "",
+      "first_sent": "2026-12-18",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-18",
+      "stars_int": 0
+    },
     "hf:model:MemTensor/MemT-1.0-Pro": {
       "desc_en": "",
       "pushed_at": "",
@@ -882,11 +881,11 @@
     },
     "hf:model:Nanbeige/Nanbeige4.3-3B": {
       "desc_en": "",
-      "first_sent": "2026-12-10",
+      "first_sent": "2026-12-18",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-10",
+      "sent_date": "2026-12-18",
       "stars_int": 0
     },
     "hf:model:Nanbeige/Nanbeige4.3-3B-GGUF": {
@@ -1364,6 +1363,15 @@
       "sent_date": "2026-11-22",
       "stars_int": 0
     },
+    "hf:model:perplexity-ai/hydra-1-flash": {
+      "desc_en": "",
+      "first_sent": "2026-12-18",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-18",
+      "stars_int": 0
+    },
     "hf:model:prism-ml/Ternary-Bonsai-2.5-27B-GGUF": {
       "desc_en": "",
       "first_sent": "2026-12-12",
@@ -1380,6 +1388,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-07",
+      "stars_int": 0
+    },
+    "hf:model:sabicap/sabi-noema-1.5": {
+      "desc_en": "",
+      "first_sent": "2026-12-18",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-18",
       "stars_int": 0
     },
     "hf:model:salesforce-sovereign-intelligence/SOV-Omni-1-Mini": {
@@ -1587,25 +1604,11 @@
       "sent_date": "2026-11-18",
       "stars_int": 0
     },
-    "hf:paper:2611.12068": {
-      "desc_en": "MIRIX-2.0 is a multi-agent memory system for LLM agents that achieves high accuracy and efficiency across QA and procedural benchmarks without fine-tuning.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-17",
-      "stars_int": 0
-    },
     "hf:paper:2611.12164": {
       "desc_en": "A code localizer is trained with scores from a frozen fixer via weighted supervised fine-tuning, improving bug localization and patch success for a small coding agent without tests or reinforcement learning.",
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-25",
-      "stars_int": 0
-    },
-    "hf:paper:2611.13509": {
-      "desc_en": "Mobile AI Factory is an agentic system that automatically builds task- and phone-specific fine-tuned quantized small language models, using an orchestrator LLM, real device measurements, and adaptive search to match or outperform larger models with much less GPU time.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-17",
       "stars_int": 0
     },
     "hf:paper:2611.14848": {
@@ -1620,13 +1623,6 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-19",
-      "stars_int": 0
-    },
-    "hf:paper:2611.15789": {
-      "desc_en": "Controllable real-world video generation models can condition on a rendered graybox proxy video, which fixes layout, motion and camera. Coding agents can build such videos by reconstructing a 4D scene in Blender, yet no benchmark checks both these videos and the long, multi-shot scenes behind them. ",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-17",
       "stars_int": 0
     },
     "hf:paper:2611.17460": {
@@ -1648,20 +1644,6 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-18",
-      "stars_int": 0
-    },
-    "hf:paper:2611.18359": {
-      "desc_en": "Agentic robotics, centered on an Embodied System 2 formed by a foundation model and embodied harness, requires a shared evaluation framework and research roadmap to achieve reliable physical autonomy.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-17",
-      "stars_int": 0
-    },
-    "hf:paper:2611.18397": {
-      "desc_en": "Gamer is a generalist agent framework that integrates perception, memory, and multi-step reasoning, trained through continued pre-training, sparse-thinking instruction tuning, and multi-turn reinforcement learning to interact efficiently in 2D and 3D environments.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-17",
       "stars_int": 0
     },
     "hf:paper:2611.20218": {
@@ -2503,6 +2485,15 @@
       "sent_date": "2026-12-09",
       "stars_int": 0
     },
+    "hf:paper:2612.11568": {
+      "desc_en": "Anticipating the user's immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion.",
+      "first_sent": "2026-12-18",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-18",
+      "stars_int": 0
+    },
     "hf:paper:2612.12838": {
       "desc_en": "A benchmark evaluates whether large language model agents can improve working methods so that gains generalize to hidden inputs, revealing that current systems still fall short.",
       "first_sent": "2026-12-10",
@@ -2782,6 +2773,15 @@
       "sent_date": "2026-12-16",
       "stars_int": 0
     },
+    "hf:paper:2612.23105": {
+      "desc_en": "For vision-language-action models, passing concise, action-relevant information that the policy cannot see or infer and matching training context to deployment context improves robotic task success.",
+      "first_sent": "2026-12-18",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-18",
+      "stars_int": 0
+    },
     "hf:paper:2612.24280": {
       "desc_en": "A training-free back-channel that reveals which facts each agent lacks prevents LLM multi-agent systems from over-weighting shared information, greatly improving decision accuracy and scalability.",
       "first_sent": "2026-12-17",
@@ -2800,6 +2800,33 @@
       "sent_date": "2026-12-17",
       "stars_int": 0
     },
+    "hf:paper:2612.25636": {
+      "desc_en": "We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it. Our post-training recipe strengthens enterprise performance on a modest compute budget (approximately 12,500 GPU-hours) while retaining the base model's broader capabilities. Our approach f",
+      "first_sent": "2026-12-18",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-18",
+      "stars_int": 0
+    },
+    "hf:paper:2612.26190": {
+      "desc_en": "VideoFoundry is a self-evolving agentic data engine that automates video collection and annotation using verifier feedback to improve target VideoLLM performance across diverse domains, outperforming human annotation at lower cost and faster speed.",
+      "first_sent": "2026-12-18",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-18",
+      "stars_int": 0
+    },
+    "hf:paper:2612.26709": {
+      "desc_en": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic ",
+      "first_sent": "2026-12-18",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-18",
+      "stars_int": 0
+    },
     "hf:space:Bambangd3/Qwen-Image-Edit-2509-Custom": {
       "desc_en": "Demo of the Collection of Qwen Image Editing LoRAs",
       "first_sent": "2026-12-15",
@@ -2811,11 +2838,11 @@
     },
     "hf:space:Hittler-AI/FLUX.2-Klein-Multi-LoRA": {
       "desc_en": "Use multiple FLUX.2-Klein LoRAs",
-      "first_sent": "2026-12-07",
+      "first_sent": "2026-12-18",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-07",
+      "sent_date": "2026-12-18",
       "stars_int": 0
     },
     "hf:space:JCisHERE/wan2-2-i2v-v3": {
@@ -3043,6 +3070,24 @@
       "sent_date": "2026-11-18",
       "stars_int": 0
     },
+    "hf:space:hugging-apps/qwen-qwen-image-2-1-turbo": {
+      "desc_en": "8-step text-to-image and editing with Qwen-Image-2.1-Turbo",
+      "first_sent": "2026-12-18",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-18",
+      "stars_int": 0
+    },
+    "hf:space:hugging-apps/vidu-s3-avatar": {
+      "desc_en": "Portrait + speech to lip-synced talking video",
+      "first_sent": "2026-12-18",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-18",
+      "stars_int": 0
+    },
     "hf:space:ivannm/Qwen-Image-Edit-2509-LoRAs-Fast2-copy": {
       "desc_en": "Demo of the Collection of Qwen Image Editing LoRAs",
       "first_sent": "2026-12-16",
@@ -3115,11 +3160,11 @@
     },
     "hf:space:prashant-AI-ML/Wan-2.2-pro-Superb": {
       "desc_en": "generate a video from an image with a text prompt",
-      "first_sent": "2026-12-10",
+      "first_sent": "2026-12-18",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-10",
+      "sent_date": "2026-12-18",
       "stars_int": 0
     },
     "hf:space:prithivMLmods/Qwen-Image-Edit-2509-LoRAs-Fast": {
@@ -3192,12 +3237,12 @@
     },
     "hindsightai/hindsight": {
       "desc_en": "Hindsight: Agent Memory That Learns",
-      "first_sent": "2026-12-10",
-      "pushed_at": "2026-12-10T01:34:13Z",
-      "release_tag": "v1.3.1",
+      "first_sent": "2026-12-18",
+      "pushed_at": "2026-12-17T22:08:40Z",
+      "release_tag": "v1.3.2",
       "repushed": false,
-      "sent_date": "2026-12-10",
-      "stars_int": 68838
+      "sent_date": "2026-12-18",
+      "stars_int": 74519
     },
     "horizon-rust/horizon": {
       "desc_en": "Minecraft 26.3 rewritten in Rust.",
@@ -3297,13 +3342,13 @@
       "stars_int": 12067
     },
     "langbot-app/LangBot": {
-      "desc_en": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "first_sent": "2026-12-10",
-      "pushed_at": "2026-12-10T08:17:50Z",
-      "release_tag": "v4.12.1",
+      "desc_en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "first_sent": "2026-12-18",
+      "pushed_at": "2026-12-17T19:36:16Z",
+      "release_tag": "v4.12.3",
       "repushed": false,
-      "sent_date": "2026-12-10",
-      "stars_int": 20950
+      "sent_date": "2026-12-18",
+      "stars_int": 25575
     },
     "laravel/rust": {
       "desc_en": "Laravel Rust is a full-stack web framework for ambitious applications.",
@@ -3386,12 +3431,12 @@
     },
     "mksglu/context-mode": {
       "desc_en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "first_sent": "2026-12-10",
-      "pushed_at": "2026-12-10T03:32:53Z",
-      "release_tag": "v2.2.11",
+      "first_sent": "2026-12-18",
+      "pushed_at": "2026-12-17T22:23:57Z",
+      "release_tag": "v2.2.21",
       "repushed": false,
-      "sent_date": "2026-12-10",
-      "stars_int": 35565
+      "sent_date": "2026-12-18",
+      "stars_int": 42116
     },
     "mvanhorn/last30days-skill": {
       "desc_en": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
@@ -3448,11 +3493,11 @@
     "openai/plugins": {
       "desc_en": "OpenAI Plugins",
       "first_sent": "2026-12-15",
-      "pushed_at": "2026-12-14T22:05:03Z",
+      "pushed_at": "2026-12-17T20:16:30Z",
       "release_tag": "",
-      "repushed": false,
-      "sent_date": "2026-12-15",
-      "stars_int": 8941
+      "repushed": true,
+      "sent_date": "2026-12-18",
+      "stars_int": 11180
     },
     "openvinotoolkit/openvino": {
       "desc_en": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
@@ -3483,12 +3528,12 @@
     },
     "pingdotgg/t3code": {
       "desc_en": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "first_sent": "2026-12-10",
-      "pushed_at": "2026-12-10T08:18:24Z",
-      "release_tag": "v0.1.15",
+      "first_sent": "2026-12-18",
+      "pushed_at": "2026-12-17T22:44:29Z",
+      "release_tag": "v0.1.16",
       "repushed": false,
-      "sent_date": "2026-12-10",
-      "stars_int": 95084
+      "sent_date": "2026-12-18",
+      "stars_int": 103937
     },
     "pookjw/HermesEnabler": {
       "desc_en": "Enable Hermès Watch Faces on any Apple Watch devices",
