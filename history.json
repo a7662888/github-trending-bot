@@ -47,12 +47,12 @@
     },
     "BaaRai/ARTEX": {
       "desc_en": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "first_sent": "2026-12-11",
-      "pushed_at": "2026-12-11T09:16:42Z",
-      "release_tag": "v0.7.1",
+      "first_sent": "2026-12-19",
+      "pushed_at": "2026-12-18T22:35:06Z",
+      "release_tag": "v0.7.2",
       "repushed": false,
-      "sent_date": "2026-12-11",
-      "stars_int": 37298
+      "sent_date": "2026-12-19",
+      "stars_int": 46127
     },
     "BitterSecurity/Decepticon": {
       "desc_en": "Autonomous Hacking Agent for Red Team",
@@ -187,6 +187,15 @@
       "sent_date": "2026-12-13",
       "stars_int": 71529
     },
+    "Leonxlnx/cinetic": {
+      "desc_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "first_sent": "2026-12-19",
+      "pushed_at": "2026-12-16T16:54:37Z",
+      "release_tag": "v3.0.0",
+      "repushed": false,
+      "sent_date": "2026-12-19",
+      "stars_int": 3944
+    },
     "MengTo/Skills": {
       "desc_en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
       "first_sent": "2026-12-17",
@@ -221,6 +230,15 @@
       "sent_date": "2026-11-19",
       "stars_int": 3726
     },
+    "NVIDIA/physicsnemo": {
+      "desc_en": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "first_sent": "2026-12-19",
+      "pushed_at": "2026-12-18T22:40:01Z",
+      "release_tag": "v2.3.0",
+      "repushed": false,
+      "sent_date": "2026-12-19",
+      "stars_int": 3798
+    },
     "Niko1221/Strata": {
       "desc_en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "first_sent": "2026-12-14",
@@ -232,12 +250,12 @@
     },
     "NousResearch/hermes-agent": {
       "desc_en": "The agent that grows with you",
-      "first_sent": "2026-12-11",
-      "pushed_at": "2026-12-11T09:43:54Z",
-      "release_tag": "v1.0.2",
+      "first_sent": "2026-12-19",
+      "pushed_at": "2026-12-18T22:48:36Z",
+      "release_tag": "v1.0.7",
       "repushed": false,
-      "sent_date": "2026-12-11",
-      "stars_int": 270514
+      "sent_date": "2026-12-19",
+      "stars_int": 274245
     },
     "Nutlope/hallmark": {
       "desc_en": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
@@ -265,6 +283,15 @@
       "repushed": false,
       "sent_date": "2026-12-10",
       "stars_int": 6686
+    },
+    "Ray-lea/Argus": {
+      "desc_en": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "first_sent": "2026-12-19",
+      "pushed_at": "2026-12-18T20:36:28Z",
+      "release_tag": "v0.9.1",
+      "repushed": false,
+      "sent_date": "2026-12-19",
+      "stars_int": 26046
     },
     "RinDig/icm-architect": {
       "desc_en": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
@@ -560,6 +587,15 @@
       "sent_date": "2026-12-10",
       "stars_int": 10067
     },
+    "fastrepl/anarlog": {
+      "desc_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "first_sent": "2026-12-19",
+      "pushed_at": "2026-12-18T22:14:54Z",
+      "release_tag": "desktop_v2.0.20",
+      "repushed": false,
+      "sent_date": "2026-12-19",
+      "stars_int": 10526
+    },
     "figma/mcp-server-guide": {
       "desc_en": "A guide on how to use the Figma MCP server",
       "first_sent": "2026-12-06",
@@ -760,18 +796,20 @@
       "sent_date": "2026-12-10",
       "stars_int": 0
     },
-    "hf:model:Edge0/Edge0-120B-NVFP4": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-18",
-      "stars_int": 0
-    },
     "hf:model:Edge0/Edge0-145B-NVFP4": {
       "desc_en": "",
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-23",
+      "stars_int": 0
+    },
+    "hf:model:GeneralReasoning/Relic-Y2K-20B-Chat": {
+      "desc_en": "",
+      "first_sent": "2026-12-19",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-19",
       "stars_int": 0
     },
     "hf:model:HuggingFaceTB/SmolVLM2-256M-Video-Instruct": {
@@ -795,13 +833,6 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-20",
-      "stars_int": 0
-    },
-    "hf:model:KORMo-VL/KORMo-Web-11B": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-18",
       "stars_int": 0
     },
     "hf:model:KORMo-VL/KORMo-Web-4B": {
@@ -890,11 +921,11 @@
     },
     "hf:model:Nanbeige/Nanbeige4.3-3B-GGUF": {
       "desc_en": "",
-      "first_sent": "2026-12-11",
+      "first_sent": "2026-12-19",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-11",
+      "sent_date": "2026-12-19",
       "stars_int": 0
     },
     "hf:model:OVHaiLLM/Olala-v1.0-mini-7A1B": {
@@ -1192,13 +1223,6 @@
       "sent_date": "2026-11-26",
       "stars_int": 0
     },
-    "hf:model:maxwell-model/Maxwell-V1-Flash": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-18",
-      "stars_int": 0
-    },
     "hf:model:meta-llama/Llama-3.1-8B-Instruct": {
       "desc_en": "",
       "pushed_at": "",
@@ -1213,6 +1237,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-16",
+      "stars_int": 0
+    },
+    "hf:model:meta-models/Muse-Glimmer-1.5-30B": {
+      "desc_en": "",
+      "first_sent": "2026-12-19",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-19",
       "stars_int": 0
     },
     "hf:model:microsoft/Aion-1.0-Instruct-2.3B": {
@@ -1247,6 +1280,24 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-04",
+      "stars_int": 0
+    },
+    "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview": {
+      "desc_en": "",
+      "first_sent": "2026-12-19",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-19",
+      "stars_int": 0
+    },
+    "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview": {
+      "desc_en": "",
+      "first_sent": "2026-12-19",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-19",
       "stars_int": 0
     },
     "hf:model:mlx-community/Inkling-2-Mini-oQ4e-mtp": {
@@ -1597,13 +1648,6 @@
       "sent_date": "2026-11-22",
       "stars_int": 0
     },
-    "hf:paper:2611.07222": {
-      "desc_en": "Tool-using agents act on email, files, and payments, so an instruction hidden in a web page or a shared document can make an agent send data or money to an attacker. Many runtime defenses put a language model on the decision that lets an action through, so the decision depends on a model that may re",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-18",
-      "stars_int": 0
-    },
     "hf:paper:2611.12164": {
       "desc_en": "A code localizer is trained with scores from a frozen fixer via weighted supervised fine-tuning, improving bug localization and patch success for a small coding agent without tests or reinforcement learning.",
       "pushed_at": "",
@@ -1639,27 +1683,6 @@
       "sent_date": "2026-11-19",
       "stars_int": 0
     },
-    "hf:paper:2611.17814": {
-      "desc_en": "With the rapid advancement of Large Language Models (LLMs), an increasing number of users are turning to LLM-powered agents for conversational shopping in e-commerce. However, the user needs continue to change as new product categories, procurement scenarios, and feature requests emerge. At the same",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-18",
-      "stars_int": 0
-    },
-    "hf:paper:2611.20218": {
-      "desc_en": "A benchmark of realistic software engineering assignments reveals that current coding agents struggle to track requirements from clarification through implementation, verification, and handoff, completing few tasks despite partial test success.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-18",
-      "stars_int": 0
-    },
-    "hf:paper:2611.20882": {
-      "desc_en": "Application optimization requires coding agents to discover useful changes and coordinate them across a complete program while preserving the required computation. We introduce Accelerate Bench, a benchmark of 32 CPU optimization tasks adapted from scientific applications and supercomputing competit",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-18",
-      "stars_int": 0
-    },
     "hf:paper:2611.20992": {
       "desc_en": "Medical image understanding with vision-language models (VLMs) typically relies on autoregressively generating reasoning and answer tokens. These unnecessary tokens make the inference cost scale with the response length and force the answer to be parsed from free-form text, incurring avoidable laten",
       "pushed_at": "",
@@ -1679,13 +1702,6 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-20",
-      "stars_int": 0
-    },
-    "hf:paper:2611.21218": {
-      "desc_en": "InclusionMed is an open medical AI evaluation initiative that audits and reproduces benchmarks across healthcare roles and capabilities, revealing that model rankings and inference costs vary by context and motivating broader, context-specific evaluation.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-18",
       "stars_int": 0
     },
     "hf:paper:2611.21373": {
@@ -2800,6 +2816,15 @@
       "sent_date": "2026-12-17",
       "stars_int": 0
     },
+    "hf:paper:2612.25282": {
+      "desc_en": "A rolling-verified workflow enables AI agents to improve continually from noisy interaction feedback by proposing changes and validating them on later tasks, achieving better held-out performance than baselines.",
+      "first_sent": "2026-12-19",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-19",
+      "stars_int": 0
+    },
     "hf:paper:2612.25636": {
       "desc_en": "We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it. Our post-training recipe strengthens enterprise performance on a modest compute budget (approximately 12,500 GPU-hours) while retaining the base model's broader capabilities. Our approach f",
       "first_sent": "2026-12-18",
@@ -2807,6 +2832,24 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-18",
+      "stars_int": 0
+    },
+    "hf:paper:2612.25928": {
+      "desc_en": "In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists. We introduce Codar-Bio-Bench, a benchmark of 20 studies on public datasets",
+      "first_sent": "2026-12-19",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-19",
+      "stars_int": 0
+    },
+    "hf:paper:2612.26079": {
+      "desc_en": "A new benchmark of interactive toy tasks shows that frontier AI agents handle static visual perception well but struggle with active exploration and rule induction, identifying the perception-action loop as the central bottleneck.",
+      "first_sent": "2026-12-19",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-19",
       "stars_int": 0
     },
     "hf:paper:2612.26190": {
@@ -2825,6 +2868,24 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-18",
+      "stars_int": 0
+    },
+    "hf:paper:2612.29005": {
+      "desc_en": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce",
+      "first_sent": "2026-12-19",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-19",
+      "stars_int": 0
+    },
+    "hf:paper:2612.29072": {
+      "desc_en": "PEAR-Go is an efficient post-training method that improves robot-use agents' success rates while cutting training and inference costs by using atomic-task training, a thinking allowance reward, and action-aware context dropping.",
+      "first_sent": "2026-12-19",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-19",
       "stars_int": 0
     },
     "hf:space:Bambangd3/Qwen-Image-Edit-2509-Custom": {
@@ -2886,6 +2947,15 @@
       "sent_date": "2026-12-16",
       "stars_int": 0
     },
+    "hf:space:Onise/Qwen-Image-Edit-2509-LoRAs-Fast2": {
+      "desc_en": "Demo of the Collection of Qwen Image Editing LoRAs",
+      "first_sent": "2026-12-19",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-19",
+      "stars_int": 0
+    },
     "hf:space:PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental": {
       "desc_en": "Demo of the Collection of Qwen Image Edit LoRAs",
       "first_sent": "2026-12-17",
@@ -2915,11 +2985,11 @@
     },
     "hf:space:Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora": {
       "desc_en": "",
-      "first_sent": "2026-12-11",
+      "first_sent": "2026-12-19",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-11",
+      "sent_date": "2026-12-19",
       "stars_int": 0
     },
     "hf:space:RioShiina/ImageGen": {
@@ -3040,13 +3110,6 @@
       "sent_date": "2026-11-28",
       "stars_int": 0
     },
-    "hf:space:hugging-apps/haru-4b": {
-      "desc_en": "Full-duplex speech-to-speech dialogue with Haru-4B",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-18",
-      "stars_int": 0
-    },
     "hf:space:hugging-apps/inkling-2-mini-3d-coder": {
       "desc_en": "Text to interactive Three.js 3D scenes",
       "first_sent": "2026-12-10",
@@ -3061,13 +3124,6 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-28",
-      "stars_int": 0
-    },
-    "hf:space:hugging-apps/open-vision-banana": {
-      "desc_en": "Generative visual perception — segment, depth, normals",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-18",
       "stars_int": 0
     },
     "hf:space:hugging-apps/qwen-qwen-image-2-1-turbo": {
@@ -3104,13 +3160,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-04",
-      "stars_int": 0
-    },
-    "hf:space:kulkas2pintu/kv-i2v": {
-      "desc_en": "Wan 2.2 image-to-clip with KV adapters",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-18",
       "stars_int": 0
     },
     "hf:space:kulkas2pintu/wan222": {
@@ -3325,12 +3374,12 @@
     },
     "koala73/worldmonitor": {
       "desc_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "first_sent": "2026-12-11",
-      "pushed_at": "2026-12-11T09:42:42Z",
+      "first_sent": "2026-12-19",
+      "pushed_at": "2026-12-18T22:30:59Z",
       "release_tag": "v2.11.11",
       "repushed": false,
-      "sent_date": "2026-12-11",
-      "stars_int": 92576
+      "sent_date": "2026-12-19",
+      "stars_int": 95582
     },
     "kunkundi/crossdesk": {
       "desc_en": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
@@ -3526,6 +3575,15 @@
       "sent_date": "2026-12-01",
       "stars_int": 119853
     },
+    "php/php-src": {
+      "desc_en": "The PHP Interpreter",
+      "first_sent": "2026-12-19",
+      "pushed_at": "2026-12-18T22:36:40Z",
+      "release_tag": "php-8.6.1",
+      "repushed": false,
+      "sent_date": "2026-12-19",
+      "stars_int": 41976
+    },
     "pingdotgg/t3code": {
       "desc_en": "The best way to control Claude Code, Codex and more from any computer or phone",
       "first_sent": "2026-12-18",
@@ -3684,6 +3742,15 @@
       "sent_date": "2026-12-13",
       "stars_int": 10284
     },
+    "unitycatalog/unitycatalog": {
+      "desc_en": "Open, Multi-modal Catalog for Data & AI",
+      "first_sent": "2026-12-19",
+      "pushed_at": "2026-12-18T21:54:43Z",
+      "release_tag": "v0.8.0",
+      "repushed": false,
+      "sent_date": "2026-12-19",
+      "stars_int": 3979
+    },
     "unslothai/unsloth": {
       "desc_en": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "first_sent": "2026-12-14",
@@ -3758,12 +3825,12 @@
     },
     "zed-industries/gpui": {
       "desc_en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "first_sent": "2026-12-11",
-      "pushed_at": "2026-12-13T07:56:53Z",
-      "release_tag": "",
-      "repushed": true,
-      "sent_date": "2026-12-13",
-      "stars_int": 6176
+      "first_sent": "2026-12-19",
+      "pushed_at": "2026-12-18T21:02:46Z",
+      "release_tag": "shaders-metal-d745e2f8fb7d",
+      "repushed": false,
+      "sent_date": "2026-12-19",
+      "stars_int": 7755
     },
     "zeux/meshoptimizer": {
       "desc_en": "Mesh optimization library that makes meshes smaller and faster to render",
