@@ -9,6 +9,15 @@
       "sent_date": "2026-12-20",
       "stars_int": 15690
     },
+    "1jehuang/jcode": {
+      "desc_en": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "first_sent": "2026-12-21",
+      "pushed_at": "2026-12-20T21:01:19Z",
+      "release_tag": "v1.11.7",
+      "repushed": false,
+      "sent_date": "2026-12-21",
+      "stars_int": 23024
+    },
     "AgriciDaniel/claude-seo": {
       "desc_en": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
       "first_sent": "2026-12-02",
@@ -65,12 +74,12 @@
     },
     "BitterSecurity/Decepticon": {
       "desc_en": "Autonomous Hacking Agent for Red Team",
-      "first_sent": "2026-12-13",
-      "pushed_at": "2026-12-16T08:55:16Z",
+      "first_sent": "2026-12-21",
+      "pushed_at": "2026-12-20T17:51:32Z",
       "release_tag": "v2.2.2",
-      "repushed": true,
-      "sent_date": "2026-12-16",
-      "stars_int": 16906
+      "repushed": false,
+      "sent_date": "2026-12-21",
+      "stars_int": 21051
     },
     "ChromeDevTools/chrome-devtools-mcp": {
       "desc_en": "Chrome DevTools for coding agents",
@@ -322,6 +331,15 @@
       "sent_date": "2026-12-15",
       "stars_int": 12608
     },
+    "SnailSploit/Claude-Red": {
+      "desc_en": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "first_sent": "2026-12-21",
+      "pushed_at": "2026-11-17T14:13:12Z",
+      "release_tag": "v0.3.0",
+      "repushed": false,
+      "sent_date": "2026-12-21",
+      "stars_int": 12916
+    },
     "TauricResearch/TradingAgents": {
       "desc_en": "TradingAgents: Towards Agentic Finance Research",
       "first_sent": "2026-12-05",
@@ -390,6 +408,15 @@
       "sent_date": "2026-12-17",
       "stars_int": 1894
     },
+    "ZigZagBoi1/V14.00-v14.23-Research": {
+      "desc_en": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+      "first_sent": "2026-12-21",
+      "pushed_at": "2026-12-20T19:16:36Z",
+      "release_tag": "marhen-v0.1",
+      "repushed": false,
+      "sent_date": "2026-12-21",
+      "stars_int": 915
+    },
     "abhinavxd/libredesk": {
       "desc_en": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
       "first_sent": "2026-12-14",
@@ -401,12 +428,12 @@
     },
     "ag-ui-protocol/ag-ui": {
       "desc_en": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "first_sent": "2026-11-30",
-      "pushed_at": "2026-11-27T22:38:34Z",
-      "release_tag": "release/2026-11-27",
+      "first_sent": "2026-12-21",
+      "pushed_at": "2026-12-20T07:29:59Z",
+      "release_tag": "release/2026-12-18",
       "repushed": false,
-      "sent_date": "2026-11-30",
-      "stars_int": 22170
+      "sent_date": "2026-12-21",
+      "stars_int": 23307
     },
     "alibaba/open-code-review": {
       "desc_en": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
@@ -534,12 +561,12 @@
     },
     "cursor/plugins": {
       "desc_en": "Cursor plugin specification and official plugins",
-      "first_sent": "2026-12-13",
-      "pushed_at": "2026-12-13T01:00:39Z",
+      "first_sent": "2026-12-21",
+      "pushed_at": "2026-12-20T18:55:37Z",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-13",
-      "stars_int": 23781
+      "sent_date": "2026-12-21",
+      "stars_int": 26652
     },
     "danieldaeschle/rusty-teams": {
       "desc_en": "A fast, native Microsoft Teams chat client.",
@@ -549,6 +576,15 @@
       "repushed": true,
       "sent_date": "2026-12-17",
       "stars_int": 2611
+    },
+    "debpalash/VoiceStudio": {
+      "desc_en": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "first_sent": "2026-12-21",
+      "pushed_at": "2026-12-20T16:29:12Z",
+      "release_tag": "v0.6.1",
+      "repushed": false,
+      "sent_date": "2026-12-21",
+      "stars_int": 131364
     },
     "dmtrKovalenko/fframes": {
       "desc_en": "programmatic video rendering framework that is actually fast",
@@ -692,6 +728,15 @@
       "sent_date": "2026-12-16",
       "stars_int": 18237
     },
+    "google-research/harness2": {
+      "desc_en": "No description",
+      "first_sent": "2026-12-21",
+      "pushed_at": "2026-11-02T02:17:27Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-21",
+      "stars_int": 30850
+    },
     "google/GNM": {
       "desc_en": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "first_sent": "2026-12-20",
@@ -744,13 +789,6 @@
       "sent_date": "2026-12-18",
       "stars_int": 0
     },
-    "hf:model:AngelSlim/Hy4-flash-GGUF": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-20",
-      "stars_int": 0
-    },
     "hf:model:Apexintelligence-AI/Apex-35B-V1.0": {
       "desc_en": "",
       "pushed_at": "",
@@ -781,13 +819,6 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-29",
-      "stars_int": 0
-    },
-    "hf:model:Cloudflare/clairic": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-20",
       "stars_int": 0
     },
     "hf:model:DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF": {
@@ -822,20 +853,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-05",
-      "stars_int": 0
-    },
-    "hf:model:Jackrong/DeepSeek-V4-Pro-Qwen3.5-9B-MTP-GGUF": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-20",
-      "stars_int": 0
-    },
-    "hf:model:KORMo-VL/KORMo-Web-4B": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-20",
       "stars_int": 0
     },
     "hf:model:KRAFTON/Raon-1-mini": {
@@ -1255,6 +1272,15 @@
       "sent_date": "2026-12-19",
       "stars_int": 0
     },
+    "hf:model:meta-models/Muse-Glimmer-1.5-30B-GGUF": {
+      "desc_en": "",
+      "first_sent": "2026-12-21",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-21",
+      "stars_int": 0
+    },
     "hf:model:microsoft/Aion-1.0-Instruct-2.3B": {
       "desc_en": "",
       "pushed_at": "",
@@ -1584,11 +1610,11 @@
     },
     "hf:model:ukisai/Swift-Qwen4-35B-A3B-GGUF": {
       "desc_en": "",
-      "first_sent": "2026-12-13",
+      "first_sent": "2026-12-21",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-13",
+      "sent_date": "2026-12-21",
       "stars_int": 0
     },
     "hf:model:ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF": {
@@ -1618,6 +1644,24 @@
       "sent_date": "2026-12-07",
       "stars_int": 0
     },
+    "hf:model:unsloth/Muse-Glimmer-1.5-30B-GGUF": {
+      "desc_en": "",
+      "first_sent": "2026-12-21",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-21",
+      "stars_int": 0
+    },
+    "hf:model:unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF": {
+      "desc_en": "",
+      "first_sent": "2026-12-21",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-21",
+      "stars_int": 0
+    },
     "hf:model:unsloth/Qwen3.8-27B-GGUF": {
       "desc_en": "",
       "pushed_at": "",
@@ -1634,11 +1678,11 @@
     },
     "hf:model:unsloth/Qwen4-35B-A3B-GGUF": {
       "desc_en": "",
-      "first_sent": "2026-12-13",
+      "first_sent": "2026-12-21",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-13",
+      "sent_date": "2026-12-21",
       "stars_int": 0
     },
     "hf:model:unsloth/Qwen4-35B-A3B-MLX-4bit": {
@@ -1678,25 +1722,11 @@
       "sent_date": "2026-11-22",
       "stars_int": 0
     },
-    "hf:paper:2611.20992": {
-      "desc_en": "Medical image understanding with vision-language models (VLMs) typically relies on autoregressively generating reasoning and answer tokens. These unnecessary tokens make the inference cost scale with the response length and force the answer to be parsed from free-form text, incurring avoidable laten",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-20",
-      "stars_int": 0
-    },
     "hf:paper:2611.21053": {
       "desc_en": "A local System 1 agent framework compiles tool schemas and requests into multiple-choice questions answered by a one-pass decision model, enabling accurate biomedical tool calls without text generation or invented content.",
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-23",
-      "stars_int": 0
-    },
-    "hf:paper:2611.21152": {
-      "desc_en": "RepoFactory converts real repositories into verifiable coding environments and optimizes them via an Environment Evolution Loop using proxy feedback, enabling trained coding agents to achieve strong gains on long-horizon coding and agentic benchmarks.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-20",
       "stars_int": 0
     },
     "hf:paper:2611.21373": {
@@ -1706,25 +1736,11 @@
       "sent_date": "2026-11-21",
       "stars_int": 0
     },
-    "hf:paper:2611.23068": {
-      "desc_en": "Agent evolution is often bottlenecked by noisy evaluations that cannot reliably identify better candidate artifacts or rank methods, so progress requires making true improvements detectable and accumulable.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-20",
-      "stars_int": 0
-    },
     "hf:paper:2611.23257": {
       "desc_en": "Large language models have reduced the effort to generate code for interactive software with graphical user interfaces (GUIs). For such software, a key testing bottleneck is reaching a deep state, one that requires a long interaction history. The cost of reaching it recurs across commits, and the GU",
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-22",
-      "stars_int": 0
-    },
-    "hf:paper:2611.23388": {
-      "desc_en": "Post-training quantization is the standard way to serve large language models at low cost. However, the best quantization recipe differs across models and precisions. As a result, experts must redesign it for every new model, which is time-consuming and often sub-optimal. Fortunately, an LLM agent c",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-20",
       "stars_int": 0
     },
     "hf:paper:2611.23751": {
@@ -1760,13 +1776,6 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-22",
-      "stars_int": 0
-    },
-    "hf:paper:2611.24154": {
-      "desc_en": "Games are a rich testbed for visual agents, demanding perception, long-horizon planning, and precise control. However, collecting human gameplay is costly, and learning from gameplay videos requires inferring missing actions. Existing datasets also cover a limited range of games, often without expli",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-20",
       "stars_int": 0
     },
     "hf:paper:2611.25005": {
@@ -2466,6 +2475,15 @@
       "sent_date": "2026-12-20",
       "stars_int": 0
     },
+    "hf:paper:2612.11030": {
+      "desc_en": "A controllable testbed for long-horizon language agents shows that failures can stem from missing actions as context grows or from acting on incorrect held state, which compaction does not resolve, indicating that agent harnesses should verify state against its source.",
+      "first_sent": "2026-12-21",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-21",
+      "stars_int": 0
+    },
     "hf:paper:2612.11116": {
       "desc_en": "ClickWise evaluates GUI grounding by actionability, revealing that models often fail to refuse clicks on visible but blocked or disabled targets, while a training-free Ground-then-Judge approach improves click and refusal decisions.",
       "first_sent": "2026-12-11",
@@ -2536,6 +2554,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-12",
+      "stars_int": 0
+    },
+    "hf:paper:2612.14378": {
+      "desc_en": "Imitation learning has brought fine manipulation to multi-fingered robot hands, but every new object, scene, or task still calls for new teleoperated demonstrations and further training. Coding agents built on large language models follow new instructions without robot data, yet they struggle to pro",
+      "first_sent": "2026-12-21",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-21",
       "stars_int": 0
     },
     "hf:paper:2612.14607": {
@@ -2727,6 +2754,15 @@
       "sent_date": "2026-12-16",
       "stars_int": 0
     },
+    "hf:paper:2612.21511": {
+      "desc_en": "FIDA-Bench reveals that LLM-based agents often omit task deviations from their final messages, with omission rates higher on challenging tasks and varying more by model than by harness.",
+      "first_sent": "2026-12-21",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-21",
+      "stars_int": 0
+    },
     "hf:paper:2612.21946": {
       "desc_en": "As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted across quantitative research and trading systems. Unlike general software bugs that surface as explicit crashes, quantitative defects often fail silently: code executes and yields pl",
       "first_sent": "2026-12-16",
@@ -2869,6 +2905,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-18",
+      "stars_int": 0
+    },
+    "hf:paper:2612.28044": {
+      "desc_en": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and enable process reuse. However, existing frameworks often cou",
+      "first_sent": "2026-12-21",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-21",
       "stars_int": 0
     },
     "hf:paper:2612.28290": {
@@ -3291,11 +3336,11 @@
     },
     "hf:space:zerogpu-aoti/wan2-2-fp8da-aoti-faster": {
       "desc_en": "generate a video from an image with a text prompt",
-      "first_sent": "2026-12-13",
+      "first_sent": "2026-12-21",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-13",
+      "sent_date": "2026-12-21",
       "stars_int": 0
     },
     "hindsightai/hindsight": {
@@ -3564,6 +3609,15 @@
       "sent_date": "2026-12-18",
       "stars_int": 11180
     },
+    "openhackai/OpenHack": {
+      "desc_en": "The #1 Open Source Pentest Harness",
+      "first_sent": "2026-12-21",
+      "pushed_at": "2026-12-20T20:43:10Z",
+      "release_tag": "v2.1.1",
+      "repushed": false,
+      "sent_date": "2026-12-21",
+      "stars_int": 2854
+    },
     "openvinotoolkit/openvino": {
       "desc_en": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "first_sent": "2026-11-27",
@@ -3762,12 +3816,12 @@
     },
     "twobirdsfly/Hentai-Park": {
       "desc_en": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "first_sent": "2026-12-13",
-      "pushed_at": "2026-12-12T16:33:13Z",
+      "first_sent": "2026-12-21",
+      "pushed_at": "2026-12-20T03:48:20Z",
       "release_tag": "v0.15.6",
       "repushed": false,
-      "sent_date": "2026-12-13",
-      "stars_int": 10284
+      "sent_date": "2026-12-21",
+      "stars_int": 20977
     },
     "unitycatalog/unitycatalog": {
       "desc_en": "Open, Multi-modal Catalog for Data & AI",
