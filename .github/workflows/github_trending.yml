@@ -5,7 +5,16 @@ on:
     # 台灣時間 03:13 (UTC+8) = 前一日 19:13 UTC。
     # 原訂 06:43 時，GitHub 排程實際延遲 3–5 小時（2026-11 實測多在 10:00–12:00 才寄出），提前觸發讓信約在清晨送達。
     - cron: '13 19 * * *'
-  workflow_dispatch: # 支援手動於 GitHub Actions 網頁點擊 Run workflow 立即測試
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        type: boolean
+        description: Preview without sending or writing history
+        default: true
+
+concurrency:
+  group: github-trending-daily
+  cancel-in-progress: false
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
@@ -13,6 +22,7 @@ env:
 jobs:
   run-bot:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     permissions:
       contents: write # 允許將每日報告 archive 與 7 天去重紀錄 history.json 寫回倉庫
 
@@ -29,12 +39,16 @@ jobs:
         run: |
           pip install --quiet requests beautifulsoup4
 
+      - name: Test mail guards
+        run: python -m unittest test_delivery_guard
+
       - name: Run GitHub Trending Daily Crawler
         env:
+          DRY_RUN: "${{ inputs.dry_run && '1' || '0' }}"
           PYTHONUNBUFFERED: "1"
-          SENDER_EMAIL: ${{ secrets.SENDER_EMAIL }}
-          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
-          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
+          SENDER_EMAIL: ${{ !inputs.dry_run && secrets.SENDER_EMAIL || '' }}
+          SMTP_PASSWORD: ${{ !inputs.dry_run && secrets.SMTP_PASSWORD || '' }}
+          RECIPIENT_EMAIL: ${{ !inputs.dry_run && secrets.RECIPIENT_EMAIL || '' }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TOP_N: "10"
           DEDUP_DAYS: "7"
@@ -44,7 +58,7 @@ jobs:
           python github_trending_daily.py
 
       - name: Commit and Push Archive & History Files
-        if: always()
+        if: success() && !inputs.dry_run
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"

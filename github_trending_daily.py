@@ -879,7 +879,12 @@ def _attempt_smtp_send(server_host, port, use_ssl, sender, password, recipients,
         )
         if code != 235:
             raise smtplib.SMTPAuthenticationError(code, resp)
-        server.sendmail(sender, recipients, msg_str)
+        try:
+            refused = server.sendmail(sender, recipients, msg_str)
+        except (smtplib.SMTPServerDisconnected, OSError):
+            raise SystemExit("Uncertain delivery: check Sent before retrying") from None
+        if refused:
+            raise SystemExit("Partial delivery: check Sent before retrying")
         try:
             server.quit()
         except Exception:
@@ -929,9 +934,9 @@ def send_email(config, plain_content, html_content, date_str):
         port, use_ssl, force_ipv4 = endpoints[(attempt - 1) % len(endpoints)]
         proto_label = f"{'SSL' if use_ssl else 'STARTTLS'}:{port}{'/IPv4' if force_ipv4 else ''}"
         try:
-            log(f"[SMTP] Sending attempt {attempt}/{max_retries} via {server_host} ({proto_label}) to {recipients}...")
+            log(f"[SMTP] Sending attempt {attempt}/{max_retries} via {server_host} ({proto_label})...")
             _attempt_smtp_send(server_host, port, use_ssl, sender, password, recipients, msg_str, force_ipv4=force_ipv4)
-            log(f"[SUCCESS] Email sent successfully to {recipients} on attempt {attempt}!")
+            log(f"[SUCCESS] Email sent successfully on attempt {attempt}!")
             return True
         except smtplib.SMTPAuthenticationError as auth_err:
             err_msg = (
@@ -956,6 +961,15 @@ def send_email(config, plain_content, html_content, date_str):
     return False
 
 
+def sent_for_date(path, day):
+    # Check only committed send history, never infer delivery from an archive.
+    if not path or not os.path.isfile(path):
+        return False
+    with open(path, encoding="utf-8") as f:
+        records = json.load(f)["records"]
+    return any(row.get("sent_date") == day for row in records.values())
+
+
 def main():
     now_taipei = datetime.datetime.now(TAIPEI_TZ)
     date_str = now_taipei.strftime("%Y-%m-%d")
@@ -968,6 +982,9 @@ def main():
 
     history_file = config.get("history_file")
     archive_dir = config.get("archive_dir")
+    if not DRY_RUN and sent_for_date(history_file, date_str):
+        log("Already sent for this Taipei date; skipped.")
+        return
     history = load_history(history_file, archive_dir)
     log(f"Loaded 7-day deduplication history ({len(history.get('records', {}))} records).")
 
@@ -1037,6 +1054,8 @@ def main():
     email_status = send_email(config, plain_content, html_content, date_str)
     if email_status:
         save_history(history_file, history, repos + hf["spaces"] + hf["models"] + hf["papers"], date_str)
+        if not sent_for_date(history_file, date_str):
+            raise SystemExit("Delivery accepted but history missing; check Sent before retrying")
         log("Job completed successfully.")
     else:
         log("Job completed without sending email.")
