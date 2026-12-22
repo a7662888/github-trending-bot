@@ -205,6 +205,15 @@
       "sent_date": "2026-12-04",
       "stars_int": 11318
     },
+    "Jakubantalik/transitions.dev": {
+      "desc_en": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+      "first_sent": "2026-12-23",
+      "pushed_at": "2026-12-22T23:05:35Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-23",
+      "stars_int": 7440
+    },
     "KKKKhazix/khazix-skills": {
       "desc_en": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "first_sent": "2026-12-12",
@@ -267,6 +276,15 @@
       "repushed": false,
       "sent_date": "2026-12-11",
       "stars_int": 3175
+    },
+    "NVIDIA/NOCA": {
+      "desc_en": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "first_sent": "2026-12-23",
+      "pushed_at": "2026-12-22T23:32:19Z",
+      "release_tag": "v0.0.1",
+      "repushed": false,
+      "sent_date": "2026-12-23",
+      "stars_int": 8659
     },
     "NVIDIA/garak": {
       "desc_en": "the LLM vulnerability scanner",
@@ -473,10 +491,12 @@
     },
     "alibaba/open-code-review": {
       "desc_en": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "pushed_at": "2026-11-26T02:19:51Z",
-      "release_tag": "v1.14.4",
-      "sent_date": "2026-11-28",
-      "stars_int": 56906
+      "first_sent": "2026-12-23",
+      "pushed_at": "2026-12-22T12:09:08Z",
+      "release_tag": "v1.15.0",
+      "repushed": false,
+      "sent_date": "2026-12-23",
+      "stars_int": 59974
     },
     "andrewyng/openworker": {
       "desc_en": "No description",
@@ -649,6 +669,15 @@
       "sent_date": "2026-11-30",
       "stars_int": 32150
     },
+    "earendil-works/pi": {
+      "desc_en": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "first_sent": "2026-12-23",
+      "pushed_at": "2026-12-22T23:46:23Z",
+      "release_tag": "v1.11.0",
+      "repushed": false,
+      "sent_date": "2026-12-23",
+      "stars_int": 128512
+    },
     "elastic/elasticsearch": {
       "desc_en": "Free and Open Source, Distributed, RESTful Search Engine",
       "first_sent": "2026-12-09",
@@ -791,6 +820,24 @@
       "sent_date": "2026-12-20",
       "stars_int": 2858
     },
+    "google/skills": {
+      "desc_en": "Agent Skills for Google products and technologies",
+      "first_sent": "2026-12-23",
+      "pushed_at": "2026-12-22T15:50:31Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-23",
+      "stars_int": 26710
+    },
+    "hacksider/Deep-Live-Cam": {
+      "desc_en": "real time face swap and one-click video deepfake with only a single image",
+      "first_sent": "2026-12-23",
+      "pushed_at": "2026-12-20T02:03:05Z",
+      "release_tag": "2.9",
+      "repushed": false,
+      "sent_date": "2026-12-23",
+      "stars_int": 100623
+    },
     "helm/helm": {
       "desc_en": "The Kubernetes Package Manager",
       "first_sent": "2026-12-09",
@@ -832,6 +879,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-18",
+      "stars_int": 0
+    },
+    "hf:model:AtomicChat/NemoChonk-Nano-95B-A7B-GGUF": {
+      "desc_en": "",
+      "first_sent": "2026-12-23",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-23",
       "stars_int": 0
     },
     "hf:model:AtomicChat/Qwen4-35B-A3B-GGUF": {
@@ -1004,13 +1060,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-19",
-      "stars_int": 0
-    },
-    "hf:model:OVHaiLLM/Olala-v1.0-mini-7A1B": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-22",
       "stars_int": 0
     },
     "hf:model:PaddlePaddle/PaddleOCR-VL-1.8": {
@@ -1232,20 +1281,20 @@
     },
     "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214": {
       "desc_en": "",
-      "first_sent": "2026-12-15",
+      "first_sent": "2026-12-23",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-15",
+      "sent_date": "2026-12-23",
       "stars_int": 0
     },
     "hf:model:ego-ai/Gemma-4-31B-Persona-Voice-GGUF": {
       "desc_en": "",
-      "first_sent": "2026-12-13",
+      "first_sent": "2026-12-23",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-13",
+      "sent_date": "2026-12-23",
       "stars_int": 0
     },
     "hf:model:google/medgemma-2-26B-A4B-it": {
@@ -1337,13 +1386,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-22",
-      "stars_int": 0
-    },
-    "hf:model:microsoft/Aion-1.0-Instruct-2.3B": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-22",
       "stars_int": 0
     },
     "hf:model:microsoft/Sico-GUI-4B": {
@@ -1500,13 +1542,6 @@
       "sent_date": "2026-12-11",
       "stars_int": 0
     },
-    "hf:model:peasantsmith/Hy4-Flash-Maya-GGUF": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-22",
-      "stars_int": 0
-    },
     "hf:model:perplexity-ai/hydra-1-flash": {
       "desc_en": "",
       "first_sent": "2026-12-18",
@@ -1620,11 +1655,11 @@
     },
     "hf:model:thinkingmachines/Inkling-2-Mini": {
       "desc_en": "",
-      "first_sent": "2026-12-15",
+      "first_sent": "2026-12-23",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-15",
+      "sent_date": "2026-12-23",
       "stars_int": 0
     },
     "hf:model:thinkingmachines/Inkling-2-Small": {
@@ -1688,11 +1723,11 @@
     },
     "hf:model:unsloth/DeepSeek-V4.1-Flash-1214-GGUF": {
       "desc_en": "",
-      "first_sent": "2026-12-15",
+      "first_sent": "2026-12-23",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-15",
+      "sent_date": "2026-12-23",
       "stars_int": 0
     },
     "hf:model:unsloth/Inkling-2-Mini-GGUF": {
@@ -1754,13 +1789,6 @@
       "sent_date": "2026-12-10",
       "stars_int": 0
     },
-    "hf:model:voyager-so/shot-reader-8b": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-22",
-      "stars_int": 0
-    },
     "hf:paper:2611.12164": {
       "desc_en": "A code localizer is trained with scores from a frozen fixer via weighted supervised fine-tuning, improving bug localization and patch success for a small coding agent without tests or reinforcement learning.",
       "pushed_at": "",
@@ -1768,39 +1796,11 @@
       "sent_date": "2026-11-25",
       "stars_int": 0
     },
-    "hf:paper:2611.17460": {
-      "desc_en": "AI agents are increasingly equipped with persistence toward task completion to run delegated work autonomously for long periods, under many unstated constraints from internal documents and other people's authority. When completion requires violating a rule, the agent must decide alone, yet benchmark",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-22",
-      "stars_int": 0
-    },
     "hf:paper:2611.21053": {
       "desc_en": "A local System 1 agent framework compiles tool schemas and requests into multiple-choice questions answered by a one-pass decision model, enabling accurate biomedical tool calls without text generation or invented content.",
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-23",
-      "stars_int": 0
-    },
-    "hf:paper:2611.23257": {
-      "desc_en": "Large language models have reduced the effort to generate code for interactive software with graphical user interfaces (GUIs). For such software, a key testing bottleneck is reaching a deep state, one that requires a long interaction history. The cost of reaching it recurs across commits, and the GU",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-22",
-      "stars_int": 0
-    },
-    "hf:paper:2611.23751": {
-      "desc_en": "AnyS1 converts procedural skills into shared decision points, trains a small calibrated pointer model to resolve routine choices, and falls back to a large model when uncertain, reducing cost and latency while preserving reliability.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-22",
-      "stars_int": 0
-    },
-    "hf:paper:2611.23779": {
-      "desc_en": "A large-scale benchmark of 94 curated biomedical tabular datasets standardizes evaluation across classification, regression, and multi-target tasks and finds that foundation models lead overall while tree-based models and tuned multilayer perceptrons remain competitive under cost constraints.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-22",
       "stars_int": 0
     },
     "hf:paper:2611.23875": {
@@ -1815,13 +1815,6 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-24",
-      "stars_int": 0
-    },
-    "hf:paper:2611.24098": {
-      "desc_en": "A new benchmark and agentic workflows assess vision-language models for automatic video rough-cut, revealing current models struggle to match expert cut plans.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-22",
       "stars_int": 0
     },
     "hf:paper:2611.25005": {
@@ -2734,6 +2727,15 @@
       "sent_date": "2026-12-15",
       "stars_int": 0
     },
+    "hf:paper:2612.18102": {
+      "desc_en": "A controllable, realistic benchmark of synthesized vulnerabilities across real open-source projects evaluates LLM agents on repository-level vulnerability discovery and exposes bottlenecks in exploration, identification, and exhaustiveness.",
+      "first_sent": "2026-12-23",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-23",
+      "stars_int": 0
+    },
     "hf:paper:2612.18192": {
       "desc_en": "CoGrow is a self-evolving framework that jointly refines a high-level planner and low-level controllers through execution feedback and online reinforcement learning, improving long-horizon task performance across several environments.",
       "first_sent": "2026-12-15",
@@ -3022,6 +3024,51 @@
       "sent_date": "2026-12-22",
       "stars_int": 0
     },
+    "hf:paper:2612.34550": {
+      "desc_en": "Ichnia is a family of 35B-A3B agents for general and medical deep research that maintain structured research states and are trained with supervised fine-tuning and reinforcement learning to improve evidence synthesis and guideline revision.",
+      "first_sent": "2026-12-23",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-23",
+      "stars_int": 0
+    },
+    "hf:paper:2612.34577": {
+      "desc_en": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. For",
+      "first_sent": "2026-12-23",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-23",
+      "stars_int": 0
+    },
+    "hf:paper:2612.34628": {
+      "desc_en": "Self-managing language model agent teams that collectively organize roles and shared context outperform independent, orchestrator-led, and fixed decentralized teams and can build an SMT solver that beats competition winners.",
+      "first_sent": "2026-12-23",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-23",
+      "stars_int": 0
+    },
+    "hf:paper:2612.35234": {
+      "desc_en": "AsyncRUA is an asynchronous framework for vision-language robot-use agents that uses speculative forecasting, command correction, and motion blending to improve motion continuity and smoothness while maintaining comparable success rates.",
+      "first_sent": "2026-12-23",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-23",
+      "stars_int": 0
+    },
+    "hf:space:Alissonerdx/charactersheet-lora-demo": {
+      "desc_en": "Multi-view character sheet from one image (FLUX.2 LoRA)",
+      "first_sent": "2026-12-23",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-23",
+      "stars_int": 0
+    },
     "hf:space:Bambangd3/Qwen-Image-Edit-2509-Custom": {
       "desc_en": "Demo of the Collection of Qwen Image Editing LoRAs",
       "first_sent": "2026-12-15",
@@ -3169,6 +3216,15 @@
       "sent_date": "2026-11-27",
       "stars_int": 0
     },
+    "hf:space:Tbill7787/wan2-2-i2v-v3jm": {
+      "desc_en": "",
+      "first_sent": "2026-12-23",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-23",
+      "stars_int": 0
+    },
     "hf:space:Upsampler/wan-2-2-14b-image-to-video": {
       "desc_en": "Animate an image into a video with Wan 2.2 14B.",
       "first_sent": "2026-12-16",
@@ -3311,11 +3367,11 @@
     },
     "hf:space:mrfakename/Z-Image-Turbo": {
       "desc_en": "",
-      "first_sent": "2026-12-08",
+      "first_sent": "2026-12-23",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-08",
+      "sent_date": "2026-12-23",
       "stars_int": 0
     },
     "hf:space:naicoi/ltx25-image-audio-to-video": {
@@ -3370,13 +3426,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-15",
-      "stars_int": 0
-    },
-    "hf:space:someone-in-the-world/FireRed-ImageEdit-Japanese": {
-      "desc_en": "High-resolution 2K image editing with FireRed",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-22",
       "stars_int": 0
     },
     "hf:space:traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora": {
@@ -3495,6 +3544,15 @@
       "repushed": false,
       "sent_date": "2026-12-16",
       "stars_int": 17090
+    },
+    "kalil0321/reverse-api-engineer": {
+      "desc_en": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "first_sent": "2026-12-23",
+      "pushed_at": "2026-12-22T23:45:08Z",
+      "release_tag": "v0.18.0",
+      "repushed": false,
+      "sent_date": "2026-12-23",
+      "stars_int": 7758
     },
     "koala73/worldmonitor": {
       "desc_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
@@ -3626,6 +3684,15 @@
       "release_tag": "nod-v0.10.3",
       "sent_date": "2026-11-28",
       "stars_int": 4354
+    },
+    "nextlevelbuilder/ui-ux-pro-max-skill": {
+      "desc_en": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "first_sent": "2026-12-23",
+      "pushed_at": "2026-12-22T22:04:45Z",
+      "release_tag": "v2.15.0",
+      "repushed": false,
+      "sent_date": "2026-12-23",
+      "stars_int": 167282
     },
     "nginx/nginx": {
       "desc_en": "The official NGINX Open Source repository.",
@@ -3886,6 +3953,15 @@
       "sent_date": "2026-12-16",
       "stars_int": 111178
     },
+    "twbs/bootstrap": {
+      "desc_en": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "first_sent": "2026-12-23",
+      "pushed_at": "2026-12-22T22:06:01Z",
+      "release_tag": "v5.3.9",
+      "repushed": false,
+      "sent_date": "2026-12-23",
+      "stars_int": 175379
+    },
     "twobirdsfly/Hentai-Park": {
       "desc_en": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "first_sent": "2026-12-21",
@@ -3921,6 +3997,15 @@
       "repushed": false,
       "sent_date": "2026-12-02",
       "stars_int": 55108
+    },
+    "vitejs/vite": {
+      "desc_en": "Next generation frontend tooling. It's fast!",
+      "first_sent": "2026-12-23",
+      "pushed_at": "2026-12-22T12:29:39Z",
+      "release_tag": "v8.4.5",
+      "repushed": false,
+      "sent_date": "2026-12-23",
+      "stars_int": 84776
     },
     "vllm-project/vllm-ascend": {
       "desc_en": "Community maintained hardware plugin for vLLM on Huawei Ascend",
