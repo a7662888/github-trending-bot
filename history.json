@@ -543,6 +543,15 @@
       "sent_date": "2026-12-14",
       "stars_int": 11091
     },
+    "apache/kafka": {
+      "desc_en": "Apache Kafka - A distributed event streaming platform",
+      "first_sent": "2026-12-24",
+      "pushed_at": "2026-12-23T23:27:05Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-24",
+      "stars_int": 34430
+    },
     "aquasecurity/trivy": {
       "desc_en": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "first_sent": "2026-12-17",
@@ -651,6 +660,15 @@
       "sent_date": "2026-12-22",
       "stars_int": 11614
     },
+    "dmlc/xgboost": {
+      "desc_en": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library,  for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "first_sent": "2026-12-24",
+      "pushed_at": "2026-12-23T13:27:44Z",
+      "release_tag": "v3.5.0",
+      "repushed": false,
+      "sent_date": "2026-12-24",
+      "stars_int": 29148
+    },
     "dmtrKovalenko/fframes": {
       "desc_en": "programmatic video rendering framework that is actually fast",
       "first_sent": "2026-12-12",
@@ -686,6 +704,15 @@
       "repushed": false,
       "sent_date": "2026-12-09",
       "stars_int": 79125
+    },
+    "electron/electron": {
+      "desc_en": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "first_sent": "2026-12-24",
+      "pushed_at": "2026-12-23T13:51:11Z",
+      "release_tag": "v45.8.2",
+      "repushed": false,
+      "sent_date": "2026-12-24",
+      "stars_int": 124495
     },
     "elementalsouls/Claude-BugHunter": {
       "desc_en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
@@ -783,6 +810,15 @@
       "repushed": false,
       "sent_date": "2026-12-09",
       "stars_int": 30068
+    },
+    "golang/go": {
+      "desc_en": "The Go programming language",
+      "first_sent": "2026-12-24",
+      "pushed_at": "2026-12-23T21:30:53Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-24",
+      "stars_int": 138379
     },
     "google-gemini/gemini-skills": {
       "desc_en": "Skills for the Gemini API, SDK and model/agent interactions",
@@ -924,13 +960,6 @@
       "sent_date": "2026-12-10",
       "stars_int": 0
     },
-    "hf:model:Edge0/Edge0-145B-NVFP4": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-23",
-      "stars_int": 0
-    },
     "hf:model:GeneralReasoning/Relic-Y2K-20B-Chat": {
       "desc_en": "",
       "first_sent": "2026-12-19",
@@ -947,6 +976,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-22",
+      "stars_int": 0
+    },
+    "hf:model:ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF": {
+      "desc_en": "",
+      "first_sent": "2026-12-24",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-24",
       "stars_int": 0
     },
     "hf:model:ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF": {
@@ -981,6 +1019,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-11-30",
+      "stars_int": 0
+    },
+    "hf:model:LoyalAI/Loyal-Puli-30B": {
+      "desc_en": "",
+      "first_sent": "2026-12-24",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-24",
       "stars_int": 0
     },
     "hf:model:LoyalAI/Pack-of-Pups": {
@@ -1134,11 +1181,11 @@
     },
     "hf:model:Sandflow/dust-research-v1-9b": {
       "desc_en": "",
-      "first_sent": "2026-12-16",
+      "first_sent": "2026-12-24",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-16",
+      "sent_date": "2026-12-24",
       "stars_int": 0
     },
     "hf:model:SyzygyResearch/Majorana-1": {
@@ -1338,13 +1385,6 @@
       "sent_date": "2026-11-25",
       "stars_int": 0
     },
-    "hf:model:inclusionAI/LingSante-3.1-flash": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-23",
-      "stars_int": 0
-    },
     "hf:model:llamaindex/OCRia-1": {
       "desc_en": "",
       "pushed_at": "",
@@ -1354,11 +1394,11 @@
     },
     "hf:model:meta-llama/Meta-Llama-3-8B-Instruct": {
       "desc_en": "",
-      "first_sent": "2026-12-16",
+      "first_sent": "2026-12-24",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-16",
+      "sent_date": "2026-12-24",
       "stars_int": 0
     },
     "hf:model:meta-models/Muse-Glimmer-1.5-30B": {
@@ -1639,13 +1679,6 @@
       "sent_date": "2026-12-02",
       "stars_int": 0
     },
-    "hf:model:surogate/Surogate3.7-35B-A3B": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-23",
-      "stars_int": 0
-    },
     "hf:model:tencent/Hy4-flash": {
       "desc_en": "",
       "pushed_at": "",
@@ -1789,25 +1822,20 @@
       "sent_date": "2026-12-10",
       "stars_int": 0
     },
+    "hf:model:zai-org/GLM-5.4": {
+      "desc_en": "",
+      "first_sent": "2026-12-24",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-24",
+      "stars_int": 0
+    },
     "hf:paper:2611.12164": {
       "desc_en": "A code localizer is trained with scores from a frozen fixer via weighted supervised fine-tuning, improving bug localization and patch success for a small coding agent without tests or reinforcement learning.",
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-25",
-      "stars_int": 0
-    },
-    "hf:paper:2611.21053": {
-      "desc_en": "A local System 1 agent framework compiles tool schemas and requests into multiple-choice questions answered by a one-pass decision model, enabling accurate biomedical tool calls without text generation or invented content.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-23",
-      "stars_int": 0
-    },
-    "hf:paper:2611.23875": {
-      "desc_en": "A coding agent trains an optical neural network from measurements alone by reparametrizing it with interpretable optical elements, achieving better classification and image encoding than gradient-free methods and approaching backpropagation through a calibrated model at lower cost.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-23",
       "stars_int": 0
     },
     "hf:paper:2611.24025": {
@@ -1817,13 +1845,6 @@
       "sent_date": "2026-11-24",
       "stars_int": 0
     },
-    "hf:paper:2611.25005": {
-      "desc_en": "Inhabitant enables a language-model agent to plan and execute long-horizon human-scene interactions by specifying motions spatially, measuring deviations, and revising control, achieving high task completion on the Inhabit benchmark.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-23",
-      "stars_int": 0
-    },
     "hf:paper:2611.25252": {
       "desc_en": "Coding agents built on large language models (LLMs) now help develop many models published as general solutions. Should generality instead reside in the agent that builds a model for each new task? We examine this question in prognostics and health management (PHM), where every model must work on un",
       "pushed_at": "",
@@ -1831,25 +1852,11 @@
       "sent_date": "2026-11-24",
       "stars_int": 0
     },
-    "hf:paper:2611.26248": {
-      "desc_en": "AI agents are increasingly expected to act as AI scientists, which requires three increasingly open abilities: carrying out a given computational workflow correctly, choosing the next measurements from a given design space, and designing their own experiments. Existing benchmarks mainly evaluate the",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-23",
-      "stars_int": 0
-    },
     "hf:paper:2611.26613": {
       "desc_en": "Frontier multimodal language agents such as GPT-6 Astra have demonstrated strong capabilities in controlling robots directly via low-level numerical actions without high-level primitives. However, existing benchmarks report only episode-level success rates, which show neither how these agents succee",
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-24",
-      "stars_int": 0
-    },
-    "hf:paper:2611.26624": {
-      "desc_en": "PlayCraft uses a vision-based player agent and a crafter agent to iteratively revise games, improving player learning gains and slopes across intelligence settings.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-23",
       "stars_int": 0
     },
     "hf:paper:2611.27112": {
@@ -3015,6 +3022,15 @@
       "sent_date": "2026-12-22",
       "stars_int": 0
     },
+    "hf:paper:2612.30173": {
+      "desc_en": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberati",
+      "first_sent": "2026-12-24",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-24",
+      "stars_int": 0
+    },
     "hf:paper:2612.31262": {
       "desc_en": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving mul",
       "first_sent": "2026-12-22",
@@ -3022,6 +3038,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-22",
+      "stars_int": 0
+    },
+    "hf:paper:2612.34071": {
+      "desc_en": "A real-to-sim-to-real framework uses a vision-language agent and an autoregressive video diffusion renderer to generate photorealistic simulated experience, improving real-robot policy execution by reducing action segments and active execution time.",
+      "first_sent": "2026-12-24",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-24",
       "stars_int": 0
     },
     "hf:paper:2612.34550": {
@@ -3058,6 +3083,33 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-23",
+      "stars_int": 0
+    },
+    "hf:paper:2612.35514": {
+      "desc_en": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with phys",
+      "first_sent": "2026-12-24",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-24",
+      "stars_int": 0
+    },
+    "hf:paper:2612.35593": {
+      "desc_en": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed pri",
+      "first_sent": "2026-12-24",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-24",
+      "stars_int": 0
+    },
+    "hf:paper:2612.36899": {
+      "desc_en": "WorkX combines on-device and cloud inference for desktop agents, selecting models per turn and using shared context and device optimizations to cut cloud usage and speed decoding while preserving moderate task performance.",
+      "first_sent": "2026-12-24",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-24",
       "stars_int": 0
     },
     "hf:space:Alissonerdx/charactersheet-lora-demo": {
@@ -3126,6 +3178,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-20",
+      "stars_int": 0
+    },
+    "hf:space:Mwsjr419/Qwen-Image-Edit-Rapid-AIO-Loras-Plus": {
+      "desc_en": "Demo of the Collection of Qwen Image Edit LoRAs",
+      "first_sent": "2026-12-24",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-24",
       "stars_int": 0
     },
     "hf:space:Neurips-2026-MLIntern-Repro/neurips26-submission-form": {
@@ -3293,6 +3354,15 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-28",
+      "stars_int": 0
+    },
+    "hf:space:hugging-apps/ideogram-46-restore-lora": {
+      "desc_en": "Restore blurry or JPEG-damaged photos to ~4 MP",
+      "first_sent": "2026-12-24",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-24",
       "stars_int": 0
     },
     "hf:space:hugging-apps/inkling-2-mini-3d-coder": {
@@ -3669,6 +3739,15 @@
       "sent_date": "2026-12-18",
       "stars_int": 42116
     },
+    "mlflow/mlflow": {
+      "desc_en": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "first_sent": "2026-12-24",
+      "pushed_at": "2026-12-23T23:01:13Z",
+      "release_tag": "v3.19.0",
+      "repushed": false,
+      "sent_date": "2026-12-24",
+      "stars_int": 29401
+    },
     "mvanhorn/last30days-skill": {
       "desc_en": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "first_sent": "2026-12-16",
@@ -3677,6 +3756,15 @@
       "repushed": false,
       "sent_date": "2026-12-16",
       "stars_int": 84897
+    },
+    "n8n-io/n8n": {
+      "desc_en": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "first_sent": "2026-12-24",
+      "pushed_at": "2026-12-23T23:32:39Z",
+      "release_tag": "n8n@3.7.5",
+      "repushed": false,
+      "sent_date": "2026-12-24",
+      "stars_int": 215102
     },
     "n8n-io/nod": {
       "desc_en": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
@@ -3811,6 +3899,15 @@
       "sent_date": "2026-12-09",
       "stars_int": 52728
     },
+    "pydantic/pydantic": {
+      "desc_en": "Data validation using Python type hints",
+      "first_sent": "2026-12-24",
+      "pushed_at": "2026-12-22T17:16:43Z",
+      "release_tag": "v2.14.4",
+      "repushed": false,
+      "sent_date": "2026-12-24",
+      "stars_int": 30101
+    },
     "rancher/rancher": {
       "desc_en": "Complete container management platform",
       "first_sent": "2026-12-09",
@@ -3901,6 +3998,15 @@
       "sent_date": "2026-12-20",
       "stars_int": 52109
     },
+    "solidjs/solid": {
+      "desc_en": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "first_sent": "2026-12-24",
+      "pushed_at": "2026-12-23T22:36:42Z",
+      "release_tag": "@solidjs/web@2.0.6",
+      "repushed": false,
+      "sent_date": "2026-12-24",
+      "stars_int": 37174
+    },
     "stablyai/orca": {
       "desc_en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "first_sent": "2026-12-15",
@@ -3909,6 +4015,15 @@
       "repushed": false,
       "sent_date": "2026-12-15",
       "stars_int": 185127
+    },
+    "sveltejs/svelte": {
+      "desc_en": "web development for the rest of us",
+      "first_sent": "2026-12-24",
+      "pushed_at": "2026-12-23T23:33:11Z",
+      "release_tag": "svelte@5.63.0",
+      "repushed": false,
+      "sent_date": "2026-12-24",
+      "stars_int": 90218
     },
     "thedotmack/claude-mem": {
       "desc_en": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
@@ -4006,6 +4121,15 @@
       "repushed": false,
       "sent_date": "2026-12-23",
       "stars_int": 84776
+    },
+    "vllm-project/vllm": {
+      "desc_en": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "first_sent": "2026-12-24",
+      "pushed_at": "2026-12-23T23:43:20Z",
+      "release_tag": "v0.35.0",
+      "repushed": false,
+      "sent_date": "2026-12-24",
+      "stars_int": 99407
     },
     "vllm-project/vllm-ascend": {
       "desc_en": "Community maintained hardware plugin for vLLM on Huawei Ascend",
