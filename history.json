@@ -72,6 +72,15 @@
       "sent_date": "2026-12-19",
       "stars_int": 46127
     },
+    "BerriAI/litellm": {
+      "desc_en": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "first_sent": "2026-12-25",
+      "pushed_at": "2026-12-24T23:25:44Z",
+      "release_tag": "v1.115.0",
+      "repushed": false,
+      "sent_date": "2026-12-25",
+      "stars_int": 65771
+    },
     "BitterSecurity/Decepticon": {
       "desc_en": "Autonomous Hacking Agent for Red Team",
       "first_sent": "2026-12-21",
@@ -394,6 +403,15 @@
       "sent_date": "2026-12-17",
       "stars_int": 6780
     },
+    "Thysrael/Horizon": {
+      "desc_en": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "first_sent": "2026-12-25",
+      "pushed_at": "2026-12-24T12:58:41Z",
+      "release_tag": "v2.0.0",
+      "repushed": false,
+      "sent_date": "2026-12-25",
+      "stars_int": 16902
+    },
     "Tracer-Cloud/opensre": {
       "desc_en": "The open-source agent for CI/CD reliability.",
       "pushed_at": "2026-11-28T00:56:56Z",
@@ -515,6 +533,15 @@
       "repushed": false,
       "sent_date": "2026-12-05",
       "stars_int": 1920
+    },
+    "anthropics/sandbox-runtime": {
+      "desc_en": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "first_sent": "2026-12-25",
+      "pushed_at": "2026-12-23T00:29:25Z",
+      "release_tag": "v0.0.84",
+      "repushed": false,
+      "sent_date": "2026-12-25",
+      "stars_int": 8343
     },
     "anthropics/skills": {
       "desc_en": "Public repository for Agent Skills",
@@ -732,6 +759,15 @@
       "sent_date": "2026-12-10",
       "stars_int": 10067
     },
+    "f/prompts.chat": {
+      "desc_en": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "first_sent": "2026-12-25",
+      "pushed_at": "2026-12-24T07:09:33Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-25",
+      "stars_int": 181082
+    },
     "fastrepl/anarlog": {
       "desc_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "first_sent": "2026-12-19",
@@ -819,6 +855,15 @@
       "repushed": false,
       "sent_date": "2026-12-24",
       "stars_int": 138379
+    },
+    "google-gemini/demolab": {
+      "desc_en": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "first_sent": "2026-12-25",
+      "pushed_at": "2026-12-24T15:00:21Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-25",
+      "stars_int": 9354
     },
     "google-gemini/gemini-skills": {
       "desc_en": "Skills for the Gemini API, SDK and model/agent interactions",
@@ -960,6 +1005,15 @@
       "sent_date": "2026-12-10",
       "stars_int": 0
     },
+    "hf:model:FermionResearch/Neutrino-2": {
+      "desc_en": "",
+      "first_sent": "2026-12-25",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-25",
+      "stars_int": 0
+    },
     "hf:model:GeneralReasoning/Relic-Y2K-20B-Chat": {
       "desc_en": "",
       "first_sent": "2026-12-19",
@@ -1041,11 +1095,11 @@
     },
     "hf:model:LoyalAI/loyal-6gb": {
       "desc_en": "",
-      "first_sent": "2026-12-17",
+      "first_sent": "2026-12-25",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-17",
+      "sent_date": "2026-12-25",
       "stars_int": 0
     },
     "hf:model:LumineResearch/Lumine2": {
@@ -1378,6 +1432,15 @@
       "sent_date": "2026-12-01",
       "stars_int": 0
     },
+    "hf:model:inclusionAI/Agent-Venus-35BA3B": {
+      "desc_en": "",
+      "first_sent": "2026-12-25",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-25",
+      "stars_int": 0
+    },
     "hf:model:inclusionAI/LingSante-3.1-air-VL": {
       "desc_en": "",
       "pushed_at": "",
@@ -1510,6 +1573,15 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-26",
+      "stars_int": 0
+    },
+    "hf:model:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF": {
+      "desc_en": "",
+      "first_sent": "2026-12-25",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-25",
       "stars_int": 0
     },
     "hf:model:nvidia/NVIDIA-Nemotron-Parse-2.0": {
@@ -1686,6 +1758,15 @@
       "sent_date": "2026-11-27",
       "stars_int": 0
     },
+    "hf:model:tencent/Hy4.1-flash": {
+      "desc_en": "",
+      "first_sent": "2026-12-25",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-25",
+      "stars_int": 0
+    },
     "hf:model:thinkingmachines/Inkling-2-Mini": {
       "desc_en": "",
       "first_sent": "2026-12-23",
@@ -1693,13 +1774,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-23",
-      "stars_int": 0
-    },
-    "hf:model:thinkingmachines/Inkling-2-Small": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-24",
       "stars_int": 0
     },
     "hf:model:thinkingmachines/TML-d24-varloop-research": {
@@ -1790,13 +1864,6 @@
       "sent_date": "2026-12-21",
       "stars_int": 0
     },
-    "hf:model:unsloth/Qwen3.8-27B-GGUF": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-24",
-      "stars_int": 0
-    },
     "hf:model:unsloth/Qwen3.8-Flash-Next-GGUF": {
       "desc_en": "",
       "pushed_at": "",
@@ -1838,27 +1905,6 @@
       "sent_date": "2026-11-25",
       "stars_int": 0
     },
-    "hf:paper:2611.24025": {
-      "desc_en": "Intent contracts, in which a planner submits logged contracts and a trusted model writes tool calls, do not reduce unauthorized actions and match blind review, but complete more benign over-reach tasks than an intent-visible reviewer.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-24",
-      "stars_int": 0
-    },
-    "hf:paper:2611.25252": {
-      "desc_en": "Coding agents built on large language models (LLMs) now help develop many models published as general solutions. Should generality instead reside in the agent that builds a model for each new task? We examine this question in prognostics and health management (PHM), where every model must work on un",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-24",
-      "stars_int": 0
-    },
-    "hf:paper:2611.26613": {
-      "desc_en": "Frontier multimodal language agents such as GPT-6 Astra have demonstrated strong capabilities in controlling robots directly via low-level numerical actions without high-level primitives. However, existing benchmarks report only episode-level success rates, which show neither how these agents succee",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-24",
-      "stars_int": 0
-    },
     "hf:paper:2611.27112": {
       "desc_en": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security question: what does a rules file do at a boundary, against a gate? I tested one 278-word rules file, with hyp",
       "first_sent": "2026-11-30",
@@ -1875,25 +1921,11 @@
       "sent_date": "2026-11-29",
       "stars_int": 0
     },
-    "hf:paper:2611.28202": {
-      "desc_en": "A harness that lets multimodal foundation models emit primitive actions, open-loop macros, or closed-loop controllers improves real-time game performance and reduces API cost.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-24",
-      "stars_int": 0
-    },
     "hf:paper:2611.28947": {
       "desc_en": "NightWatch adds a lightweight streaming watcher to vision-language computer-use agents to keep perception synchronized with dynamic interfaces, reducing latency and wasted time while maintaining or improving task success.",
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-26",
-      "stars_int": 0
-    },
-    "hf:paper:2611.29238": {
-      "desc_en": "An open-source agentic platform and benchmark enable iterative transformation of multimodal inspirations into playable game extensions, revealing that coding agents can adapt reference content but still struggle with playable interactions and precise modifications.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-24",
       "stars_int": 0
     },
     "hf:paper:2611.30013": {
@@ -3076,6 +3108,15 @@
       "sent_date": "2026-12-23",
       "stars_int": 0
     },
+    "hf:paper:2612.35112": {
+      "desc_en": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building ",
+      "first_sent": "2026-12-25",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-25",
+      "stars_int": 0
+    },
     "hf:paper:2612.35234": {
       "desc_en": "AsyncRUA is an asynchronous framework for vision-language robot-use agents that uses speculative forecasting, command correction, and motion blending to improve motion continuity and smoothness while maintaining comparable success rates.",
       "first_sent": "2026-12-23",
@@ -3083,6 +3124,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-23",
+      "stars_int": 0
+    },
+    "hf:paper:2612.35410": {
+      "desc_en": "A new benchmark evaluates LLM-generated analog circuit layouts beyond basic verification, showing that most passing layouts still degrade under physical stress tests, while concise guidelines reduce these losses more effectively than visual feedback or in-loop diagnostics.",
+      "first_sent": "2026-12-25",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-25",
       "stars_int": 0
     },
     "hf:paper:2612.35514": {
@@ -3112,6 +3162,33 @@
       "sent_date": "2026-12-24",
       "stars_int": 0
     },
+    "hf:paper:2612.37536": {
+      "desc_en": "MemoraX W1 memory-writing models use two-stage supervised and reinforcement learning with quality and length rewards to produce structured memories, while an Efficient Writer reduces serialized memory tokens and offline distillation enables mode switching.",
+      "first_sent": "2026-12-25",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-25",
+      "stars_int": 0
+    },
+    "hf:paper:2612.39625": {
+      "desc_en": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regress",
+      "first_sent": "2026-12-25",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-25",
+      "stars_int": 0
+    },
+    "hf:paper:2612.39766": {
+      "desc_en": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance",
+      "first_sent": "2026-12-25",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-25",
+      "stars_int": 0
+    },
     "hf:space:Alissonerdx/charactersheet-lora-demo": {
       "desc_en": "Multi-view character sheet from one image (FLUX.2 LoRA)",
       "first_sent": "2026-12-23",
@@ -3137,13 +3214,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-18",
-      "stars_int": 0
-    },
-    "hf:space:JCisHERE/wan2-2-i2v-v3": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-24",
       "stars_int": 0
     },
     "hf:space:JEYASEKHAR/QWEN_EDIT_IMAGE": {
@@ -3209,29 +3279,29 @@
     },
     "hf:space:PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental": {
       "desc_en": "Demo of the Collection of Qwen Image Edit LoRAs",
-      "first_sent": "2026-12-17",
+      "first_sent": "2026-12-25",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-17",
+      "sent_date": "2026-12-25",
       "stars_int": 0
     },
     "hf:space:Qdpie/SeeMeeS-Qwen-Image-Editor": {
       "desc_en": "Modified Qwen Image Editor with LoRAs",
-      "first_sent": "2026-12-15",
+      "first_sent": "2026-12-25",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-15",
+      "sent_date": "2026-12-25",
       "stars_int": 0
     },
     "hf:space:Rchoks/wan555": {
       "desc_en": "generate a video from an image with a text prompt",
-      "first_sent": "2026-12-17",
+      "first_sent": "2026-12-25",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-17",
+      "sent_date": "2026-12-25",
       "stars_int": 0
     },
     "hf:space:Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora": {
@@ -3320,6 +3390,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-16",
+      "stars_int": 0
+    },
+    "hf:space:bgub/pokka-tts": {
+      "desc_en": "25-language zero-shot text-to-speech with voice cloning",
+      "first_sent": "2026-12-25",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-25",
       "stars_int": 0
     },
     "hf:space:black-forest-labs/flung-8b": {
@@ -3473,11 +3552,11 @@
     },
     "hf:space:prithivMLmods/Qwen-Image-Edit-2511-LoRAs-Fast": {
       "desc_en": "Demo of the Collection of Qwen Image Edit LoRAs",
-      "first_sent": "2026-12-17",
+      "first_sent": "2026-12-25",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-17",
+      "sent_date": "2026-12-25",
       "stars_int": 0
     },
     "hf:space:prithivMLmods/flux-3-image-klein-loras-fast": {
@@ -3820,12 +3899,12 @@
     },
     "openai/plugins": {
       "desc_en": "OpenAI Plugins",
-      "first_sent": "2026-12-15",
-      "pushed_at": "2026-12-17T20:16:30Z",
+      "first_sent": "2026-12-25",
+      "pushed_at": "2026-12-23T20:18:15Z",
       "release_tag": "",
-      "repushed": true,
-      "sent_date": "2026-12-18",
-      "stars_int": 11180
+      "repushed": false,
+      "sent_date": "2026-12-25",
+      "stars_int": 13066
     },
     "openhackai/OpenHack": {
       "desc_en": "The #1 Open Source Pentest Harness",
@@ -3899,6 +3978,15 @@
       "sent_date": "2026-12-09",
       "stars_int": 52728
     },
+    "pydantic/monty": {
+      "desc_en": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "first_sent": "2026-12-25",
+      "pushed_at": "2026-12-24T22:37:33Z",
+      "release_tag": "v1.7.0",
+      "repushed": false,
+      "sent_date": "2026-12-25",
+      "stars_int": 9844
+    },
     "pydantic/pydantic": {
       "desc_en": "Data validation using Python type hints",
       "first_sent": "2026-12-24",
@@ -3964,12 +4052,12 @@
     },
     "shanraisshan/claude-code-best-practice": {
       "desc_en": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "first_sent": "2026-12-17",
-      "pushed_at": "2026-12-16T06:33:30Z",
+      "first_sent": "2026-12-25",
+      "pushed_at": "2026-12-24T06:32:19Z",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-17",
-      "stars_int": 71300
+      "sent_date": "2026-12-25",
+      "stars_int": 75669
     },
     "sherlock-project/sherlock": {
       "desc_en": "Hunt down social media accounts by username across social networks",
@@ -4009,12 +4097,12 @@
     },
     "stablyai/orca": {
       "desc_en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "first_sent": "2026-12-15",
-      "pushed_at": "2026-12-15T14:40:40Z",
-      "release_tag": "v1.4.310",
+      "first_sent": "2026-12-25",
+      "pushed_at": "2026-12-24T23:27:29Z",
+      "release_tag": "v1.4.322",
       "repushed": false,
-      "sent_date": "2026-12-15",
-      "stars_int": 185127
+      "sent_date": "2026-12-25",
+      "stars_int": 210689
     },
     "sveltejs/svelte": {
       "desc_en": "web development for the rest of us",
@@ -4157,6 +4245,15 @@
       "repushed": false,
       "sent_date": "2026-12-12",
       "stars_int": 6118
+    },
+    "x119/OpenIHU": {
+      "desc_en": "Take control of your Volvo.",
+      "first_sent": "2026-12-25",
+      "pushed_at": "2026-12-23T09:38:42Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-25",
+      "stars_int": 225
     },
     "xtool-org/xtool": {
       "desc_en": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
