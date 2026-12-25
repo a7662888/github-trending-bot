@@ -1,5 +1,14 @@
 {
   "records": {
+    "0x0funky/agent-sprite-forge": {
+      "desc_en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "first_sent": "2026-12-26",
+      "pushed_at": "2026-12-25T14:20:50Z",
+      "release_tag": "v1.0.1",
+      "repushed": false,
+      "sent_date": "2026-12-26",
+      "stars_int": 7384
+    },
     "0x4m4/hexstrike-ai": {
       "desc_en": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "first_sent": "2026-12-20",
@@ -134,6 +143,15 @@
       "repushed": false,
       "sent_date": "2026-12-01",
       "stars_int": 91774
+    },
+    "Gamer92000/echo-dot-assist": {
+      "desc_en": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "first_sent": "2026-12-26",
+      "pushed_at": "2026-12-25T03:33:36Z",
+      "release_tag": "v2026.12.08.160405",
+      "repushed": false,
+      "sent_date": "2026-12-26",
+      "stars_int": 3743
     },
     "GoogleChrome/modern-web-guidance-src": {
       "desc_en": "Keep your coding agent up to date with the latest web best practices",
@@ -525,6 +543,15 @@
       "sent_date": "2026-12-13",
       "stars_int": 23382
     },
+    "anomalyco/rune": {
+      "desc_en": "Rune: Native UI framework",
+      "first_sent": "2026-12-26",
+      "pushed_at": "2026-12-25T22:54:28Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-26",
+      "stars_int": 14668
+    },
     "anthropics/formal-math": {
       "desc_en": "No description",
       "first_sent": "2026-12-05",
@@ -597,6 +624,15 @@
       "sent_date": "2026-12-12",
       "stars_int": 6986
     },
+    "armanlife/arman-vpn-client": {
+      "desc_en": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "first_sent": "2026-12-26",
+      "pushed_at": "2026-12-22T19:14:34Z",
+      "release_tag": "v1.0.24",
+      "repushed": false,
+      "sent_date": "2026-12-26",
+      "stars_int": 2466
+    },
     "avelino/awesome-go": {
       "desc_en": "A curated list of awesome Go frameworks, libraries and software",
       "first_sent": "2026-12-08",
@@ -632,6 +668,24 @@
       "repushed": false,
       "sent_date": "2026-12-06",
       "stars_int": 79564
+    },
+    "ccch1mneyyy/dsh-Go": {
+      "desc_en": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "first_sent": "2026-12-26",
+      "pushed_at": "2026-12-24T19:10:15Z",
+      "release_tag": "v2.3.3",
+      "repushed": false,
+      "sent_date": "2026-12-26",
+      "stars_int": 77556
+    },
+    "ccch1mneyyy/dsh-TUI": {
+      "desc_en": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+      "first_sent": "2026-12-26",
+      "pushed_at": "2026-12-25T23:21:00Z",
+      "release_tag": "v0.21.4",
+      "repushed": false,
+      "sent_date": "2026-12-26",
+      "stars_int": 9646
     },
     "cloudflare/security-audit-skill": {
       "desc_en": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
@@ -867,12 +921,12 @@
     },
     "google-gemini/gemini-skills": {
       "desc_en": "Skills for the Gemini API, SDK and model/agent interactions",
-      "first_sent": "2026-12-18",
-      "pushed_at": "2026-12-17T10:10:29Z",
+      "first_sent": "2026-12-26",
+      "pushed_at": "2026-12-18T16:38:38Z",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-18",
-      "stars_int": 5912
+      "sent_date": "2026-12-26",
+      "stars_int": 8202
     },
     "google-labs-code/stitch-skills": {
       "desc_en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
@@ -944,13 +998,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-16",
-      "stars_int": 0
-    },
-    "hf:model:Aleph-Alpha/Kolibri-1.1": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-25",
       "stars_int": 0
     },
     "hf:model:Amazon-FMR/Ergo": {
@@ -1059,6 +1106,15 @@
       "sent_date": "2026-12-22",
       "stars_int": 0
     },
+    "hf:model:ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF": {
+      "desc_en": "",
+      "first_sent": "2026-12-26",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-26",
+      "stars_int": 0
+    },
     "hf:model:KRAFTON/Raon-1-mini": {
       "desc_en": "",
       "pushed_at": "",
@@ -1073,6 +1129,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-11-30",
+      "stars_int": 0
+    },
+    "hf:model:LoyalAI/Loyal-Puli-1.5-30B": {
+      "desc_en": "",
+      "first_sent": "2026-12-26",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-26",
       "stars_int": 0
     },
     "hf:model:LoyalAI/Loyal-Puli-30B": {
@@ -1118,13 +1183,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-18",
-      "stars_int": 0
-    },
-    "hf:model:MemTensor/MemT-1.0-Pro": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-25",
       "stars_int": 0
     },
     "hf:model:Mia-AiLab/DeepSeek-V4.1-Flash-1214-EXL3-v3-2.9bpw": {
@@ -1432,6 +1490,15 @@
       "sent_date": "2026-12-01",
       "stars_int": 0
     },
+    "hf:model:inclusionAI/Agent-Venus-125BA6B": {
+      "desc_en": "",
+      "first_sent": "2026-12-26",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-26",
+      "stars_int": 0
+    },
     "hf:model:inclusionAI/Agent-Venus-35BA3B": {
       "desc_en": "",
       "first_sent": "2026-12-25",
@@ -1441,11 +1508,13 @@
       "sent_date": "2026-12-25",
       "stars_int": 0
     },
-    "hf:model:inclusionAI/LingSante-3.1-air-VL": {
+    "hf:model:inclusionAI/Ling-3.3-flash": {
       "desc_en": "",
+      "first_sent": "2026-12-26",
       "pushed_at": "",
       "release_tag": "",
-      "sent_date": "2026-11-25",
+      "repushed": false,
+      "sent_date": "2026-12-26",
       "stars_int": 0
     },
     "hf:model:llamaindex/OCRia-1": {
@@ -1552,13 +1621,6 @@
       "sent_date": "2026-12-16",
       "stars_int": 0
     },
-    "hf:model:nari-labs/Qwen3.8-27B-NariQ-GGUF": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-25",
-      "stars_int": 0
-    },
     "hf:model:nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB": {
       "desc_en": "",
       "first_sent": "2026-12-08",
@@ -1573,6 +1635,15 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-26",
+      "stars_int": 0
+    },
+    "hf:model:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16": {
+      "desc_en": "",
+      "first_sent": "2026-12-26",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-26",
       "stars_int": 0
     },
     "hf:model:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF": {
@@ -1898,13 +1969,6 @@
       "sent_date": "2026-12-24",
       "stars_int": 0
     },
-    "hf:paper:2611.12164": {
-      "desc_en": "A code localizer is trained with scores from a frozen fixer via weighted supervised fine-tuning, improving bug localization and patch success for a small coding agent without tests or reinforcement learning.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-25",
-      "stars_int": 0
-    },
     "hf:paper:2611.27112": {
       "desc_en": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security question: what does a rules file do at a boundary, against a gate? I tested one 278-word rules file, with hyp",
       "first_sent": "2026-11-30",
@@ -1926,13 +1990,6 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-26",
-      "stars_int": 0
-    },
-    "hf:paper:2611.30013": {
-      "desc_en": "A new benchmark evaluates rigging and motion generation across six 3D morphology categories, compares specialized, video-based, and agent-driven paradigms, and proposes an agentic framework that writes compact parametric skeleton and motion programs executed deterministically for reliable control.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-25",
       "stars_int": 0
     },
     "hf:paper:2611.30025": {
@@ -1967,32 +2024,11 @@
       "sent_date": "2026-11-26",
       "stars_int": 0
     },
-    "hf:paper:2611.30989": {
-      "desc_en": "WorldLeague benchmarks 13 AI systems on 60 simulated robot tasks spanning exploration, rearrangement, and adaptation, measuring progress and success to compare autonomous physical goal achievement.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-25",
-      "stars_int": 0
-    },
-    "hf:paper:2611.31201": {
-      "desc_en": "A systematic framework shows that frontier multimodal models can serve as robot policies when harnessed with interfaces favoring native visual reasoning and tool use, achieving high success in simulated and real manipulation tasks.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-25",
-      "stars_int": 0
-    },
     "hf:paper:2611.31205": {
       "desc_en": "Coding agents can construct and revise robot behavior during execution, but using one agent for the whole robot can delay otherwise independent work. We introduce Asynchronous Coding Agents as Policy (ACAP), an asynchronous framework that organizes one robot as a team of persistent agents. Each memb",
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-26",
-      "stars_int": 0
-    },
-    "hf:paper:2611.31358": {
-      "desc_en": "Visual creation demands expressive imagery together with precise control over text, layout, and structure. We introduce Nemotron-Labs-VisualCreation, an agentic framework that connects these capabilities through Pixel as Code. Raster images are represented by learned discrete visual tokens, while st",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-25",
       "stars_int": 0
     },
     "hf:paper:2611.32238": {
@@ -3072,6 +3108,15 @@
       "sent_date": "2026-12-22",
       "stars_int": 0
     },
+    "hf:paper:2612.31967": {
+      "desc_en": "General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and remaining challenges on complex tasks.",
+      "first_sent": "2026-12-26",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-26",
+      "stars_int": 0
+    },
     "hf:paper:2612.34071": {
       "desc_en": "A real-to-sim-to-real framework uses a vision-language agent and an autoregressive video diffusion renderer to generate photorealistic simulated experience, improving real-robot policy execution by reducing action segments and active execution time.",
       "first_sent": "2026-12-24",
@@ -3108,6 +3153,15 @@
       "sent_date": "2026-12-23",
       "stars_int": 0
     },
+    "hf:paper:2612.34691": {
+      "desc_en": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous",
+      "first_sent": "2026-12-26",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-26",
+      "stars_int": 0
+    },
     "hf:paper:2612.35112": {
       "desc_en": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building ",
       "first_sent": "2026-12-25",
@@ -3142,6 +3196,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-24",
+      "stars_int": 0
+    },
+    "hf:paper:2612.35524": {
+      "desc_en": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open alm",
+      "first_sent": "2026-12-26",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-26",
       "stars_int": 0
     },
     "hf:paper:2612.35593": {
@@ -3187,6 +3250,24 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-25",
+      "stars_int": 0
+    },
+    "hf:paper:2612.41291": {
+      "desc_en": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We ",
+      "first_sent": "2026-12-26",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-26",
+      "stars_int": 0
+    },
+    "hf:paper:2612.41450": {
+      "desc_en": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
+      "first_sent": "2026-12-26",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-26",
       "stars_int": 0
     },
     "hf:space:Alissonerdx/charactersheet-lora-demo": {
@@ -3435,6 +3516,15 @@
       "sent_date": "2026-11-28",
       "stars_int": 0
     },
+    "hf:space:hugging-apps/gnm-mesh-regressor": {
+      "desc_en": "Single face photo to a 3D GNM head mesh (GMR v4.0)",
+      "first_sent": "2026-12-26",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-26",
+      "stars_int": 0
+    },
     "hf:space:hugging-apps/ideogram-46-restore-lora": {
       "desc_en": "Restore blurry or JPEG-damaged photos to ~4 MP",
       "first_sent": "2026-12-24",
@@ -3543,11 +3633,20 @@
     },
     "hf:space:prashant-AI-ML/Wan-2.2-pro-Superb": {
       "desc_en": "generate a video from an image with a text prompt",
-      "first_sent": "2026-12-18",
+      "first_sent": "2026-12-26",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-18",
+      "sent_date": "2026-12-26",
+      "stars_int": 0
+    },
+    "hf:space:prithivMLmods/Qwen-Image-Edit-2509-LoRAs-Fast": {
+      "desc_en": "Demo of the Collection of Qwen Image Edit LoRAs",
+      "first_sent": "2026-12-26",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-26",
       "stars_int": 0
     },
     "hf:space:prithivMLmods/Qwen-Image-Edit-2511-LoRAs-Fast": {
@@ -3651,12 +3750,12 @@
     },
     "jesdga95/basalt": {
       "desc_en": "Local inference engine optimized for NVIDIA Blackwell",
-      "first_sent": "2026-12-15",
-      "pushed_at": "2026-12-15T13:40:20Z",
-      "release_tag": "v0.7.3",
+      "first_sent": "2026-12-26",
+      "pushed_at": "2026-12-25T22:19:36Z",
+      "release_tag": "v0.11.0",
       "repushed": false,
-      "sent_date": "2026-12-15",
-      "stars_int": 7299
+      "sent_date": "2026-12-26",
+      "stars_int": 10011
     },
     "jingyaogong/minimind": {
       "desc_en": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
@@ -3953,12 +4052,12 @@
     },
     "pingdotgg/t3code": {
       "desc_en": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "first_sent": "2026-12-18",
-      "pushed_at": "2026-12-17T22:44:29Z",
-      "release_tag": "v0.1.16",
+      "first_sent": "2026-12-26",
+      "pushed_at": "2026-12-25T23:26:43Z",
+      "release_tag": "v0.1.17",
       "repushed": false,
-      "sent_date": "2026-12-18",
-      "stars_int": 103937
+      "sent_date": "2026-12-26",
+      "stars_int": 112203
     },
     "pookjw/HermesEnabler": {
       "desc_en": "Enable Hermès Watch Faces on any Apple Watch devices",
@@ -4124,12 +4223,12 @@
     },
     "thesysdev/openui": {
       "desc_en": "The Open Standard for Generative UI",
-      "first_sent": "2026-12-13",
-      "pushed_at": "2026-12-12T21:20:55Z",
-      "release_tag": "@openuidev/dashboard-library@1.2.0",
+      "first_sent": "2026-12-26",
+      "pushed_at": "2026-12-25T11:21:53Z",
+      "release_tag": "@openuidev/vue-lang@1.3.2",
       "repushed": false,
-      "sent_date": "2026-12-13",
-      "stars_int": 23229
+      "sent_date": "2026-12-26",
+      "stars_int": 25962
     },
     "toeverything/AFFiNE": {
       "desc_en": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
