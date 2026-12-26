@@ -270,12 +270,12 @@
     },
     "Leonxlnx/cinetic": {
       "desc_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "first_sent": "2026-12-19",
-      "pushed_at": "2026-12-16T16:54:37Z",
-      "release_tag": "v3.0.0",
+      "first_sent": "2026-12-27",
+      "pushed_at": "2026-12-26T18:28:23Z",
+      "release_tag": "v3.1.0",
       "repushed": false,
-      "sent_date": "2026-12-19",
-      "stars_int": 3944
+      "sent_date": "2026-12-27",
+      "stars_int": 13681
     },
     "MengTo/Skills": {
       "desc_en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
@@ -393,6 +393,15 @@
       "repushed": false,
       "sent_date": "2026-12-15",
       "stars_int": 12608
+    },
+    "RxinnotRstar/Rxinns-video-museum": {
+      "desc_en": "收录某些奇怪的视频。",
+      "first_sent": "2026-12-27",
+      "pushed_at": "2026-12-26T00:30:47Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-27",
+      "stars_int": 6297
     },
     "SnailSploit/Claude-Red": {
       "desc_en": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
@@ -525,6 +534,15 @@
       "sent_date": "2026-12-21",
       "stars_int": 23307
     },
+    "agegr/pi-web": {
+      "desc_en": "Web UI for the pi coding agent",
+      "first_sent": "2026-12-27",
+      "pushed_at": "2026-12-26T18:03:21Z",
+      "release_tag": "v0.25.0",
+      "repushed": false,
+      "sent_date": "2026-12-27",
+      "stars_int": 9289
+    },
     "alibaba/open-code-review": {
       "desc_en": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "first_sent": "2026-12-23",
@@ -551,6 +569,15 @@
       "repushed": false,
       "sent_date": "2026-12-26",
       "stars_int": 14668
+    },
+    "anthropics/claude-code-action": {
+      "desc_en": "No description",
+      "first_sent": "2026-12-27",
+      "pushed_at": "2026-12-24T04:04:43Z",
+      "release_tag": "v1",
+      "repushed": false,
+      "sent_date": "2026-12-27",
+      "stars_int": 10997
     },
     "anthropics/formal-math": {
       "desc_en": "No description",
@@ -824,12 +851,12 @@
     },
     "fastrepl/anarlog": {
       "desc_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "first_sent": "2026-12-19",
-      "pushed_at": "2026-12-18T22:14:54Z",
-      "release_tag": "desktop_v2.0.20",
+      "first_sent": "2026-12-27",
+      "pushed_at": "2026-12-26T22:29:59Z",
+      "release_tag": "desktop_v2.0.22",
       "repushed": false,
-      "sent_date": "2026-12-19",
-      "stars_int": 10526
+      "sent_date": "2026-12-27",
+      "stars_int": 14656
     },
     "figma/mcp-server-guide": {
       "desc_en": "A guide on how to use the Figma MCP server",
@@ -873,6 +900,15 @@
       "repushed": false,
       "sent_date": "2026-12-11",
       "stars_int": 1428
+    },
+    "future-agi/future-agi": {
+      "desc_en": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "first_sent": "2026-12-27",
+      "pushed_at": "2026-12-26T22:45:46Z",
+      "release_tag": "v1.68.2",
+      "repushed": false,
+      "sent_date": "2026-12-27",
+      "stars_int": 6448
     },
     "ggml-org/llama.cpp": {
       "desc_en": "LLM inference in C/C++",
@@ -954,6 +990,15 @@
       "repushed": false,
       "sent_date": "2026-12-20",
       "stars_int": 2858
+    },
+    "google/or-tools": {
+      "desc_en": "Google's Operations Research tools:",
+      "first_sent": "2026-12-27",
+      "pushed_at": "2026-12-24T13:55:36Z",
+      "release_tag": "v9.15",
+      "repushed": false,
+      "sent_date": "2026-12-27",
+      "stars_int": 15265
     },
     "google/skills": {
       "desc_en": "Agent Skills for Google products and technologies",
@@ -1052,6 +1097,15 @@
       "sent_date": "2026-12-10",
       "stars_int": 0
     },
+    "hf:model:Eas00000n/RepressedMouse": {
+      "desc_en": "",
+      "first_sent": "2026-12-27",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-27",
+      "stars_int": 0
+    },
     "hf:model:FermionResearch/Neutrino-2": {
       "desc_en": "",
       "first_sent": "2026-12-25",
@@ -1113,13 +1167,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-26",
-      "stars_int": 0
-    },
-    "hf:model:KRAFTON/Raon-1-mini": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-26",
       "stars_int": 0
     },
     "hf:model:LiquidAI/LFM3-1.7B": {
@@ -1517,13 +1564,6 @@
       "sent_date": "2026-12-26",
       "stars_int": 0
     },
-    "hf:model:llamaindex/OCRia-1": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-26",
-      "stars_int": 0
-    },
     "hf:model:meta-llama/Meta-Llama-3-8B-Instruct": {
       "desc_en": "",
       "first_sent": "2026-12-24",
@@ -1535,11 +1575,11 @@
     },
     "hf:model:meta-models/Muse-Glimmer-1.5-30B": {
       "desc_en": "",
-      "first_sent": "2026-12-19",
+      "first_sent": "2026-12-27",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-19",
+      "sent_date": "2026-12-27",
       "stars_int": 0
     },
     "hf:model:meta-models/Muse-Glimmer-1.5-30B-GGUF": {
@@ -1589,27 +1629,20 @@
     },
     "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview": {
       "desc_en": "",
-      "first_sent": "2026-12-19",
+      "first_sent": "2026-12-27",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-19",
+      "sent_date": "2026-12-27",
       "stars_int": 0
     },
     "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview": {
       "desc_en": "",
-      "first_sent": "2026-12-19",
+      "first_sent": "2026-12-27",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-19",
-      "stars_int": 0
-    },
-    "hf:model:mlx-community/Inkling-2-Mini-oQ4e-mtp": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-26",
+      "sent_date": "2026-12-27",
       "stars_int": 0
     },
     "hf:model:moonshotai/Kimi-K3.1-Pro": {
@@ -1628,13 +1661,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-08",
-      "stars_int": 0
-    },
-    "hf:model:nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-26",
       "stars_int": 0
     },
     "hf:model:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16": {
@@ -1716,6 +1742,15 @@
       "sent_date": "2026-12-02",
       "stars_int": 0
     },
+    "hf:model:oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF": {
+      "desc_en": "",
+      "first_sent": "2026-12-27",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-27",
+      "stars_int": 0
+    },
     "hf:model:oracomputing/Qwen4-35B-A3B-Ora-GGUF": {
       "desc_en": "",
       "first_sent": "2026-12-11",
@@ -1768,13 +1803,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-05",
-      "stars_int": 0
-    },
-    "hf:model:sensenova/SenseNova-Loop-9B": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-26",
       "stars_int": 0
     },
     "hf:model:sensenova/SenseNova-Loop-9B-GGUF": {
@@ -1985,13 +2013,6 @@
       "sent_date": "2026-11-29",
       "stars_int": 0
     },
-    "hf:paper:2611.28947": {
-      "desc_en": "NightWatch adds a lightweight streaming watcher to vision-language computer-use agents to keep perception synchronized with dynamic interfaces, reducing latency and wasted time while maintaining or improving task success.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-26",
-      "stars_int": 0
-    },
     "hf:paper:2611.30025": {
       "desc_en": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We introduce the Damped Atomic Wave Integration Neuron (DAWIN), a continuous-time primitive for replacing standard neural layers in MLPs, Transf",
       "first_sent": "2026-11-30",
@@ -2001,13 +2022,6 @@
       "sent_date": "2026-11-30",
       "stars_int": 0
     },
-    "hf:paper:2611.30254": {
-      "desc_en": "Innata-0 is a native embodied world system that co-designs a world-action model and an agent to enable reliable long-horizon physical behaviors through integrated understanding, prediction, action generation, memory, verification, and recovery.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-26",
-      "stars_int": 0
-    },
     "hf:paper:2611.30483": {
       "desc_en": "AI agents now run statements against production databases, and several of the incidents that followed deleted production data, which came back only through backups or the provider's help. We ask what decides the damage when such an agent makes a mistake: the model, a guard layer in front of the data",
       "first_sent": "2026-11-30",
@@ -2015,20 +2029,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-11-30",
-      "stars_int": 0
-    },
-    "hf:paper:2611.30962": {
-      "desc_en": "CUA-SEE is a closed-loop evaluation environment that co-evolves tasks and executable verifiers to adaptively measure computer-use agents’ capabilities, boundaries, and progress reliability.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-26",
-      "stars_int": 0
-    },
-    "hf:paper:2611.31205": {
-      "desc_en": "Coding agents can construct and revise robot behavior during execution, but using one agent for the whole robot can delay otherwise independent work. We introduce Asynchronous Coding Agents as Policy (ACAP), an asynchronous framework that organizes one robot as a team of persistent agents. Each memb",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-26",
       "stars_int": 0
     },
     "hf:paper:2611.32238": {
@@ -2045,13 +2045,6 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-27",
-      "stars_int": 0
-    },
-    "hf:paper:2611.32884": {
-      "desc_en": "A reinforcement learning method rewards agents for delaying commitment until their inferred posterior over answers is sufficiently narrow, improving evidence-based answering across vision-language benchmarks.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-26",
       "stars_int": 0
     },
     "hf:paper:2611.32993": {
@@ -3234,6 +3227,33 @@
       "sent_date": "2026-12-25",
       "stars_int": 0
     },
+    "hf:paper:2612.38306": {
+      "desc_en": "WorldRUA lets a language-model agent operate a robot by growing a persistent, foveated world model that rehearses actions and certifies safe steps, improving success and efficiency in simulated and real tasks.",
+      "first_sent": "2026-12-27",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-27",
+      "stars_int": 0
+    },
+    "hf:paper:2612.38446": {
+      "desc_en": "A robot-use agent achieves fast, text-free control by having a decision model answer eight multiple-choice questions about the next arm keyframe in one forward pass, with training via supervised learning and robot-use reinforcement learning.",
+      "first_sent": "2026-12-27",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-27",
+      "stars_int": 0
+    },
+    "hf:paper:2612.39200": {
+      "desc_en": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response. Agents must reconcile multiple materials, carry decisions across stages, and produce structured ",
+      "first_sent": "2026-12-27",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-27",
+      "stars_int": 0
+    },
     "hf:paper:2612.39625": {
       "desc_en": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regress",
       "first_sent": "2026-12-25",
@@ -3252,6 +3272,15 @@
       "sent_date": "2026-12-25",
       "stars_int": 0
     },
+    "hf:paper:2612.40964": {
+      "desc_en": "A hybrid neural simulator combining video generation with 3D guidance enables scalable robot policy learning and evaluation by rendering action-conditioned views and generating photorealistic training data from limited demonstrations.",
+      "first_sent": "2026-12-27",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-27",
+      "stars_int": 0
+    },
     "hf:paper:2612.41291": {
       "desc_en": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We ",
       "first_sent": "2026-12-26",
@@ -3259,6 +3288,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-26",
+      "stars_int": 0
+    },
+    "hf:paper:2612.41368": {
+      "desc_en": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agen",
+      "first_sent": "2026-12-27",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-27",
       "stars_int": 0
     },
     "hf:paper:2612.41450": {
@@ -3387,11 +3425,11 @@
     },
     "hf:space:Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora": {
       "desc_en": "",
-      "first_sent": "2026-12-19",
+      "first_sent": "2026-12-27",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-19",
+      "sent_date": "2026-12-27",
       "stars_int": 0
     },
     "hf:space:RioShiina/ImageGen": {
@@ -3885,12 +3923,12 @@
     },
     "meta/astryx": {
       "desc_en": "An open source design system that's fully customizable and agent ready",
-      "first_sent": "2026-11-30",
-      "pushed_at": "2026-11-30T00:57:39Z",
-      "release_tag": "v0.7.17",
+      "first_sent": "2026-12-27",
+      "pushed_at": "2026-12-26T22:46:02Z",
+      "release_tag": "v0.7.36",
       "repushed": false,
-      "sent_date": "2026-11-30",
-      "stars_int": 33880
+      "sent_date": "2026-12-27",
+      "stars_int": 37808
     },
     "milind-soni/OpenMausBot": {
       "desc_en": "Open-source Grok Bot alternative with a virtual machine that bots can use",
@@ -4004,6 +4042,15 @@
       "repushed": false,
       "sent_date": "2026-12-25",
       "stars_int": 13066
+    },
+    "opendatalab/MinerU": {
+      "desc_en": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "first_sent": "2026-12-27",
+      "pushed_at": "2026-12-26T21:19:20Z",
+      "release_tag": "mineru-4.5.6-released",
+      "repushed": false,
+      "sent_date": "2026-12-27",
+      "stars_int": 86252
     },
     "openhackai/OpenHack": {
       "desc_en": "The #1 Open Source Pentest Harness",
@@ -4148,6 +4195,15 @@
       "repushed": false,
       "sent_date": "2026-12-20",
       "stars_int": 14913
+    },
+    "sergebulaev/linkedin-skills": {
+      "desc_en": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "first_sent": "2026-12-27",
+      "pushed_at": "2026-12-23T18:12:59Z",
+      "release_tag": "v1.1.33",
+      "repushed": false,
+      "sent_date": "2026-12-27",
+      "stars_int": 7234
     },
     "shanraisshan/claude-code-best-practice": {
       "desc_en": "from vibe coding to agentic engineering - practice makes claude perfect",
