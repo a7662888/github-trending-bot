@@ -180,12 +180,21 @@
     },
     "HKUDS/Vibe-Trading": {
       "desc_en": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "first_sent": "2026-12-20",
-      "pushed_at": "2026-12-19T05:01:04Z",
+      "first_sent": "2026-12-28",
+      "pushed_at": "2026-12-27T17:29:53Z",
       "release_tag": "v0.1.21",
       "repushed": false,
-      "sent_date": "2026-12-20",
-      "stars_int": 40644
+      "sent_date": "2026-12-28",
+      "stars_int": 44288
+    },
+    "HeyPuter/everything": {
+      "desc_en": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "first_sent": "2026-12-28",
+      "pushed_at": "2026-12-18T00:54:12Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-28",
+      "stars_int": 14316
     },
     "HiveForensics-AI/knolo-core": {
       "desc_en": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
@@ -331,6 +340,15 @@
       "sent_date": "2026-12-19",
       "stars_int": 3798
     },
+    "NVIDIA/warp": {
+      "desc_en": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "first_sent": "2026-12-28",
+      "pushed_at": "2026-12-22T18:35:53Z",
+      "release_tag": "v1.20.1",
+      "repushed": false,
+      "sent_date": "2026-12-28",
+      "stars_int": 8044
+    },
     "Niko1221/Strata": {
       "desc_en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "first_sent": "2026-12-14",
@@ -357,6 +375,15 @@
       "repushed": false,
       "sent_date": "2026-11-30",
       "stars_int": 62981
+    },
+    "Panniantong/Agent-Reach": {
+      "desc_en": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "first_sent": "2026-12-28",
+      "pushed_at": "2026-12-24T13:38:02Z",
+      "release_tag": "v1.6.3",
+      "repushed": false,
+      "sent_date": "2026-12-28",
+      "stars_int": 126576
     },
     "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
       "desc_en": "No description",
@@ -984,12 +1011,12 @@
     },
     "google/GNM": {
       "desc_en": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "first_sent": "2026-12-20",
-      "pushed_at": "2026-12-19T22:03:04Z",
+      "first_sent": "2026-12-28",
+      "pushed_at": "2026-12-21T22:18:10Z",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-20",
-      "stars_int": 2858
+      "sent_date": "2026-12-28",
+      "stars_int": 10561
     },
     "google/or-tools": {
       "desc_en": "Google's Operations Research tools:",
@@ -1117,11 +1144,11 @@
     },
     "hf:model:GeneralReasoning/Relic-Y2K-20B-Chat": {
       "desc_en": "",
-      "first_sent": "2026-12-19",
+      "first_sent": "2026-12-28",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-19",
+      "sent_date": "2026-12-28",
       "stars_int": 0
     },
     "hf:model:HuggingFaceSwarms/SmolSwarm-9B": {
@@ -1198,11 +1225,11 @@
     },
     "hf:model:LoyalAI/Pack-of-Pups": {
       "desc_en": "",
-      "first_sent": "2026-12-20",
+      "first_sent": "2026-12-28",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-20",
+      "sent_date": "2026-12-28",
       "stars_int": 0
     },
     "hf:model:LoyalAI/loyal-6gb": {
@@ -1279,11 +1306,11 @@
     },
     "hf:model:PrimeIntellect/INTELLECT-4": {
       "desc_en": "",
-      "first_sent": "2026-12-20",
+      "first_sent": "2026-12-28",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-20",
+      "sent_date": "2026-12-28",
       "stars_int": 0
     },
     "hf:model:QUASAR-QAT/Qwen4-35B-A3B-GGUF": {
@@ -1383,25 +1410,11 @@
       "sent_date": "2026-12-09",
       "stars_int": 0
     },
-    "hf:model:ai-sage/GigaChat4-37B-A4B": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-27",
-      "stars_int": 0
-    },
     "hf:model:ai-sage/GigaChat4-37B-A4B-GGUF": {
       "desc_en": "",
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-28",
-      "stars_int": 0
-    },
-    "hf:model:ai-sage/GigaChat4-708B-A41B": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-27",
       "stars_int": 0
     },
     "hf:model:allenai/DR-Tulu2-4B": {
@@ -1510,13 +1523,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-13",
-      "stars_int": 0
-    },
-    "hf:model:harness-hub/Qwen3.8-27B-pi-adapted": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-27",
       "stars_int": 0
     },
     "hf:model:ibm-granite/granite-docling-v2-2b": {
@@ -1647,11 +1653,11 @@
     },
     "hf:model:moonshotai/Kimi-K3.1-Pro": {
       "desc_en": "",
-      "first_sent": "2026-12-16",
+      "first_sent": "2026-12-28",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-16",
+      "sent_date": "2026-12-28",
       "stars_int": 0
     },
     "hf:model:nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB": {
@@ -1699,11 +1705,11 @@
     },
     "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B": {
       "desc_en": "",
-      "first_sent": "2026-12-20",
+      "first_sent": "2026-12-28",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-20",
+      "sent_date": "2026-12-28",
       "stars_int": 0
     },
     "hf:model:nvidia/Qwen3.8-27B-NVFP4-QAD": {
@@ -1848,13 +1854,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-02",
-      "stars_int": 0
-    },
-    "hf:model:tencent/Hy4-flash": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-27",
       "stars_int": 0
     },
     "hf:model:tencent/Hy4.1-flash": {
@@ -2040,13 +2039,6 @@
       "sent_date": "2026-11-30",
       "stars_int": 0
     },
-    "hf:paper:2611.32649": {
-      "desc_en": "An online benchmark evaluates in-context learning across computer-use and robot-use agent tasks, revealing large gaps between digital and physical performance and between recognizing rules and acting on them.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-27",
-      "stars_int": 0
-    },
     "hf:paper:2611.32993": {
       "desc_en": "Structured clinical decisions from volumetric computed tomography (CT) require anatomically grounded predictions and calibrated confidence estimates. However, existing 3D medical multimodal models often suffer from uncalibrated autoregressive decoding and shortcut reliance on irrelevant anatomical r",
       "first_sent": "2026-11-30",
@@ -2054,27 +2046,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-11-30",
-      "stars_int": 0
-    },
-    "hf:paper:2611.33010": {
-      "desc_en": "A new benchmark shows that many robot manipulation policies perform worse when mirrors are present, often because they confuse reflections with real objects rather than simply colliding with the mirror.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-27",
-      "stars_int": 0
-    },
-    "hf:paper:2611.33144": {
-      "desc_en": "A framework enables coding agents to develop dexterous manipulation policies without demonstrations by exploring and distilling successful attempts into a program, then refining it for strong simulated and real-world results.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-27",
-      "stars_int": 0
-    },
-    "hf:paper:2611.33457": {
-      "desc_en": "Play2Evolve uses AI agents to iteratively playtest, diagnose, and improve generated games through initialization, refinement, and evolution stages, enhancing functionality, visuals, and gameplay quality.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-27",
       "stars_int": 0
     },
     "hf:paper:2611.33915": {
@@ -2110,13 +2081,6 @@
       "pushed_at": "",
       "release_tag": "",
       "sent_date": "2026-11-28",
-      "stars_int": 0
-    },
-    "hf:paper:2611.34575": {
-      "desc_en": "Establishing effective scaling laws for medical multimodal large language models (MLLMs) remains a persistent and fundamental challenge. Our systematic evaluation shows that existing medical MLLMs tend to underperform frontier general-purpose MLLMs across a range of medical tasks, while scaling mode",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-27",
       "stars_int": 0
     },
     "hf:paper:2611.34646": {
@@ -3227,6 +3191,15 @@
       "sent_date": "2026-12-25",
       "stars_int": 0
     },
+    "hf:paper:2612.37946": {
+      "desc_en": "A multi-agent information-flow-control defense prevents prompt infection by keeping untrusted content as opaque references and restricting untrusted agents to schema-enforced communication, evaluated with a new multi-agent benchmark.",
+      "first_sent": "2026-12-28",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-28",
+      "stars_int": 0
+    },
     "hf:paper:2612.38306": {
       "desc_en": "WorldRUA lets a language-model agent operate a robot by growing a persistent, foveated world model that rehearses actions and certifies safe steps, improving success and efficiency in simulated and real tasks.",
       "first_sent": "2026-12-27",
@@ -3243,6 +3216,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-27",
+      "stars_int": 0
+    },
+    "hf:paper:2612.39025": {
+      "desc_en": "A benchmark of 60 inference tasks across five real-world settings demonstrates that a general-purpose coding agent can recover hidden information from side channels, with GPT-6.3 Astra achieving a 77.2% average pass rate and solving 51 of 60 tasks at least once.",
+      "first_sent": "2026-12-28",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-28",
       "stars_int": 0
     },
     "hf:paper:2612.39200": {
@@ -3272,6 +3254,15 @@
       "sent_date": "2026-12-25",
       "stars_int": 0
     },
+    "hf:paper:2612.40097": {
+      "desc_en": "LLM agents that pass work through natural-language handoffs can filter noise but also discard critical context, causing unwarranted shifts in claim status and reversals of decisions, with presentation and highlighting affecting subsequent action.",
+      "first_sent": "2026-12-28",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-28",
+      "stars_int": 0
+    },
     "hf:paper:2612.40964": {
       "desc_en": "A hybrid neural simulator combining video generation with 3D guidance enables scalable robot policy learning and evaluation by rendering action-conditioned views and generating photorealistic training data from limited demonstrations.",
       "first_sent": "2026-12-27",
@@ -3281,6 +3272,15 @@
       "sent_date": "2026-12-27",
       "stars_int": 0
     },
+    "hf:paper:2612.41057": {
+      "desc_en": "Nesterov Policy Optimization, an off-policy reinforcement learning algorithm using a Nesterov-updated anchor policy, stabilizes training from stale and mismatched rollouts, improving task accuracy while preserving general-text perplexity in large language models.",
+      "first_sent": "2026-12-28",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-28",
+      "stars_int": 0
+    },
     "hf:paper:2612.41291": {
       "desc_en": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We ",
       "first_sent": "2026-12-26",
@@ -3288,6 +3288,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-26",
+      "stars_int": 0
+    },
+    "hf:paper:2612.41332": {
+      "desc_en": "A benchmark of 130 professional computer-aided design tasks shows that even the best multimodal large language model agents struggle to complete long-horizon workflows and meet professional assembly and manufacturing requirements.",
+      "first_sent": "2026-12-28",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-28",
       "stars_int": 0
     },
     "hf:paper:2612.41368": {
@@ -3457,13 +3466,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-17",
-      "stars_int": 0
-    },
-    "hf:space:TabArena/leaderboard": {
-      "desc_en": "Elo-ranked leaderboards for tabular ML, IID and beyond",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-27",
       "stars_int": 0
     },
     "hf:space:Tbill7787/wan2-2-i2v-v3jm": {
@@ -3725,11 +3727,11 @@
     },
     "hf:space:trellis-community/TRELLIS": {
       "desc_en": "Scalable and Versatile 3D Generation from images",
-      "first_sent": "2026-12-20",
+      "first_sent": "2026-12-28",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-20",
+      "sent_date": "2026-12-28",
       "stars_int": 0
     },
     "hf:space:zerogpu-aoti/wan2-2-fp8da-aoti-faster": {
@@ -3761,12 +3763,12 @@
     },
     "immich-app/immich": {
       "desc_en": "High performance self-hosted photo and video management solution.",
-      "first_sent": "2026-12-20",
-      "pushed_at": "2026-12-19T20:51:41Z",
-      "release_tag": "v4.0.0",
+      "first_sent": "2026-12-28",
+      "pushed_at": "2026-12-26T23:51:55Z",
+      "release_tag": "v4.0.1",
       "repushed": false,
-      "sent_date": "2026-12-20",
-      "stars_int": 122259
+      "sent_date": "2026-12-28",
+      "stars_int": 124474
     },
     "jackwener/OpenCLI": {
       "desc_en": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
@@ -3902,6 +3904,15 @@
       "repushed": false,
       "sent_date": "2026-12-08",
       "stars_int": 54654
+    },
+    "lusor-ai/lusor": {
+      "desc_en": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "first_sent": "2026-12-28",
+      "pushed_at": "2026-12-27T20:54:07Z",
+      "release_tag": "v0.7.10",
+      "repushed": false,
+      "sent_date": "2026-12-28",
+      "stars_int": 1675
     },
     "magnitudedev/magnitude": {
       "desc_en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
@@ -4042,6 +4053,15 @@
       "repushed": false,
       "sent_date": "2026-12-25",
       "stars_int": 13066
+    },
+    "openai/whisper": {
+      "desc_en": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "first_sent": "2026-12-28",
+      "pushed_at": "2026-08-31T17:19:19Z",
+      "release_tag": "v20250625",
+      "repushed": false,
+      "sent_date": "2026-12-28",
+      "stars_int": 116256
     },
     "opendatalab/MinerU": {
       "desc_en": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
@@ -4233,13 +4253,13 @@
       "stars_int": 49199
     },
     "sickn33/agentic-awesome-skills": {
-      "desc_en": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "first_sent": "2026-12-20",
-      "pushed_at": "2026-12-19T20:52:14Z",
-      "release_tag": "v22.8.0",
+      "desc_en": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "first_sent": "2026-12-28",
+      "pushed_at": "2026-12-27T22:24:52Z",
+      "release_tag": "v23.6.0",
       "repushed": false,
-      "sent_date": "2026-12-20",
-      "stars_int": 52109
+      "sent_date": "2026-12-28",
+      "stars_int": 55429
     },
     "solidjs/solid": {
       "desc_en": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
@@ -4285,13 +4305,6 @@
       "repushed": false,
       "sent_date": "2026-12-26",
       "stars_int": 25962
-    },
-    "toeverything/AFFiNE": {
-      "desc_en": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-      "pushed_at": "2026-11-27T02:00:54Z",
-      "release_tag": "v0.27.4",
-      "sent_date": "2026-11-27",
-      "stars_int": 79001
     },
     "tradermonty/claude-trading-skills": {
       "desc_en": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
@@ -4436,6 +4449,15 @@
       "repushed": false,
       "sent_date": "2026-12-01",
       "stars_int": 44010
+    },
+    "yushui2022/Moltskin-Browser": {
+      "desc_en": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "first_sent": "2026-12-28",
+      "pushed_at": "2026-12-27T14:59:04Z",
+      "release_tag": "v1.0.20",
+      "repushed": false,
+      "sent_date": "2026-12-28",
+      "stars_int": 1115
     },
     "zed-industries/gpui": {
       "desc_en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
