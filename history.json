@@ -74,12 +74,12 @@
     },
     "BaaRai/ARTEX": {
       "desc_en": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "first_sent": "2026-12-19",
-      "pushed_at": "2026-12-18T22:35:06Z",
+      "first_sent": "2026-12-30",
+      "pushed_at": "2026-12-30T00:35:22Z",
       "release_tag": "v0.7.2",
       "repushed": false,
-      "sent_date": "2026-12-19",
-      "stars_int": 46127
+      "sent_date": "2026-12-30",
+      "stars_int": 58235
     },
     "BerriAI/litellm": {
       "desc_en": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
@@ -92,12 +92,12 @@
     },
     "BitterSecurity/Decepticon": {
       "desc_en": "Autonomous Hacking Agent for Red Team",
-      "first_sent": "2026-12-21",
-      "pushed_at": "2026-12-20T17:51:32Z",
+      "first_sent": "2026-12-30",
+      "pushed_at": "2026-12-30T00:36:19Z",
       "release_tag": "v2.2.2",
       "repushed": false,
-      "sent_date": "2026-12-21",
-      "stars_int": 21051
+      "sent_date": "2026-12-30",
+      "stars_int": 30394
     },
     "ChromeDevTools/chrome-devtools-mcp": {
       "desc_en": "Chrome DevTools for coding agents",
@@ -152,13 +152,6 @@
       "repushed": false,
       "sent_date": "2026-12-26",
       "stars_int": 3743
-    },
-    "GoogleChrome/modern-web-guidance-src": {
-      "desc_en": "Keep your coding agent up to date with the latest web best practices",
-      "pushed_at": "2026-11-28T18:05:24Z",
-      "release_tag": "",
-      "sent_date": "2026-11-29",
-      "stars_int": 11625
     },
     "HKUDS/CLI-Anything": {
       "desc_en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
@@ -360,12 +353,12 @@
     },
     "NousResearch/hermes-agent": {
       "desc_en": "The agent that grows with you",
-      "first_sent": "2026-12-19",
-      "pushed_at": "2026-12-18T22:48:36Z",
-      "release_tag": "v1.0.7",
+      "first_sent": "2026-12-30",
+      "pushed_at": "2026-12-30T00:38:57Z",
+      "release_tag": "v1.1.2",
       "repushed": false,
-      "sent_date": "2026-12-19",
-      "stars_int": 274245
+      "sent_date": "2026-12-30",
+      "stars_int": 277509
     },
     "Nutlope/hallmark": {
       "desc_en": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
@@ -466,13 +459,6 @@
       "sent_date": "2026-12-25",
       "stars_int": 16902
     },
-    "Tracer-Cloud/opensre": {
-      "desc_en": "The open-source agent for CI/CD reliability.",
-      "pushed_at": "2026-11-28T00:56:56Z",
-      "release_tag": "v0.1.2026.11.28",
-      "sent_date": "2026-11-28",
-      "stars_int": 16150
-    },
     "Universidade-Livre/ciencia-da-computacao": {
       "desc_en": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
       "first_sent": "2026-12-05",
@@ -484,19 +470,12 @@
     },
     "VoltAgent/awesome-design-md": {
       "desc_en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "first_sent": "2026-12-22",
+      "first_sent": "2026-12-30",
       "pushed_at": "2026-12-21T15:13:32Z",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-22",
-      "stars_int": 143855
-    },
-    "XiaoYouChR/Ghost-Downloader-3": {
-      "desc_en": "The only downloader you need. 下载器的集大成者。",
-      "pushed_at": "2026-11-28T12:41:25Z",
-      "release_tag": "v4.6.1",
-      "sent_date": "2026-11-29",
-      "stars_int": 20506
+      "sent_date": "2026-12-30",
+      "stars_int": 148785
     },
     "XiaomingX/ai-money-maker-handbook": {
       "desc_en": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
@@ -894,13 +873,6 @@
       "sent_date": "2026-12-06",
       "stars_int": 2396
     },
-    "firecrawl/firecrawl": {
-      "desc_en": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "pushed_at": "2026-11-28T01:49:53Z",
-      "release_tag": "v2.11.0",
-      "sent_date": "2026-11-28",
-      "stars_int": 211712
-    },
     "flectar/mail": {
       "desc_en": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "first_sent": "2026-12-16",
@@ -1108,13 +1080,6 @@
       "sent_date": "2026-12-10",
       "stars_int": 0
     },
-    "hf:model:CaryPalmer/Kintsugi-27B": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-29",
-      "stars_int": 0
-    },
     "hf:model:DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF": {
       "desc_en": "",
       "first_sent": "2026-12-10",
@@ -1169,6 +1134,15 @@
       "sent_date": "2026-12-24",
       "stars_int": 0
     },
+    "hf:model:ISTA-DASLab/Hy4.1-flash-GSQ-RCO-GGUF": {
+      "desc_en": "",
+      "first_sent": "2026-12-30",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-30",
+      "stars_int": 0
+    },
     "hf:model:ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF": {
       "desc_en": "",
       "first_sent": "2026-12-05",
@@ -1180,11 +1154,11 @@
     },
     "hf:model:ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF": {
       "desc_en": "",
-      "first_sent": "2026-12-22",
+      "first_sent": "2026-12-30",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-22",
+      "sent_date": "2026-12-30",
       "stars_int": 0
     },
     "hf:model:ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF": {
@@ -1349,13 +1323,6 @@
       "sent_date": "2026-12-16",
       "stars_int": 0
     },
-    "hf:model:RadixArk/DaisyRose-27B": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-28",
-      "stars_int": 0
-    },
     "hf:model:RecursiveSI/flint-v1.1": {
       "desc_en": "",
       "first_sent": "2026-12-07",
@@ -1408,13 +1375,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-09",
-      "stars_int": 0
-    },
-    "hf:model:ai-sage/GigaChat4-37B-A4B-GGUF": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-28",
       "stars_int": 0
     },
     "hf:model:allenai/DR-Tulu2-4B": {
@@ -1696,13 +1656,6 @@
       "sent_date": "2026-11-30",
       "stars_int": 0
     },
-    "hf:model:nvidia/Nemotron-3.5-Parse": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-29",
-      "stars_int": 0
-    },
     "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B": {
       "desc_en": "",
       "first_sent": "2026-12-28",
@@ -1874,13 +1827,6 @@
       "sent_date": "2026-12-23",
       "stars_int": 0
     },
-    "hf:model:thinkingmachines/TML-d24-varloop-research": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-28",
-      "stars_int": 0
-    },
     "hf:model:third-intelligence/edama-petit-0.1-31b-a3b": {
       "desc_en": "",
       "first_sent": "2026-12-22",
@@ -1946,36 +1892,29 @@
     },
     "hf:model:unsloth/Muse-Glimmer-1.5-30B-GGUF": {
       "desc_en": "",
-      "first_sent": "2026-12-21",
+      "first_sent": "2026-12-30",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-21",
+      "sent_date": "2026-12-30",
       "stars_int": 0
     },
     "hf:model:unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF": {
       "desc_en": "",
-      "first_sent": "2026-12-21",
+      "first_sent": "2026-12-30",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-21",
-      "stars_int": 0
-    },
-    "hf:model:unsloth/Qwen3.8-Flash-Next-GGUF": {
-      "desc_en": "",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-29",
+      "sent_date": "2026-12-30",
       "stars_int": 0
     },
     "hf:model:unsloth/Qwen4-35B-A3B-GGUF": {
       "desc_en": "",
-      "first_sent": "2026-12-21",
+      "first_sent": "2026-12-30",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-21",
+      "sent_date": "2026-12-30",
       "stars_int": 0
     },
     "hf:model:unsloth/Qwen4-35B-A3B-MLX-4bit": {
@@ -2003,13 +1942,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-11-30",
-      "stars_int": 0
-    },
-    "hf:paper:2611.28010": {
-      "desc_en": "SlidesWeaver combines language and vision agents with diffusion-based planning and shared state to generate editable, high-quality PPTX presentations while preserving native text and layout.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-29",
       "stars_int": 0
     },
     "hf:paper:2611.30025": {
@@ -2048,41 +1980,6 @@
       "sent_date": "2026-11-30",
       "stars_int": 0
     },
-    "hf:paper:2611.33915": {
-      "desc_en": "SEEK retains executable manipulation procedures and measured action effects across attempts, enabling fixed foundation-model robots to improve without retraining.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-29",
-      "stars_int": 0
-    },
-    "hf:paper:2611.34147": {
-      "desc_en": "Model-driven context management through a context API improves accuracy and token efficiency over harness-triggered compaction, while reusing KV caches after edits reduces prefill compute.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-29",
-      "stars_int": 0
-    },
-    "hf:paper:2611.34232": {
-      "desc_en": "A live cross-platform benchmark evaluates computer-using agents on long-horizon workflows across Windows, Ubuntu, macOS, iOS, Android, and Web, showing that current agents remain far from platform-robust computer use and trail humans on iOS and macOS.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-28",
-      "stars_int": 0
-    },
-    "hf:paper:2611.34290": {
-      "desc_en": "StateWeaver improves long-video generation by preserving cross-shot consistency and updating visual references through active state tracking and hierarchical collaboration.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-28",
-      "stars_int": 0
-    },
-    "hf:paper:2611.34466": {
-      "desc_en": "AI wearables, such as smart glasses, extend the context available to agents beyond digital environments to users' physical surroundings. With these devices, computer tasks can originate from users' ongoing activities rather than solely from explicit instructions. Through first-person observations, a",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-28",
-      "stars_int": 0
-    },
     "hf:paper:2611.34646": {
       "desc_en": "Autonomous research agents are emerging as a promising approach to scientific problem-solving across disciplines, owing to their growing ability to improve a solution through repeated experiments. Evaluating this ability requires benchmarks that pose open-ended research problems and measure improvem",
       "first_sent": "2026-12-01",
@@ -2092,13 +1989,6 @@
       "sent_date": "2026-12-01",
       "stars_int": 0
     },
-    "hf:paper:2611.34675": {
-      "desc_en": "RoboEvo$^2$ recursively co-evolves a coding-agent harness and a vision-language-action policy, using policy failures to discover reusable skills and preference distillation to improve motor control, yielding large success gains without extra human demonstrations.",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-29",
-      "stars_int": 0
-    },
     "hf:paper:2611.34778": {
       "desc_en": "Recent vision-language models (VLMs) can act as robot-use agents that understand diverse scenes and control robots through policy code and tools. However, they predict 3D gripper poses poorly even with extended reasoning, struggling with precise manipulation. Vision-language-action (VLA) and world-a",
       "first_sent": "2026-12-07",
@@ -2106,27 +1996,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-07",
-      "stars_int": 0
-    },
-    "hf:paper:2611.34813": {
-      "desc_en": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the visual medium, unfoldi",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-28",
-      "stars_int": 0
-    },
-    "hf:paper:2611.34852": {
-      "desc_en": "Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but lack a dedicated knowledge-centric evaluation of which research directions a report covers and how de",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-28",
-      "stars_int": 0
-    },
-    "hf:paper:2611.34907": {
-      "desc_en": "Real-time autoregressive video generators stream minutes of video and accept new prompts on the fly, but struggle to keep people, objects, and places consistent over a long interactive story. Agent systems provide such memory for offline multi-shot generation, yet they read the whole script in advan",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-29",
       "stars_int": 0
     },
     "hf:paper:2611.36464": {
@@ -3191,6 +3060,15 @@
       "sent_date": "2026-12-25",
       "stars_int": 0
     },
+    "hf:paper:2612.37610": {
+      "desc_en": "Talk2Switch and SHINE let robots respond to spoken task revisions without resetting the environment, using shared scene memory and self-improvement to raise instruction and interaction success.",
+      "first_sent": "2026-12-30",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-30",
+      "stars_int": 0
+    },
     "hf:paper:2612.37946": {
       "desc_en": "A multi-agent information-flow-control defense prevents prompt infection by keeping untrusted content as opaque references and restricting untrusted agents to schema-enforced communication, evaluated with a new multi-agent benchmark.",
       "first_sent": "2026-12-28",
@@ -3234,6 +3112,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-27",
+      "stars_int": 0
+    },
+    "hf:paper:2612.39241": {
+      "desc_en": "A declarative temporal policy language with precomputed checks and corrective feedback steers LLM agents toward policy-compliant task completion, improving accuracy on benchmarks.",
+      "first_sent": "2026-12-30",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-30",
       "stars_int": 0
     },
     "hf:paper:2612.39625": {
@@ -3317,6 +3204,33 @@
       "sent_date": "2026-12-26",
       "stars_int": 0
     },
+    "hf:paper:2612.41976": {
+      "desc_en": "SpeedCUA pairs a fast 4B executor with a 27B supervisor and trains them via collaborative self-play reinforcement learning to complete computer-use tasks more quickly while preserving high success.",
+      "first_sent": "2026-12-30",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-30",
+      "stars_int": 0
+    },
+    "hf:paper:2612.44940": {
+      "desc_en": "GIFGen-Bench evaluates GIF generation from text, images, or GIFs across 19 dimensions, and GIFGen improves scores by planning, cutting, and repairing frames without altering the image model.",
+      "first_sent": "2026-12-30",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-30",
+      "stars_int": 0
+    },
+    "hf:paper:2612.45387": {
+      "desc_en": "A multi-robot manipulation framework separates coordination from control using a shared predictive Brain that aligns with future multi-view 3D features and guides independently adapted single-robot Action Experts, achieving high success while preserving modularity.",
+      "first_sent": "2026-12-30",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-30",
+      "stars_int": 0
+    },
     "hf:space:Alissonerdx/charactersheet-lora-demo": {
       "desc_en": "Multi-view character sheet from one image (FLUX.2 LoRA)",
       "first_sent": "2026-12-23",
@@ -3360,13 +3274,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-22",
-      "stars_int": 0
-    },
-    "hf:space:Lightricks/ltx-video-distilled": {
-      "desc_en": "ultra-fast video model, LTX 0.9.8 13B distilled",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-29",
       "stars_int": 0
     },
     "hf:space:Mnichal/wan2-2-i2v-v3": {
@@ -3549,13 +3456,6 @@
       "sent_date": "2026-12-08",
       "stars_int": 0
     },
-    "hf:space:hugging-apps/clairic": {
-      "desc_en": "Cloudflare Clairic 27B typed structured extraction",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-28",
-      "stars_int": 0
-    },
     "hf:space:hugging-apps/gnm-mesh-regressor": {
       "desc_en": "Single face photo to a 3D GNM head mesh (GMR v4.0)",
       "first_sent": "2026-12-26",
@@ -3581,13 +3481,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-10",
-      "stars_int": 0
-    },
-    "hf:space:hugging-apps/juggernaut-moss-turbo": {
-      "desc_en": "6-step turbo MOSS-Image text-to-image (DMD2, CFG 1)",
-      "pushed_at": "",
-      "release_tag": "",
-      "sent_date": "2026-11-28",
       "stars_int": 0
     },
     "hf:space:hugging-apps/qwen-qwen-image-2-1-turbo": {
@@ -3680,6 +3573,15 @@
       "sent_date": "2026-12-26",
       "stars_int": 0
     },
+    "hf:space:prithivMLmods/FireRed-Image-Edit-1.0-Fast": {
+      "desc_en": "FireRed-Image-Edit × Qwen-Image-Edit-Rapid (Transformers)",
+      "first_sent": "2026-12-30",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2026-12-30",
+      "stars_int": 0
+    },
     "hf:space:prithivMLmods/Qwen-Image-Edit-2509-LoRAs-Fast": {
       "desc_en": "Demo of the Collection of Qwen Image Edit LoRAs",
       "first_sent": "2026-12-26",
@@ -3736,11 +3638,11 @@
     },
     "hf:space:zerogpu-aoti/wan2-2-fp8da-aoti-faster": {
       "desc_en": "generate a video from an image with a text prompt",
-      "first_sent": "2026-12-21",
+      "first_sent": "2026-12-30",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-21",
+      "sent_date": "2026-12-30",
       "stars_int": 0
     },
     "hindsightai/hindsight": {
@@ -3769,6 +3671,15 @@
       "repushed": false,
       "sent_date": "2026-12-28",
       "stars_int": 124474
+    },
+    "infiniflow/ragflow": {
+      "desc_en": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "first_sent": "2026-12-30",
+      "pushed_at": "2026-12-29T14:33:45Z",
+      "release_tag": "v1.1.0",
+      "repushed": false,
+      "sent_date": "2026-12-30",
+      "stars_int": 96667
     },
     "jackwener/OpenCLI": {
       "desc_en": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
@@ -3862,12 +3773,12 @@
     },
     "langbot-app/LangBot": {
       "desc_en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "first_sent": "2026-12-18",
-      "pushed_at": "2026-12-17T19:36:16Z",
-      "release_tag": "v4.12.3",
+      "first_sent": "2026-12-30",
+      "pushed_at": "2026-12-29T21:02:14Z",
+      "release_tag": "v4.12.4",
       "repushed": false,
-      "sent_date": "2026-12-18",
-      "stars_int": 25575
+      "sent_date": "2026-12-30",
+      "stars_int": 27900
     },
     "laravel/rust": {
       "desc_en": "Laravel Rust is a full-stack web framework for ambitious applications.",
@@ -3925,12 +3836,12 @@
     },
     "mattpocock/skills": {
       "desc_en": "Skills for Real Engineers. Straight from my .agents directory.",
-      "first_sent": "2026-12-15",
-      "pushed_at": "2026-12-15T13:20:28Z",
+      "first_sent": "2026-12-30",
+      "pushed_at": "2026-12-28T16:13:44Z",
       "release_tag": "v1.3.2",
       "repushed": false,
-      "sent_date": "2026-12-15",
-      "stars_int": 347855
+      "sent_date": "2026-12-30",
+      "stars_int": 360791
     },
     "meta/astryx": {
       "desc_en": "An open source design system that's fully customizable and agent ready",
@@ -3949,13 +3860,6 @@
       "repushed": false,
       "sent_date": "2026-12-01",
       "stars_int": 29536
-    },
-    "mjmirza/app-store-compliance": {
-      "desc_en": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "pushed_at": "2026-11-28T21:17:28Z",
-      "release_tag": "v2.5.4",
-      "sent_date": "2026-11-29",
-      "stars_int": 8617
     },
     "mksglu/context-mode": {
       "desc_en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
@@ -3992,13 +3896,6 @@
       "repushed": false,
       "sent_date": "2026-12-24",
       "stars_int": 215102
-    },
-    "n8n-io/nod": {
-      "desc_en": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
-      "pushed_at": "2026-11-28T01:44:00Z",
-      "release_tag": "nod-v0.10.3",
-      "sent_date": "2026-11-28",
-      "stars_int": 4354
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
       "desc_en": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
@@ -4101,12 +3998,12 @@
     },
     "pbakaus/impeccable": {
       "desc_en": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "first_sent": "2026-12-01",
-      "pushed_at": "2026-12-01T03:54:20Z",
-      "release_tag": "skill-v4.12.1",
+      "first_sent": "2026-12-30",
+      "pushed_at": "2026-12-29T15:40:39Z",
+      "release_tag": "engine-v0.1.58",
       "repushed": false,
-      "sent_date": "2026-12-01",
-      "stars_int": 119853
+      "sent_date": "2026-12-30",
+      "stars_int": 133005
     },
     "php/php-src": {
       "desc_en": "The PHP Interpreter",
@@ -4243,6 +4140,15 @@
       "sent_date": "2026-12-02",
       "stars_int": 120310
     },
+    "shinyobjectz/raea": {
+      "desc_en": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "first_sent": "2026-12-30",
+      "pushed_at": "2026-12-30T00:26:26Z",
+      "release_tag": "v0.2.0",
+      "repushed": false,
+      "sent_date": "2026-12-30",
+      "stars_int": 7780
+    },
     "shiyu-coder/Kronos": {
       "desc_en": "Kronos: A Foundation Model for the Language of Financial Markets",
       "first_sent": "2026-12-14",
@@ -4305,6 +4211,15 @@
       "repushed": false,
       "sent_date": "2026-12-26",
       "stars_int": 25962
+    },
+    "thisnick/agent-wechat": {
+      "desc_en": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "first_sent": "2026-12-30",
+      "pushed_at": "2026-12-28T11:16:17Z",
+      "release_tag": "v4.18.0",
+      "repushed": false,
+      "sent_date": "2026-12-30",
+      "stars_int": 5125
     },
     "tradermonty/claude-trading-skills": {
       "desc_en": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
