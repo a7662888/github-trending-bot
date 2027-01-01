@@ -135,15 +135,6 @@
       "sent_date": "2026-12-16",
       "stars_int": 6424
     },
-    "Ebony-Vinyl/dsh-our-free-model": {
-      "desc_en": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-      "first_sent": "2026-12-01",
-      "pushed_at": "2026-11-30T08:02:53Z",
-      "release_tag": "v2.9.2",
-      "repushed": false,
-      "sent_date": "2026-12-01",
-      "stars_int": 91774
-    },
     "Gamer92000/echo-dot-assist": {
       "desc_en": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "first_sent": "2026-12-26",
@@ -161,15 +152,6 @@
       "repushed": false,
       "sent_date": "2026-12-16",
       "stars_int": 74002
-    },
-    "HKUDS/DeepTutor": {
-      "desc_en": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
-      "first_sent": "2026-12-01",
-      "pushed_at": "2026-12-01T08:56:03Z",
-      "release_tag": "v1.7.4",
-      "repushed": false,
-      "sent_date": "2026-12-01",
-      "stars_int": 64687
     },
     "HKUDS/Vibe-Trading": {
       "desc_en": "\"Vibe-Trading: Your Personal Trading Agent\"",
@@ -216,15 +198,6 @@
       "sent_date": "2026-12-13",
       "stars_int": 33937
     },
-    "Jakeschincariol/instagram-agent-skill": {
-      "desc_en": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
-      "first_sent": "2026-12-01",
-      "pushed_at": "2026-09-13T14:10:31Z",
-      "release_tag": "",
-      "repushed": false,
-      "sent_date": "2026-12-01",
-      "stars_int": 10816
-    },
     "Jakeschincariol/replica-skill": {
       "desc_en": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
       "first_sent": "2026-12-04",
@@ -254,12 +227,12 @@
     },
     "KeygraphHQ/shannon": {
       "desc_en": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "first_sent": "2026-12-14",
-      "pushed_at": "2026-12-02T09:11:25Z",
-      "release_tag": "v3.7.0",
+      "first_sent": "2027-01-01",
+      "pushed_at": "2026-12-30T20:22:47Z",
+      "release_tag": "v3.7.1",
       "repushed": false,
-      "sent_date": "2026-12-14",
-      "stars_int": 53686
+      "sent_date": "2027-01-01",
+      "stars_int": 56002
     },
     "LadybirdBrowser/ladybird": {
       "desc_en": "Truly independent web browser",
@@ -280,13 +253,13 @@
       "stars_int": 13681
     },
     "MengTo/Skills": {
-      "desc_en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
-      "first_sent": "2026-12-17",
-      "pushed_at": "2026-12-16T12:32:36Z",
+      "desc_en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "first_sent": "2027-01-01",
+      "pushed_at": "2026-12-21T09:29:42Z",
       "release_tag": "bw",
       "repushed": false,
-      "sent_date": "2026-12-17",
-      "stars_int": 10657
+      "sent_date": "2027-01-01",
+      "stars_int": 14849
     },
     "MervinPraison/PraisonAI": {
       "desc_en": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
@@ -359,6 +332,15 @@
       "repushed": false,
       "sent_date": "2026-12-30",
       "stars_int": 277509
+    },
+    "OpenBMB/MiniCPM-o": {
+      "desc_en": "See, listen, and speak while thinking and acting.",
+      "first_sent": "2027-01-01",
+      "pushed_at": "2026-12-31T01:27:37Z",
+      "release_tag": "20250527",
+      "repushed": false,
+      "sent_date": "2027-01-01",
+      "stars_int": 28042
     },
     "OpenBMB/VoxCPM": {
       "desc_en": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
@@ -567,6 +549,15 @@
       "sent_date": "2026-12-13",
       "stars_int": 23382
     },
+    "anhao/ai-pose-gallery-zh": {
+      "desc_en": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+      "first_sent": "2027-01-01",
+      "pushed_at": "2026-12-29T09:32:45Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2027-01-01",
+      "stars_int": 13721
+    },
     "anomalyco/rune": {
       "desc_en": "Rune: Native UI framework",
       "first_sent": "2026-12-26",
@@ -692,6 +683,15 @@
       "repushed": false,
       "sent_date": "2026-12-13",
       "stars_int": 92404
+    },
+    "bytedance/deer-flow": {
+      "desc_en": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "first_sent": "2027-01-01",
+      "pushed_at": "2026-12-31T13:56:12Z",
+      "release_tag": "v2.2.0",
+      "repushed": false,
+      "sent_date": "2027-01-01",
+      "stars_int": 88281
     },
     "cathrynlavery/diagram-design": {
       "desc_en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
@@ -1026,6 +1026,15 @@
       "sent_date": "2026-12-23",
       "stars_int": 100623
     },
+    "hatchet-dev/hatchet": {
+      "desc_en": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "first_sent": "2027-01-01",
+      "pushed_at": "2026-12-31T23:09:59Z",
+      "release_tag": "v0.123.4",
+      "repushed": false,
+      "sent_date": "2027-01-01",
+      "stars_int": 8761
+    },
     "helm/helm": {
       "desc_en": "The Kubernetes Package Manager",
       "first_sent": "2026-12-09",
@@ -1043,6 +1052,24 @@
       "repushed": false,
       "sent_date": "2026-12-15",
       "stars_int": 106027
+    },
+    "hf:model:Agnes-AI/Agnes-3.1-Flash": {
+      "desc_en": "",
+      "first_sent": "2027-01-01",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2027-01-01",
+      "stars_int": 0
+    },
+    "hf:model:Agnes-AI/Agnes-3.1-Pro": {
+      "desc_en": "",
+      "first_sent": "2027-01-01",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2027-01-01",
+      "stars_int": 0
     },
     "hf:model:Aleph-Alpha/Bienenelfe-Mini": {
       "desc_en": "",
@@ -1368,15 +1395,6 @@
       "sent_date": "2026-12-08",
       "stars_int": 0
     },
-    "hf:model:XingChen-AGI/Xing4.1-Preview-NVFP4": {
-      "desc_en": "",
-      "first_sent": "2026-12-01",
-      "pushed_at": "",
-      "release_tag": "",
-      "repushed": false,
-      "sent_date": "2026-12-01",
-      "stars_int": 0
-    },
     "hf:model:Zyphra/ZAYA1.5-8B-Diffusion": {
       "desc_en": "",
       "first_sent": "2026-12-12",
@@ -1440,15 +1458,6 @@
       "sent_date": "2026-12-06",
       "stars_int": 0
     },
-    "hf:model:ccore/Inkling-2-Mini-3D-Coder": {
-      "desc_en": "",
-      "first_sent": "2026-12-01",
-      "pushed_at": "",
-      "release_tag": "",
-      "repushed": false,
-      "sent_date": "2026-12-01",
-      "stars_int": 0
-    },
     "hf:model:deepseek-ai/DeepSeek-V4.1-Flash": {
       "desc_en": "",
       "first_sent": "2026-12-17",
@@ -1503,15 +1512,6 @@
       "sent_date": "2026-12-09",
       "stars_int": 0
     },
-    "hf:model:ibm-granite/granite-docling-v2-500m": {
-      "desc_en": "",
-      "first_sent": "2026-12-01",
-      "pushed_at": "",
-      "release_tag": "",
-      "repushed": false,
-      "sent_date": "2026-12-01",
-      "stars_int": 0
-    },
     "hf:model:inclusionAI/Agent-Venus-125BA6B": {
       "desc_en": "",
       "first_sent": "2026-12-26",
@@ -1550,11 +1550,11 @@
     },
     "hf:model:meta-llama/Meta-Llama-3-8B-Instruct": {
       "desc_en": "",
-      "first_sent": "2026-12-24",
+      "first_sent": "2027-01-01",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-24",
+      "sent_date": "2027-01-01",
       "stars_int": 0
     },
     "hf:model:meta-models/Muse-Glimmer-1.5-30B": {
@@ -1699,6 +1699,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-02",
+      "stars_int": 0
+    },
+    "hf:model:oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR": {
+      "desc_en": "",
+      "first_sent": "2027-01-01",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2027-01-01",
       "stars_int": 0
     },
     "hf:model:oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF": {
@@ -1919,20 +1928,11 @@
     },
     "hf:model:zai-org/GLM-5.4": {
       "desc_en": "",
-      "first_sent": "2026-12-24",
+      "first_sent": "2027-01-01",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-24",
-      "stars_int": 0
-    },
-    "hf:paper:2611.34646": {
-      "desc_en": "Autonomous research agents are emerging as a promising approach to scientific problem-solving across disciplines, owing to their growing ability to improve a solution through repeated experiments. Evaluating this ability requires benchmarks that pose open-ended research problems and measure improvem",
-      "first_sent": "2026-12-01",
-      "pushed_at": "",
-      "release_tag": "",
-      "repushed": false,
-      "sent_date": "2026-12-01",
+      "sent_date": "2027-01-01",
       "stars_int": 0
     },
     "hf:paper:2611.34778": {
@@ -1944,15 +1944,6 @@
       "sent_date": "2026-12-07",
       "stars_int": 0
     },
-    "hf:paper:2611.36464": {
-      "desc_en": "A configurable 3D benchmark evaluates multimodal large language models as embodied planners across 307 exploration and decision tasks, showing that long-term memory and cross-stage coordination drive success.",
-      "first_sent": "2026-12-01",
-      "pushed_at": "",
-      "release_tag": "",
-      "repushed": false,
-      "sent_date": "2026-12-01",
-      "stars_int": 0
-    },
     "hf:paper:2611.36706": {
       "desc_en": "Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunities for learning memory management policies. However, memory policy learning typically relies on a har",
       "first_sent": "2026-12-04",
@@ -1960,33 +1951,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-04",
-      "stars_int": 0
-    },
-    "hf:paper:2611.37932": {
-      "desc_en": "Mundo is a customizable world model that uses editable scene programs to separate object layout and physical properties from appearance, enabling controllable physical simulation and video generation that improves 3D proxy reconstruction and camera-controlled video generation.",
-      "first_sent": "2026-12-01",
-      "pushed_at": "",
-      "release_tag": "",
-      "repushed": false,
-      "sent_date": "2026-12-01",
-      "stars_int": 0
-    },
-    "hf:paper:2611.38006": {
-      "desc_en": "Multimodal agents increasingly do visual work, yet their vision is evaluated by answering questions about images or by computing results with operators and pretrained models, which credits a stated answer or the tools rather than the agent's own perception. We introduce MarrBench, which poses classi",
-      "first_sent": "2026-12-01",
-      "pushed_at": "",
-      "release_tag": "",
-      "repushed": false,
-      "sent_date": "2026-12-01",
-      "stars_int": 0
-    },
-    "hf:paper:2611.38132": {
-      "desc_en": "Skill-Venus enables LLM agents to autonomously search for and load skills during task execution, using synthesized trajectories and a masked contrastive objective to improve end-to-end task scores while reducing skill search calls.",
-      "first_sent": "2026-12-01",
-      "pushed_at": "",
-      "release_tag": "",
-      "repushed": false,
-      "sent_date": "2026-12-01",
       "stars_int": 0
     },
     "hf:paper:2611.39809": {
@@ -3213,6 +3177,15 @@
       "sent_date": "2026-12-30",
       "stars_int": 0
     },
+    "hf:paper:2612.45391": {
+      "desc_en": "Reelvolve is a recursively self-evolving code-video agent framework that uses controlled experiments and hierarchical program evolution to improve spatiotemporal control and video quality, with a new benchmark CVRSI-Bench.",
+      "first_sent": "2027-01-01",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2027-01-01",
+      "stars_int": 0
+    },
     "hf:paper:2612.45408": {
       "desc_en": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as con",
       "first_sent": "2026-12-31",
@@ -3220,6 +3193,42 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-31",
+      "stars_int": 0
+    },
+    "hf:paper:2612.47620": {
+      "desc_en": "LYNIC is a medical world model pretrained on large-scale inpatient clinical event data that learns unified patient representations via self-supervised prediction of next-event timing and embeddings, enabling generalizable clinical prediction, retrieval, and search across tasks.",
+      "first_sent": "2027-01-01",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2027-01-01",
+      "stars_int": 0
+    },
+    "hf:paper:2612.48633": {
+      "desc_en": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers, and existing efforts ",
+      "first_sent": "2027-01-01",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2027-01-01",
+      "stars_int": 0
+    },
+    "hf:paper:2612.48821": {
+      "desc_en": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First,",
+      "first_sent": "2027-01-01",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2027-01-01",
+      "stars_int": 0
+    },
+    "hf:paper:2612.48994": {
+      "desc_en": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question a",
+      "first_sent": "2027-01-01",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2027-01-01",
       "stars_int": 0
     },
     "hf:space:Alissonerdx/charactersheet-lora-demo": {
@@ -3528,22 +3537,13 @@
       "sent_date": "2026-12-09",
       "stars_int": 0
     },
-    "hf:space:linoyts/qwen-image-2-1-realtime": {
-      "desc_en": "Real-time t2i & editing with a Qwen-Image-2.1 2-step LoRA",
-      "first_sent": "2026-12-01",
-      "pushed_at": "",
-      "release_tag": "",
-      "repushed": false,
-      "sent_date": "2026-12-01",
-      "stars_int": 0
-    },
     "hf:space:mrfakename/Z-Image-Turbo": {
       "desc_en": "",
-      "first_sent": "2026-12-23",
+      "first_sent": "2027-01-01",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-23",
+      "sent_date": "2027-01-01",
       "stars_int": 0
     },
     "hf:space:naicoi/ltx25-image-audio-to-video": {
@@ -3616,6 +3616,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-15",
+      "stars_int": 0
+    },
+    "hf:space:r3gm/wan2-2-fp8da-aoti-preview2": {
+      "desc_en": "generate a video from an image with a text prompt",
+      "first_sent": "2027-01-01",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2027-01-01",
       "stars_int": 0
     },
     "hf:space:traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora": {
@@ -3852,23 +3861,14 @@
       "sent_date": "2026-12-27",
       "stars_int": 37808
     },
-    "milind-soni/OpenMausBot": {
-      "desc_en": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-      "first_sent": "2026-12-01",
-      "pushed_at": "2026-12-01T08:53:57Z",
-      "release_tag": "v0.1.187",
-      "repushed": false,
-      "sent_date": "2026-12-01",
-      "stars_int": 29536
-    },
     "mksglu/context-mode": {
       "desc_en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "first_sent": "2026-12-18",
-      "pushed_at": "2026-12-17T22:23:57Z",
-      "release_tag": "v2.2.21",
+      "first_sent": "2027-01-01",
+      "pushed_at": "2026-12-31T19:52:34Z",
+      "release_tag": "v2.2.26",
       "repushed": false,
-      "sent_date": "2026-12-18",
-      "stars_int": 42116
+      "sent_date": "2027-01-01",
+      "stars_int": 45467
     },
     "mlflow/mlflow": {
       "desc_en": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
@@ -4176,6 +4176,15 @@
       "sent_date": "2026-12-24",
       "stars_int": 37174
     },
+    "soxoj/maigret": {
+      "desc_en": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "first_sent": "2027-01-01",
+      "pushed_at": "2026-12-31T11:01:45Z",
+      "release_tag": "v0.6.8",
+      "repushed": false,
+      "sent_date": "2027-01-01",
+      "stars_int": 42932
+    },
     "stablyai/orca": {
       "desc_en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "first_sent": "2026-12-25",
@@ -4193,15 +4202,6 @@
       "repushed": false,
       "sent_date": "2026-12-24",
       "stars_int": 90218
-    },
-    "thedotmack/claude-mem": {
-      "desc_en": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-      "first_sent": "2026-12-01",
-      "pushed_at": "2026-11-30T22:46:58Z",
-      "release_tag": "v17.1.2",
-      "repushed": false,
-      "sent_date": "2026-12-01",
-      "stars_int": 121008
     },
     "thesysdev/openui": {
       "desc_en": "The Open Standard for Generative UI",
@@ -4276,13 +4276,13 @@
       "stars_int": 3979
     },
     "unslothai/unsloth": {
-      "desc_en": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "first_sent": "2026-12-14",
-      "pushed_at": "2026-12-14T08:34:33Z",
-      "release_tag": "v0.1.934-beta",
+      "desc_en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "first_sent": "2027-01-01",
+      "pushed_at": "2027-01-01T00:35:31Z",
+      "release_tag": "v0.1.945-beta",
       "repushed": false,
-      "sent_date": "2026-12-14",
-      "stars_int": 83923
+      "sent_date": "2027-01-01",
+      "stars_int": 86258
     },
     "vercel-labs/agent-browser": {
       "desc_en": "Browser automation CLI for AI agents",
@@ -4329,6 +4329,15 @@
       "sent_date": "2026-12-12",
       "stars_int": 6118
     },
+    "wondelai/skills": {
+      "desc_en": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
+      "first_sent": "2027-01-01",
+      "pushed_at": "2026-12-31T17:20:22Z",
+      "release_tag": "v1.11.0",
+      "repushed": false,
+      "sent_date": "2027-01-01",
+      "stars_int": 4945
+    },
     "x119/OpenIHU": {
       "desc_en": "Take control of your Volvo.",
       "first_sent": "2026-12-25",
@@ -4355,15 +4364,6 @@
       "repushed": false,
       "sent_date": "2026-12-07",
       "stars_int": 16423
-    },
-    "yetone/magpie": {
-      "desc_en": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "first_sent": "2026-12-01",
-      "pushed_at": "2026-12-01T08:53:20Z",
-      "release_tag": "v0.1.5265",
-      "repushed": false,
-      "sent_date": "2026-12-01",
-      "stars_int": 44010
     },
     "yushui2022/Moltskin-Browser": {
       "desc_en": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
