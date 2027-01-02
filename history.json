@@ -27,23 +27,14 @@
       "sent_date": "2026-12-21",
       "stars_int": 23024
     },
-    "AgriciDaniel/claude-seo": {
-      "desc_en": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
-      "first_sent": "2026-12-02",
-      "pushed_at": "2026-12-01T02:24:56Z",
-      "release_tag": "v2.7.1",
-      "repushed": false,
-      "sent_date": "2026-12-02",
-      "stars_int": 34157
-    },
     "AlexsJones/llmfit": {
       "desc_en": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "first_sent": "2026-12-14",
-      "pushed_at": "2026-12-14T07:23:16Z",
-      "release_tag": "v1.1.24",
+      "first_sent": "2027-01-02",
+      "pushed_at": "2027-01-01T07:20:56Z",
+      "release_tag": "v1.1.28",
       "repushed": false,
-      "sent_date": "2026-12-14",
-      "stars_int": 40430
+      "sent_date": "2027-01-02",
+      "stars_int": 42475
     },
     "Alishahryar1/free-claude-code": {
       "desc_en": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
@@ -116,6 +107,15 @@
       "repushed": false,
       "sent_date": "2026-12-13",
       "stars_int": 15626
+    },
+    "DavidHDev/react-bits": {
+      "desc_en": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "first_sent": "2027-01-02",
+      "pushed_at": "2027-01-01T07:48:31Z",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2027-01-02",
+      "stars_int": 56691
     },
     "DietrichGebert/ponytail": {
       "desc_en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
@@ -236,12 +236,12 @@
     },
     "LadybirdBrowser/ladybird": {
       "desc_en": "Truly independent web browser",
-      "first_sent": "2026-12-22",
-      "pushed_at": "2026-12-22T01:13:32Z",
-      "release_tag": "2026.51.2",
+      "first_sent": "2027-01-02",
+      "pushed_at": "2027-01-02T00:33:51Z",
+      "release_tag": "2026.53.2",
       "repushed": false,
-      "sent_date": "2026-12-22",
-      "stars_int": 72597
+      "sent_date": "2027-01-02",
+      "stars_int": 73615
     },
     "Leonxlnx/cinetic": {
       "desc_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
@@ -287,6 +287,15 @@
       "repushed": false,
       "sent_date": "2026-12-31",
       "stars_int": 14968
+    },
+    "NVIDIA/SkillEvaluator": {
+      "desc_en": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "first_sent": "2027-01-02",
+      "pushed_at": "2027-01-01T22:27:06Z",
+      "release_tag": "v1.5.0",
+      "repushed": false,
+      "sent_date": "2027-01-02",
+      "stars_int": 5871
     },
     "NVIDIA/garak": {
       "desc_en": "the LLM vulnerability scanner",
@@ -433,13 +442,13 @@
       "stars_int": 6780
     },
     "Thysrael/Horizon": {
-      "desc_en": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "first_sent": "2026-12-25",
-      "pushed_at": "2026-12-24T12:58:41Z",
-      "release_tag": "v2.0.0",
+      "desc_en": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "first_sent": "2027-01-02",
+      "pushed_at": "2027-01-02T00:01:44Z",
+      "release_tag": "v2.1.0",
       "repushed": false,
-      "sent_date": "2026-12-25",
-      "stars_int": 16902
+      "sent_date": "2027-01-02",
+      "stars_int": 25279
     },
     "Universidade-Livre/ciencia-da-computacao": {
       "desc_en": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
@@ -956,12 +965,12 @@
     },
     "google-gemini/demolab": {
       "desc_en": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "first_sent": "2026-12-25",
+      "first_sent": "2027-01-02",
       "pushed_at": "2026-12-24T15:00:21Z",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-25",
-      "stars_int": 9354
+      "sent_date": "2027-01-02",
+      "stars_int": 12447
     },
     "google-gemini/gemini-skills": {
       "desc_en": "Skills for the Gemini API, SDK and model/agent interactions",
@@ -1007,6 +1016,15 @@
       "repushed": false,
       "sent_date": "2026-12-27",
       "stars_int": 15265
+    },
+    "google/osv-scanner": {
+      "desc_en": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "first_sent": "2027-01-02",
+      "pushed_at": "2027-01-01T21:17:15Z",
+      "release_tag": "v2.8.1",
+      "repushed": false,
+      "sent_date": "2027-01-02",
+      "stars_int": 12631
     },
     "google/skills": {
       "desc_en": "Agent Skills for Google products and technologies",
@@ -1145,11 +1163,11 @@
     },
     "hf:model:FermionResearch/Neutrino-2": {
       "desc_en": "",
-      "first_sent": "2026-12-25",
+      "first_sent": "2027-01-02",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-25",
+      "sent_date": "2027-01-02",
       "stars_int": 0
     },
     "hf:model:GeneralReasoning/Relic-Y2K-20B-Chat": {
@@ -1244,11 +1262,11 @@
     },
     "hf:model:LoyalAI/loyal-6gb": {
       "desc_en": "",
-      "first_sent": "2026-12-25",
+      "first_sent": "2027-01-02",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-25",
+      "sent_date": "2027-01-02",
       "stars_int": 0
     },
     "hf:model:LumineResearch/Lumine2": {
@@ -1422,15 +1440,6 @@
       "sent_date": "2026-12-04",
       "stars_int": 0
     },
-    "hf:model:baidu/ERNIE-5.5-Flash-Preview": {
-      "desc_en": "",
-      "first_sent": "2026-12-02",
-      "pushed_at": "",
-      "release_tag": "",
-      "repushed": false,
-      "sent_date": "2026-12-02",
-      "stars_int": 0
-    },
     "hf:model:banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF": {
       "desc_en": "",
       "first_sent": "2026-12-22",
@@ -1523,11 +1532,11 @@
     },
     "hf:model:inclusionAI/Agent-Venus-35BA3B": {
       "desc_en": "",
-      "first_sent": "2026-12-25",
+      "first_sent": "2027-01-02",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-25",
+      "sent_date": "2027-01-02",
       "stars_int": 0
     },
     "hf:model:inclusionAI/Ling-3.3-flash": {
@@ -1546,6 +1555,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-31",
+      "stars_int": 0
+    },
+    "hf:model:inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1": {
+      "desc_en": "",
+      "first_sent": "2027-01-02",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2027-01-02",
       "stars_int": 0
     },
     "hf:model:meta-llama/Meta-Llama-3-8B-Instruct": {
@@ -1591,15 +1609,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-06",
-      "stars_int": 0
-    },
-    "hf:model:migtissera/Tess-4.5-26B-A3B": {
-      "desc_en": "",
-      "first_sent": "2026-12-02",
-      "pushed_at": "",
-      "release_tag": "",
-      "repushed": false,
-      "sent_date": "2026-12-02",
       "stars_int": 0
     },
     "hf:model:migtissera/Tess-4.5-26B-A3B-GGUF": {
@@ -1692,15 +1701,6 @@
       "sent_date": "2026-12-07",
       "stars_int": 0
     },
-    "hf:model:oracomputing/Inkling-2-Mini-Ora-GGUF": {
-      "desc_en": "",
-      "first_sent": "2026-12-02",
-      "pushed_at": "",
-      "release_tag": "",
-      "repushed": false,
-      "sent_date": "2026-12-02",
-      "stars_int": 0
-    },
     "hf:model:oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR": {
       "desc_en": "",
       "first_sent": "2027-01-01",
@@ -1735,6 +1735,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-18",
+      "stars_int": 0
+    },
+    "hf:model:pewdsiepie/Ajax-9B-GGUF": {
+      "desc_en": "",
+      "first_sent": "2027-01-02",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2027-01-02",
       "stars_int": 0
     },
     "hf:model:prism-ml/Ternary-Bonsai-2.5-27B-GGUF": {
@@ -1798,15 +1807,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-11",
-      "stars_int": 0
-    },
-    "hf:model:strata-engine/Inkling-2-Mini-Strata": {
-      "desc_en": "",
-      "first_sent": "2026-12-02",
-      "pushed_at": "",
-      "release_tag": "",
-      "repushed": false,
-      "sent_date": "2026-12-02",
       "stars_int": 0
     },
     "hf:model:tencent/Hy4.1-flash": {
@@ -1980,15 +1980,6 @@
       "sent_date": "2026-12-06",
       "stars_int": 0
     },
-    "hf:paper:2611.41434": {
-      "desc_en": "Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these risks in long-horizon agent tasks. Specif",
-      "first_sent": "2026-12-02",
-      "pushed_at": "",
-      "release_tag": "",
-      "repushed": false,
-      "sent_date": "2026-12-02",
-      "stars_int": 0
-    },
     "hf:paper:2611.41695": {
       "desc_en": "Dynamics-Claw maintains an event-and-object-aware 4D state graph and uses observation and query loops around a frozen vision-language model to track and answer questions about objects in streaming egocentric video, achieving top accuracy on three benchmarks.",
       "first_sent": "2026-12-07",
@@ -1996,15 +1987,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-07",
-      "stars_int": 0
-    },
-    "hf:paper:2611.41901": {
-      "desc_en": "A framework organizes environment evolution around traceable training targets to enable data-centric recursive self-improvement for tool-using agents, improving target model performance on several benchmarks.",
-      "first_sent": "2026-12-02",
-      "pushed_at": "",
-      "release_tag": "",
-      "repushed": false,
-      "sent_date": "2026-12-02",
       "stars_int": 0
     },
     "hf:paper:2612.00725": {
@@ -2052,15 +2034,6 @@
       "sent_date": "2026-12-04",
       "stars_int": 0
     },
-    "hf:paper:2612.02084": {
-      "desc_en": "Sage-Interaction is an interaction omni-model that supports real-time full-duplex conversation while asynchronously delegating longer tasks to a backend, trained with a role-playing multi-agent system and asymmetric audio-video supervision.",
-      "first_sent": "2026-12-02",
-      "pushed_at": "",
-      "release_tag": "",
-      "repushed": false,
-      "sent_date": "2026-12-02",
-      "stars_int": 0
-    },
     "hf:paper:2612.02332": {
       "desc_en": "We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, Lumine 2 pairs a 24-second recent history with a multi-minute episodic history. To",
       "first_sent": "2026-12-07",
@@ -2068,24 +2041,6 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-07",
-      "stars_int": 0
-    },
-    "hf:paper:2612.02356": {
-      "desc_en": "Sage-Med-Harness assembles and verifies reusable medical AI agents from a standardized component ecosystem and relation graph, enabling strong performance on viral genomics and pathology tasks.",
-      "first_sent": "2026-12-02",
-      "pushed_at": "",
-      "release_tag": "",
-      "repushed": false,
-      "sent_date": "2026-12-02",
-      "stars_int": 0
-    },
-    "hf:paper:2612.02442": {
-      "desc_en": "A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.",
-      "first_sent": "2026-12-02",
-      "pushed_at": "",
-      "release_tag": "",
-      "repushed": false,
-      "sent_date": "2026-12-02",
       "stars_int": 0
     },
     "hf:paper:2612.02821": {
@@ -3015,6 +2970,15 @@
       "sent_date": "2026-12-28",
       "stars_int": 0
     },
+    "hf:paper:2612.39189": {
+      "desc_en": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization para",
+      "first_sent": "2027-01-02",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2027-01-02",
+      "stars_int": 0
+    },
     "hf:paper:2612.39200": {
       "desc_en": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response. Agents must reconcile multiple materials, carry decisions across stages, and produce structured ",
       "first_sent": "2026-12-27",
@@ -3123,6 +3087,15 @@
       "sent_date": "2026-12-30",
       "stars_int": 0
     },
+    "hf:paper:2612.43775": {
+      "desc_en": "DesignX is a recommendation-based visual design agent that enables professional design creation and decomposes raster images into editable raster, vector, and text elements using a vision-language model, an RGBA diffusion transformer, and a text-attribute predictor.",
+      "first_sent": "2027-01-02",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2027-01-02",
+      "stars_int": 0
+    },
     "hf:paper:2612.43788": {
       "desc_en": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies wid",
       "first_sent": "2026-12-31",
@@ -3148,6 +3121,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2026-12-31",
+      "stars_int": 0
+    },
+    "hf:paper:2612.44359": {
+      "desc_en": "A new execution-based benchmark evaluates whether large language models can reconstruct complete live applications from scratch via black-box interaction, revealing that current frontier models fall short of near-complete reconstruction.",
+      "first_sent": "2027-01-02",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2027-01-02",
       "stars_int": 0
     },
     "hf:paper:2612.44940": {
@@ -3195,6 +3177,15 @@
       "sent_date": "2026-12-31",
       "stars_int": 0
     },
+    "hf:paper:2612.47616": {
+      "desc_en": "A generative line-art inbetweening framework predicts endpoint-constrained sparse point trajectories and uses motion sparse attention to preserve stroke continuity while reducing computation.",
+      "first_sent": "2027-01-02",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2027-01-02",
+      "stars_int": 0
+    },
     "hf:paper:2612.47620": {
       "desc_en": "LYNIC is a medical world model pretrained on large-scale inpatient clinical event data that learns unified patient representations via self-supervised prediction of next-event timing and embeddings, enabling generalizable clinical prediction, retrieval, and search across tasks.",
       "first_sent": "2027-01-01",
@@ -3202,6 +3193,15 @@
       "release_tag": "",
       "repushed": false,
       "sent_date": "2027-01-01",
+      "stars_int": 0
+    },
+    "hf:paper:2612.47935": {
+      "desc_en": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and",
+      "first_sent": "2027-01-02",
+      "pushed_at": "",
+      "release_tag": "",
+      "repushed": false,
+      "sent_date": "2027-01-02",
       "stars_int": 0
     },
     "hf:paper:2612.48633": {
@@ -3323,11 +3323,11 @@
     },
     "hf:space:PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental": {
       "desc_en": "Demo of the Collection of Qwen Image Edit LoRAs",
-      "first_sent": "2026-12-25",
+      "first_sent": "2027-01-02",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-25",
+      "sent_date": "2027-01-02",
       "stars_int": 0
     },
     "hf:space:Qdpie/SeeMeeS-Qwen-Image-Editor": {
@@ -3593,20 +3593,11 @@
     },
     "hf:space:prithivMLmods/Qwen-Image-Edit-2511-LoRAs-Fast": {
       "desc_en": "Demo of the Collection of Qwen Image Edit LoRAs",
-      "first_sent": "2026-12-25",
+      "first_sent": "2027-01-02",
       "pushed_at": "",
       "release_tag": "",
       "repushed": false,
-      "sent_date": "2026-12-25",
-      "stars_int": 0
-    },
-    "hf:space:prithivMLmods/flux-3-image-klein-loras-fast": {
-      "desc_en": "Collection of FLUX.3 Image Klein LoRAs",
-      "first_sent": "2026-12-02",
-      "pushed_at": "",
-      "release_tag": "",
-      "repushed": false,
-      "sent_date": "2026-12-02",
+      "sent_date": "2027-01-02",
       "stars_int": 0
     },
     "hf:space:r3gm/wan2-2-fp8da-aoti-preview": {
@@ -3671,6 +3662,15 @@
       "repushed": false,
       "sent_date": "2026-12-15",
       "stars_int": 13595
+    },
+    "huggingface/speech-to-speech": {
+      "desc_en": "Build voice agents with open-source models",
+      "first_sent": "2027-01-02",
+      "pushed_at": "2026-12-26T22:36:05Z",
+      "release_tag": "v1.1.0",
+      "repushed": false,
+      "sent_date": "2027-01-02",
+      "stars_int": 14752
     },
     "immich-app/immich": {
       "desc_en": "High performance self-hosted photo and video management solution.",
@@ -3906,15 +3906,6 @@
       "sent_date": "2026-12-31",
       "stars_int": 176634
     },
-    "nginx/nginx": {
-      "desc_en": "The official NGINX Open Source repository.",
-      "first_sent": "2026-12-02",
-      "pushed_at": "2026-11-27T15:22:15Z",
-      "release_tag": "release-1.31.10",
-      "repushed": false,
-      "sent_date": "2026-12-02",
-      "stars_int": 34228
-    },
     "nodejs/node": {
       "desc_en": "Node.js JavaScript runtime ✨🐢🚀✨",
       "first_sent": "2026-12-09",
@@ -3977,15 +3968,6 @@
       "repushed": false,
       "sent_date": "2026-12-21",
       "stars_int": 2854
-    },
-    "openvinotoolkit/openvino": {
-      "desc_en": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-      "first_sent": "2026-11-27",
-      "pushed_at": "2026-12-02T15:22:49Z",
-      "release_tag": "2026.5.0",
-      "repushed": true,
-      "sent_date": "2026-12-02",
-      "stars_int": 13561
     },
     "p-e-w/heretic": {
       "desc_en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
@@ -4131,15 +4113,6 @@
       "sent_date": "2026-12-25",
       "stars_int": 75669
     },
-    "sherlock-project/sherlock": {
-      "desc_en": "Hunt down social media accounts by username across social networks",
-      "first_sent": "2026-12-02",
-      "pushed_at": "2026-12-02T05:16:35Z",
-      "release_tag": "v0.16.2",
-      "repushed": false,
-      "sent_date": "2026-12-02",
-      "stars_int": 120310
-    },
     "shinyobjectz/raea": {
       "desc_en": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
       "first_sent": "2026-12-30",
@@ -4187,12 +4160,12 @@
     },
     "stablyai/orca": {
       "desc_en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "first_sent": "2026-12-25",
-      "pushed_at": "2026-12-24T23:27:29Z",
-      "release_tag": "v1.4.322",
+      "first_sent": "2027-01-02",
+      "pushed_at": "2027-01-02T00:42:39Z",
+      "release_tag": "v1.4.329",
       "repushed": false,
-      "sent_date": "2026-12-25",
-      "stars_int": 210689
+      "sent_date": "2027-01-02",
+      "stars_int": 229897
     },
     "sveltejs/svelte": {
       "desc_en": "web development for the rest of us",
@@ -4202,6 +4175,15 @@
       "repushed": false,
       "sent_date": "2026-12-24",
       "stars_int": 90218
+    },
+    "t8y2/motty": {
+      "desc_en": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "first_sent": "2027-01-02",
+      "pushed_at": "2027-01-01T15:49:42Z",
+      "release_tag": "v0.5.24",
+      "repushed": false,
+      "sent_date": "2027-01-02",
+      "stars_int": 6905
     },
     "thesysdev/openui": {
       "desc_en": "The Open Standard for Generative UI",
@@ -4283,15 +4265,6 @@
       "repushed": false,
       "sent_date": "2027-01-01",
       "stars_int": 86258
-    },
-    "vercel-labs/agent-browser": {
-      "desc_en": "Browser automation CLI for AI agents",
-      "first_sent": "2026-12-02",
-      "pushed_at": "2026-12-02T08:33:14Z",
-      "release_tag": "v0.45.0",
-      "repushed": false,
-      "sent_date": "2026-12-02",
-      "stars_int": 55108
     },
     "vitejs/vite": {
       "desc_en": "Next generation frontend tooling. It's fast!",
